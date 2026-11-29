@@ -13,7 +13,7 @@ Se o repositório mudar de endereço, atualize o identificador `github-repositor
 
 Abra `index.html` no navegador para testar localmente. O site funciona sem instalação nem compilação.
 
-O arquivo `catalogo-guia.js` reúne as 794 referências extraídas das 40 seções do PDF, em ordem de leitura. Cada ficha registra a seção e a página do PDF. Os endereços foram transcritos da fonte e sua disponibilidade não foi auditada.
+O arquivo `catalogo-guia.js` reúne as 791 referências extraídas das 40 seções da revisão recebida em novembro de 2026, em ordem de leitura. O catálogo também mantém 20 fichas exclusivas da edição anterior, com o status “Exclusivo da edição anterior”. Cada ficha registra a seção e a página do PDF correspondente. Os endereços foram transcritos da fonte e sua disponibilidade não foi auditada.
 
 Edite `catalogo-local.js` para acrescentar fichas da Biblioteca ou dos Apêndices. Use `biblioteca` ou `apendices` no campo `colecao` e confira cada ficha na coleção e na busca. O índice de autores é gerado a partir do campo `autor`.
 
@@ -27,3 +27,10 @@ Para inserir uma ficha nova em um grupo, use `colecao: "apendices"` em `catalogo
 - `grupo: "textos-de-dimitrov"` para **Textos de Dimitrov**.
 
 As fichas sem grupo aparecem em **Outros apêndices**. Cadastre nos Apêndices somente obras ou edições que ainda não constam do Guia de estudos.
+
+
+## Identificação da edição do Guia
+
+Atualize `guia-de-estudos.pdf` e `catalogo-guia.js` juntos. Nas fichas do Guia, use `edicao` para identificar o PDF usado e indique a página dessa mesma edição. Use `edicaoStatus` para marcar inclusões com “Adicionado posteriormente” ou mudanças de referência com “Referência atualizada na revisão”. A versão exibida na abertura do Guia e o histórico ficam em `app.js`.
+
+A edição anterior continua disponível em `guia-de-estudos-edicao-anterior.pdf`. Preserve esse arquivo junto das fichas que remetem às suas páginas.

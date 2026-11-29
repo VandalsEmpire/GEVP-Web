@@ -246,5 +246,149 @@ const registrosLocais = [
     "autor": "Georgi Dimitrov",
     "assunto": "Textos de Dimitrov",
     "original": "https://archive.org/details/dimitrovseis"
-  }
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-chineses-variados",
+    "titulo": "Antologia de Crítica a Teng Siao-Ping [Deng Xiaoping]",
+    "autor": "Pékin Information",
+    "original": "https://archive.org/details/antologiadecriticateng"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-chineses-variados",
+    "titulo": "A crítica contra Lin Piao e Confúcio",
+    "autor": "Diversos",
+    "original": "https://archive.org/details/criticalinpiaoconfucio"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-chineses-variados",
+    "titulo": "Imperialismo e Social-Imperialismo",
+    "autor": "Shi Jun, Renmin Ribao, Hongqi, Jiefangjun Bao e Mao Zedong",
+    "original": "https://archive.org/details/imperialismoesocialimperialismo"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-chineses-variados",
+    "titulo": "Sobre o Trabalho de Propaganda | Um Congresso Histórico",
+    "autor": "Mao Zedong, Zhou Enlai e Wang Hongwen",
+    "original": "https://archive.org/details/umcongressohistorico"
+  },
+    {
+    "colecao": "apendices",
+    "grupo": "jacobinos",
+    "titulo": "Discursos e relatórios na Convenção",
+    "autor": "Maximilien de Robespierre",
+    "original": "https://archive.org/details/discursos-robespierre"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "usa-maoismo",
+    "titulo": "Heavy Radicals: The FBI’s Secret War on America’s Maoists",
+    "autor": "Aaron J. Leonard e Conor A. Gallagher",
+    "original": "https://firewords.wordpress.com/wp-content/uploads/2015/09/heavy-radicals.pdf"
+  },
+    {
+    "colecao": "apendices",
+    "grupo": "formacao-marxista",
+    "titulo": "Marxist Political Economy: An Introductory Course",
+    "autor": "Communist Party of India (Marxist-Leninist) [People’s War]",
+    "ano": "Década de 1990",
+    "assunto": "Economia política",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2025/02/marx-pol-econ-introcourse.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "formacao-marxista",
+    "titulo": "Marxist Philosophy: An Introductory Course",
+    "autor": "Communist Party of India (Marxist-Leninist) [People’s War]",
+    "ano": "Década de 1990",
+    "assunto": "Filosofia marxista",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2025/02/marx-phil-introcourse.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "formacao-marxista",
+    "titulo": "Women’s Liberation: Our Approach",
+    "autor": "Communist Party of India (Marxist-Leninist) [People’s War]",
+    "ano": "2001",
+    "assunto": "Emancipação das mulheres",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2025/02/womens-lib-our-approach.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-chineses-variados",
+    "titulo": "Fight Against the Modern Revisionist Deng Clique!",
+    "autor": "Communist Party of India (Marxist-Leninist) [People’s War]",
+    "ano": "1983",
+    "assunto": "China; Deng Xiaoping",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2026/02/cpi-mlpw-fight-against-the-revisionist-deng-clique-digital.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-chineses-variados",
+    "titulo": "Great Proletarian Cultural Revolution: Successes and Lessons",
+    "autor": "Communist Party of India (Maoist)",
+    "ano": "2017",
+    "assunto": "China; Revolução Cultural",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2026/02/cpi-maoist-gpcr-successes-and-lessons-digital.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "maoismo-na-india",
+    "titulo": "The 5 Founding Documents",
+    "autor": "Communist Party of India (Maoist)",
+    "ano": "2004",
+    "assunto": "Índia; documentos fundadores",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2026/02/cpi-maoist-5-founding-documents-preview.pdf",
+    "nota": "O endereço abre a prévia do sumário."
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "maoismo-na-india",
+    "titulo": "Political and Organisational Review",
+    "autor": "Communist Party of India (Maoist)",
+    "ano": "2007",
+    "assunto": "Índia; história política",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2026/05/cpi-maoist-political-organisational-review-digital.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "maoismo-na-india",
+    "titulo": "Maoist Women in India: Writings, Interviews, Memoirs",
+    "autor": "Diversos",
+    "assunto": "Índia; história das mulheres",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2025/09/maoist-women-in-india-digital.pdf",
+    "nota": "Reúne materiais de 1992 a 2022."
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "maoismo-na-india",
+    "titulo": "Selected Writings and Interviews",
+    "autor": "Ganapathy",
+    "assunto": "Índia; coletânea de textos e entrevistas",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2025/09/ganapathy-interviews-print.pdf",
+    "nota": "Reúne materiais de 1998 a 2018."
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "maoismo-na-india",
+    "titulo": "Three Interviews",
+    "autor": "Basavaraj",
+    "assunto": "Índia; entrevistas",
+    "original": "https://hightidebooks.wordpress.com/wp-content/uploads/2026/01/basavaraj-3-interviews-second-edition.pdf",
+    "nota": "Reúne entrevistas de 2008, 2012 e 2022."
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "maoismo-na-india",
+    "titulo": "On Low Intensity Conflict",
+    "autor": "Communist Party of India (Maoist)",
+    "ano": "2008",
+    "assunto": "Índia",
+    "original": "https://hightidebooks.wordpress.com/",
+    "nota": "O endereço aponta para o catálogo da editora."
+  },
+
 ];

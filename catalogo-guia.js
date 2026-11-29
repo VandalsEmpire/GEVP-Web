@@ -1,4 +1,4 @@
-// Referências transcritas do PDF fornecido pelo usuário.
+// Referências da revisão e itens exclusivos da edição publicada no WordPress.
 const registrosGuia = [
   {
     "colecao": "guia",
@@ -7,6 +7,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Friedrich Engels",
     "ano": "1847",
     "original": "https://www.marxists.org/portugues/marx/1847/11/principios.htm"
@@ -18,6 +19,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx e Friedrich Engels",
     "ano": "1848",
     "original": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm"
@@ -29,6 +31,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Friedrich Engels",
     "ano": "1880",
     "original": "https://www.marxists.org/portugues/marx/1880/socialismo/index.htm"
@@ -40,6 +43,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Friedrich Engels",
     "ano": "1877",
     "original": "https://annas-archive.org/md5/6c64fa4b7efb6dbddf284c89d4c17757"
@@ -51,6 +55,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1913",
     "original": "https://www.marxists.org/portugues/lenin/1913/03/tresfont.htm"
@@ -62,6 +67,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1913",
     "original": "https://www.marxists.org/portugues/lenin/1914/11/marx.htm"
@@ -73,6 +79,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1895",
     "original": "https://www.marxists.org/portugues/lenin/1895/mes/engels.htm"
@@ -84,6 +91,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Núcleo de Estudos do Marxismo-leninismo-maoismo",
     "ano": "2023",
     "original": "https://serviraopovo.com.br/2024/05/09/de-karl-marx-ao-marxismo-luta-de-classes-luta-de-duas-linhas-e-linha-de-massas-nucleo-de-estudos-do-marxismo-leninismo-maoismo-2018-2020/"
@@ -95,6 +103,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 3 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Núcleo de Estudos do Marxismo-leninismo-maoismo",
     "ano": "2020",
     "original": "https://serviraopovo.com.br/2023/07/14/nucleo-de-estudos-do-mlm-friedrich-engels-a-fundacao-do-comunismo-a-sistematizacao-do-marxismo-e-a-revolucao-democratica/"
@@ -106,6 +115,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "David Riazanov",
     "ano": "1923",
     "original": "https://www.marxists.org/portugues/riazanov/1923/curso/index.htm"
@@ -117,6 +127,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1924",
     "original": "https://www.marxists.org/portugues/stalin/1924/leninismo/index.htm"
@@ -128,6 +139,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "PCUS",
     "ano": "1938",
     "original": "https://www.marxists.org/portugues/tematica/livros/historia/index.htm"
@@ -139,6 +151,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1949",
     "original": "https://valedospomares.wordpress.com/2024/07/13/da-conversa-com-a-delegacao-do-cc-do-pc-da-china-em-moscou-j-v-stalin/"
@@ -150,6 +163,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1924",
     "original": "https://www.marxists.org/portugues/stalin/1924/01/28.htm"
@@ -161,6 +175,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Comitê Bandeira Vermelha",
     "ano": "2019",
     "original": "https://serviraopovo.com.br/2019/01/07/sobre-o-pensamento-de-lenin-comite-bandeira-vermelha-alemanha/"
@@ -172,6 +187,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "M.B. Mitin; M.D. Kammari; G.F. Aleksandrov",
     "ano": "1950",
     "original": "https://serviraopovo.com.br/2023/10/19/a-contribuicao-de-j-v-stalin-para-o-marxismo-leninismo-urss-1950/"
@@ -183,6 +199,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 4 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Peru",
     "ano": "1988",
     "original": "https://serviraopovo.com.br/2021/09/27/sobre-o-marxismo-leninismo-maoismo-partido-comunista-do-peru/"
@@ -194,6 +211,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ajith",
     "ano": "2006",
     "original": "https://serviraopovo.com.br/2016/01/11/marxismo-leninismo-maoismo-marxismo-leninismo-pensamento-mao-tsetung/"
@@ -205,6 +223,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://serviraopovo.files.wordpress.com/2016/03/curso_completo_formatado.pdf"
   },
   {
@@ -214,6 +233,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "People's Publishing House, Shanghai",
     "ano": "1974",
     "original": "https://valedospomares.wordpress.com/2024/05/22/uma-compreensao-basica-do-partido-comunista-da-china-pcch-1973/"
@@ -225,6 +245,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Renmin Ribao",
     "ano": "1971",
     "original": "https://serviraopovo.com.br/2016/09/28/breve-historia-do-partido-comunista-da-china-1971/"
@@ -236,6 +257,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo Aportes de Validez Universal do Presidente Gonzalo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Peru",
     "ano": "1988",
     "original": "https://serviraopovo.com.br/2021/10/13/acerca-do-pensamento-gonzalo-presidente-gonzalo-1988/"
@@ -247,6 +269,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo Aportes de Validez Universal do Presidente Gonzalo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "El Diario",
     "ano": "1989",
     "original": "https://michaelharrison.org.uk/wp-content/uploads/2020/11/1989-ENTREVISTA-CON-EL-PRESIDENTE-GONZALO.pdf"
@@ -258,6 +281,7 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo Aportes de Validez Universal do Presidente Gonzalo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Núcleo de Estudos do MLM",
     "ano": "2023",
     "original": "https://serviraopovo.com.br/2023/12/21/o-legado-imortal-do-presidente-gonzalo-nucleo-de-estudos-do-mlm-2023/"
@@ -269,9 +293,22 @@ const registrosGuia = [
     "assunto": "Seção 1 – Introdução e Definição · Marxismo-Leninismo-Maoismo Aportes de Validez Universal do Presidente Gonzalo",
     "secao": "Seção 1 – Introdução e Definição",
     "nota": "Guia de estudos · página 5 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Liga Comunista Internacional",
     "ano": "2022",
     "original": "https://serviraopovo.com.br/2022/12/27/jornal-ci-ic-declaracao-politica-e-de-principios-da-liga-comunista-internacional/"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Ludwig Feuerbach e o Fim da Filosofia Clássica Alemã",
+    "referencia": "Ludwig Feuerbach e o Fim da Filosofia Clássica Alemã - Friedrich Engels, 1886",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Friedrich Engels",
+    "ano": "1886",
+    "original": "https://www.marxists.org/portugues/marx/1886/mes/fim.htm"
   },
   {
     "colecao": "guia",
@@ -280,9 +317,35 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1938",
     "original": "https://www.marxists.org/portugues/stalin/1938/09/mat-dia-hist.htm"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "O Marxismo é a Revolução na Filosofia",
+    "referencia": "O Marxismo é a Revolução na Filosofia - Andrei Zhdanov, 1947",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Andrei Zhdanov",
+    "ano": "1947",
+    "original": "https://www.marxists.org/portugues/zhdanov/1947/mes/marxismo.htm"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "De Onde Vêm as Idéias Corretas?",
+    "referencia": "De Onde Vêm as Idéias Corretas? - Mao Zedong, 1963",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Mao Zedong",
+    "ano": "1963",
+    "original": "https://www.marxists.org/portugues/mao/1963/05/ideias.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -291,6 +354,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1937",
     "original": "https://www.marxists.org/portugues/mao/1937/07/pratica.htm"
@@ -302,9 +366,22 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1937",
     "original": "https://www.marxists.org/portugues/mao/1937/08/contra.htm"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "A Dialética da Natureza",
+    "referencia": "A Dialética da Natureza - Friedrich Engels, 1882",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Friedrich Engels",
+    "ano": "1882",
+    "original": "https://www.marxists.org/portugues/marx/1882/dialetica/index.htm"
   },
   {
     "colecao": "guia",
@@ -313,6 +390,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "L. A. Tckeskiss",
     "ano": "1922",
     "original": "https://www.marxists.org/portugues/tematica/1922/materia/index.htm"
@@ -324,20 +402,10 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 6 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Imprensa Popular de Xangai",
     "ano": "1974",
     "original": "https://valedospomares.wordpress.com/2024/07/25/traducao-dicionario-de-filosofia-imprensa-popular-de-xangai/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "El Materialismo Histórico",
-    "referencia": "El Materialismo Histórico - Academia de Ciências da URSS, 1954",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 6 do PDF",
-    "autor": "Academia de Ciências da URSS",
-    "ano": "1954",
-    "original": "https://archive.org/details/el-materialismo-historico-ocr"
   },
   {
     "colecao": "guia",
@@ -345,7 +413,8 @@ const registrosGuia = [
     "referencia": "Dialectical Materialism - Institute of Philosophy of the Communist Academy, 1934",
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 6 do PDF",
+    "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Institute of Philosophy of the Communist Academy",
     "ano": "1934",
     "original": "https://bannedthought.net/MLM-Theory/Diamat/OldDiamatWorks/Mitin-DialecticalMaterialism-1934-OCR.pdf"
@@ -356,7 +425,8 @@ const registrosGuia = [
     "referencia": "A Textbook of Marxist Philosophy - Instituto de Filosofia de Leningrado, 1937",
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 6 do PDF",
+    "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Instituto de Filosofia de Leningrado",
     "ano": "1937",
     "original": "https://november8ph.ca/wp-content/uploads/2023/07/textbook_of_marxist_philosophy.pdf"
@@ -364,24 +434,27 @@ const registrosGuia = [
   {
     "colecao": "guia",
     "titulo": "Materialismo Dialético",
-    "referencia": "Materialismo Dialético - Academia de Ciências da URSS, 1955",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 6 do PDF",
-    "autor": "Academia de Ciências da URSS",
-    "ano": "1955",
-    "original": "https://archive.org/details/materialismodialeticoacademiacienciasurss"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "O Marxismo é a Revolução na Filosofia",
-    "referencia": "O Marxismo é a Revolução na Filosofia - Andrei Zhdanov, 1947",
+    "referencia": "Materialismo Dialético - Academia de Ciências da URSS, 1954",
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 7 do PDF",
-    "autor": "Andrei Zhdanov",
-    "ano": "1947",
-    "original": "https://www.marxists.org/portugues/zhdanov/1947/mes/marxismo.htm"
+    "edicao": "Revisão recebida",
+    "autor": "Academia de Ciências da URSS",
+    "ano": "1954",
+    "original": "https://archive.org/details/materialismodialeticoacademiacienciasurss",
+    "edicaoStatus": "Referência atualizada na revisão"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "El Materialismo Histórico",
+    "referencia": "El Materialismo Histórico - Academia de Ciências da URSS, 1954",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Academia de Ciências da URSS",
+    "ano": "1954",
+    "original": "https://archive.org/details/el-materialismo-historico-ocr"
   },
   {
     "colecao": "guia",
@@ -390,31 +463,10 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Academia de Ciências da URSS",
     "ano": "1947",
     "original": "https://www.marxists.org/portugues/tematica/livros/historia_filosofia/index.htm"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Ludwig Feuerbach e o Fim da Filosofia Clássica Alemã",
-    "referencia": "Ludwig Feuerbach e o Fim da Filosofia Clássica Alemã - Friedrich Engels, 1886",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
-    "autor": "Friedrich Engels",
-    "ano": "1886",
-    "original": "https://www.marxists.org/portugues/marx/1886/mes/fim.htm"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "A Dialética da Natureza",
-    "referencia": "A Dialética da Natureza - Friedrich Engels, 1882",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
-    "autor": "Friedrich Engels",
-    "ano": "1882",
-    "original": "https://www.marxists.org/portugues/marx/1882/dialetica/index.htm"
   },
   {
     "colecao": "guia",
@@ -423,6 +475,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1907",
     "original": "https://www.marxists.org/archive/plekhanov/1907/fundamental-problems.htm"
@@ -434,6 +487,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1893",
     "original": "https://www.marxists.org/archive/plekhanov/1893/essays/index.html"
@@ -445,6 +499,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1895",
     "original": "https://www.marxists.org/archive/plekhanov/1895/monist/index.htm"
@@ -456,6 +511,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 7 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1898",
     "original": "https://www.marxists.org/archive/plekhanov/1898/xx/individual.html"
@@ -466,7 +522,8 @@ const registrosGuia = [
     "referencia": "Materialismo e Empiriocriticismo - Vladimir Lenin, 1909",
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
+    "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1909",
     "original": "https://www.marxists.org/portugues/lenin/1909/empiro/index.htm"
@@ -477,7 +534,8 @@ const registrosGuia = [
     "referencia": "Cadernos Sobre a Dialética de Hegel - Vladimir Lenin, 1916",
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
+    "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1916",
     "original": "https://annas-archive.org/md5/824f2f4ae3744d2d5e4e250017f236b3"
@@ -489,6 +547,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1844",
     "original": "https://www.marxists.org/portugues/marx/1844/critica/index.htm"
@@ -500,6 +559,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx e Friedrich Engels",
     "ano": "1845",
     "original": "http://library.lol/main/A668731117673F4DF9B1A07EEECDB0CD"
@@ -511,9 +571,23 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx e Friedrich Engels",
     "ano": "1846",
     "original": "https://edisciplinas.usp.br/pluginfile.php/7888155/course/section/6531689/Marx%20_%20Engels%20-%20A%20ideologia%20alem%C3%A3%20%28Boitempo%29.pdf"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Science Versus Idealism",
+    "referencia": "Science Versus Idealism - Maurice Cornfourth, 1946",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Maurice Cornfourth",
+    "ano": "1946",
+    "original": "http://ciml.250x.com/archive/philosophy/english/science_versus_idealism.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -522,6 +596,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "M.D. Kammari",
     "ano": "1958",
     "original": "https://november8ph.ca/the-revisionist-theory-of-the-liberation-of-science-from-ideology/"
@@ -533,9 +608,11 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Siraj",
     "ano": "2018",
-    "original": "https://foreignlanguages.press/wp-content/uploads/2021/11/S16-Post-modernism-Today-5th-Printing.pdf"
+    "original": "https://foreignlanguages.press/wp-content/uploads/2025/06/S16-Post-modernism-Today-7th-Printing.pdf",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -544,6 +621,7 @@ const registrosGuia = [
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Matérialisme Dialectique”",
     "ano": "",
     "original": "https://materialisme-dialectique.com/"
@@ -554,7 +632,8 @@ const registrosGuia = [
     "referencia": "Notas Sobre a Baixa Classe Média e o Semiproletariado na Grã-Bretanha – Michael McCreery, 1964",
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
-    "nota": "Guia de estudos · página 8 do PDF",
+    "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Michael McCreery",
     "ano": "1964",
     "original": "https://valedospomares.wordpress.com/2024/05/25/notas-sobre-a-baixa-classe-media-e-o-semiproletariadona-gra-bretanha-michael-mccreery-1964/"
@@ -565,7 +644,8 @@ const registrosGuia = [
     "referencia": "Fundamentals of Political Economy - Shanghai People's Press, 1974",
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
-    "nota": "Guia de estudos · página 8 do PDF",
+    "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Shanghai People's Press",
     "ano": "1974",
     "original": "https://redstarpublishers.org/RJFundamentals.pdf"
@@ -577,6 +657,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Academia de Ciências da URSS",
     "ano": "1954",
     "original": "https://annas-archive.org/md5/e85ab074205dc18c6c89e45a8e3ec67e"
@@ -588,6 +669,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "L.Segal",
     "ano": "1940",
     "original": "https://pcr.org.uy/wp-content/uploads/bsk-pdf-manager/18_LUIS%20SEGAL-PRINCIPIO%20DE%20ECONOMIA%20POLITICA.PDF"
@@ -599,6 +681,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Parti Communiste Maoïste de France (PCmF)",
     "ano": "2011",
     "original": "https://drive.google.com/file/d/1FBl0U_bVqXI88lV5TAuX_--xJM6rq0e3/view"
@@ -610,6 +693,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "A. Leontyev",
     "ano": "1942",
     "original": "https://november8ph.ca/wp-content/uploads/2024/11/work-capitalism-socialism.pdf"
@@ -621,6 +705,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1916",
     "original": "https://www.marxists.org/portugues/lenin/1916/imperialismo"
@@ -632,6 +717,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Popular Peru",
     "ano": "2016",
     "original": "https://serviraopovo.com.br/2020/02/25/como-o-marxismo-leninismo-maoismo-compreende-o-capitalismo-burocratico/"
@@ -643,6 +729,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1952",
     "original": "https://www.marxists.org/portugues/stalin/1952/problemas/index.htm"
@@ -654,6 +741,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 9 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1941-1952",
     "original": "https://valedospomares.wordpress.com/2024/07/12/traducao-cinco-conversas-com-economistas-sovieticos-1941-1952/"
@@ -664,7 +752,8 @@ const registrosGuia = [
     "referencia": "Reading Notes On The Soviet Text Political Economy - Mao Zedong, 1962",
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
-    "nota": "Guia de estudos · página 9 do PDF",
+    "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1962",
     "original": "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_64.htm"
@@ -675,7 +764,8 @@ const registrosGuia = [
     "referencia": "Manuscritos Econômicos e Filosóficos - Karl Marx, 1844",
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
-    "nota": "Guia de estudos · página 9 do PDF",
+    "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1844",
     "original": "https://www.marxists.org/portugues/marx/1844/manuscritos/index.htm"
@@ -687,6 +777,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1858",
     "original": "https://edisciplinas.usp.br/pluginfile.php/5668741/mod_resource/content/1/MARX_%20Grundrisse%20Manuscritos%20Econ%C3%B4micos%20%281%29.pdf"
@@ -698,6 +789,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1859",
     "original": "https://gpect.files.wordpress.com/2013/11/contribuicao_a_critica_da_economia_politica.pdf"
@@ -709,6 +801,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1865",
     "original": "https://www.marxists.org/portugues/marx/1865/salario/index.htm"
@@ -720,6 +813,7 @@ const registrosGuia = [
     "assunto": "Seção 3 – Economia Política",
     "secao": "Seção 3 – Economia Política",
     "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1867",
     "original": "https://www.gepec.ufscar.br/publicacoes/livros-e-colecoes/marx-e-engels/o-capital-livro-1.pdf",
@@ -736,6 +830,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1871",
     "original": "https://www.ebooksbrasil.org/adobeebook/guerracivil.pdf"
@@ -747,6 +842,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 10 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1975",
     "original": "https://www.marxists.org/portugues/marx/1875/gotha/index.htm"
@@ -757,7 +853,8 @@ const registrosGuia = [
     "referencia": "Que Fazer - Vladimir Lenin, 1902",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 10 do PDF",
+    "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1902",
     "original": "https://www.marxists.org/portugues/lenin/1902/quefazer/"
@@ -768,7 +865,8 @@ const registrosGuia = [
     "referencia": "Um Passo para Frente, Dois Passos Para Trás - Vladimir Lenin, 1904",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 10 do PDF",
+    "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1904",
     "original": "https://www.marxists.org/portugues/lenin/1904/passo/index.htm"
@@ -779,8 +877,22 @@ const registrosGuia = [
     "referencia": "Duas Táticas da Social Democracia Na Revolução Democrática, 1905",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 10 do PDF",
+    "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/lenin/1905/taticas/index.htm"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "A Guerra de Guerrilhas",
+    "referencia": "A Guerra de Guerrilhas - Vladimir Lenin, 1906",
+    "assunto": "Seção 4 – Socialismo Científico",
+    "secao": "Seção 4 – Socialismo Científico",
+    "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Vladimir Lenin",
+    "ano": "1906",
+    "original": "https://www.marxists.org/portugues/lenin/1906/09/30.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -789,6 +901,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1914",
     "original": "https://www.marxists.org/portugues/lenin/1914/05/unidade/index.htm"
@@ -800,6 +913,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1916",
     "original": "https://www.marxists.org/portugues/lenin/1916/09/programa.htm"
@@ -811,6 +925,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1917",
     "original": "https://www.marxists.org/portugues/lenin/1917/04/23.htm"
@@ -822,6 +937,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1939",
     "original": "https://www.marxists.org/portugues/mao/1939/10/04-01.htm"
@@ -833,6 +949,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Peru",
     "ano": "1988",
     "original": "https://serviraopovo.com.br/2021/09/25/linha-de-construcao-dos-tres-instrumentos-da-revolucao-partido-comunista-do-peru-1988/"
@@ -844,6 +961,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Peru",
     "ano": "1988",
     "original": "https://serviraopovo.com.br/2021/09/25/linha-de-massas-partido-comunista-do-peru-1988/"
@@ -855,6 +973,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 11 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “The Masses”",
     "ano": "2023",
     "original": "https://the-masses.org/2023/09/14/some-critical-remarks-on-the-fight-for-a-united-maoist-movement/"
@@ -865,7 +984,8 @@ const registrosGuia = [
     "referencia": "Sobre a Eliminação das Concepções Erradas no Seio do Partido - Mao Zedong, 1929",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 11 do PDF",
+    "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1929",
     "original": "https://www.marxists.org/portugues/mao/1929/12/elimina.htm"
@@ -876,7 +996,8 @@ const registrosGuia = [
     "referencia": "Contra o Culto aos Livros - Mao Zedong, 1930",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 11 do PDF",
+    "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1930",
     "original": "https://serviraopovo.com.br/2015/11/18/contra-o-culto-dos-livros-mao-tsetung/"
@@ -887,7 +1008,8 @@ const registrosGuia = [
     "referencia": "Contra o Liberalismo - Mao Zedong, 1937",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 11 do PDF",
+    "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1937",
     "original": "https://www.marxists.org/portugues/mao/1937/09/07.htm"
@@ -898,7 +1020,8 @@ const registrosGuia = [
     "referencia": "Contra o Estilo Clichê de Partido - Mao Zedong, 1942",
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 11 do PDF",
+    "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1942",
     "original": "https://www.marxists.org/portugues/mao/1942/02/08.htm"
@@ -910,6 +1033,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1943",
     "original": "https://www.marxists.org/portugues/mao/1943/06/01.htm"
@@ -921,6 +1045,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1937",
     "original": "https://www.marxists.org/portugues/mao/1938/05/guerra.htm"
@@ -932,6 +1057,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1937",
     "original": "https://www.marxists.org/portugues/mao/1938/05/prolongada.htm"
@@ -943,6 +1069,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Fração Vermelha",
     "ano": "2014",
     "original": "https://serviraopovo.com.br/2017/05/09/guerra-popular-e-revolucao-partido-comunista-do-brasil-fracao-vermelha/"
@@ -954,6 +1081,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Fração Vermelha",
     "ano": "2018",
     "original": "https://serviraopovo.com.br/2018/11/28/lenin-e-o-partido-comunista-militarizado-partido-comunista-do-brasil-fracao-vermelha/"
@@ -965,6 +1093,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tjen Folket Media",
     "ano": "2015-2019",
     "original": "https://tjen-folket.no/2019/08/16/debate-on-peoples-war/"
@@ -976,6 +1105,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 12 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tjen Folket Media",
     "ano": "2019",
     "original": "https://tjen-folket.no/2019/09/24/to-discard-peoples-war-is-to-discard-the-proletarian-revolution-part-1/",
@@ -989,7 +1119,8 @@ const registrosGuia = [
     "referencia": "Revolução de Outubro foi uma Guerra Popular - Yitzhak Raikhman, 2018",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 12 do PDF",
+    "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Yitzhak Raikhman",
     "ano": "2018",
     "original": "https://ocaminhodarebeliao.wixsite.com/ocaminhodarebeliao/post/revolu%C3%A7%C3%A3o-de-outubro-foi-uma-guerra-popular"
@@ -1000,7 +1131,8 @@ const registrosGuia = [
     "referencia": "Estado e a Revolução - Vladimir Lenin, 1917",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 12 do PDF",
+    "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1917",
     "original": "https://www.marxists.org/portugues/lenin/1917/08/estadoerevolucao/"
@@ -1012,6 +1144,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1917",
     "original": "https://www.marxists.org/portugues/lenin/1917/09/29-1.htm"
@@ -1023,6 +1156,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1918",
     "original": "https://www.marxists.org/portugues/lenin/1918/04/26.htm"
@@ -1034,6 +1168,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1919",
     "original": "https://www.marxists.org/portugues/lenin/1919/03/04.htm"
@@ -1045,6 +1180,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1940",
     "original": "https://www.marxists.org/portugues/mao/1940/01/15.htm"
@@ -1056,6 +1192,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1949",
     "original": "https://www.marxists.org/portugues/mao/1949/mes/ditadura.htm"
@@ -1067,6 +1204,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albania Today",
     "ano": "1973",
     "original": "http://ciml.250x.com/archive/pla/english/at_1973_4_socialism_without_developed_stage_of_the_country.html"
@@ -1078,6 +1216,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 13 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1957",
     "original": "https://www.marxists.org/portugues/mao/1957/02/27.htm"
@@ -1088,7 +1227,8 @@ const registrosGuia = [
     "referencia": "Talk At An Enlarged Working Conference Convened By The Central Committee Of The Communist Party Of China - Mao Zedong, 1962",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 13 do PDF",
+    "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1962",
     "original": "https://www.marxists.org/reference/archive/mao/selected-works/volume-8/mswv8_62.htm"
@@ -1099,7 +1239,8 @@ const registrosGuia = [
     "referencia": "Talk At The First Plenum Of The Ninth Central Committee Of The Chinese Communist Party - Mao Zedong, 1969",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Guerra Popular Prolongada",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 13 do PDF",
+    "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1969",
     "original": "https://www.marxists.org/reference/archive/mao/selected-works/volume-9/mswv9_83.htm"
@@ -1110,7 +1251,8 @@ const registrosGuia = [
     "referencia": "Decisões do Comitê Central do Partido Comunista Chinês quanto a Grande Revolução Cultural Proletária - Partido Comunista da China, 1966",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 13 do PDF",
+    "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da China",
     "ano": "1966",
     "original": "https://serviraopovo.com.br/2015/08/11/decisoes-do-comite-central-do-partido-comunista-chines-quanto-a-grande-revolucao-cultural-proletaria/"
@@ -1122,6 +1264,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Editorial Hongqi",
     "ano": "1966",
     "original": "https://www.marxists.org/subject/china/peking-review/1966/PR1966-25f.htm"
@@ -1133,6 +1276,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Renmin Ribao",
     "ano": "1967",
     "original": "http://massline.org/PekingReview/PR1967/PR1967-01i.htm"
@@ -1144,6 +1288,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Editorial Hongqi",
     "ano": "1967",
     "original": "https://www.marxists.org/subject/china/peking-review/1967/PR1967-06c.htm"
@@ -1155,6 +1300,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Editorial Hongqi",
     "ano": "1968",
     "original": "http://www.marx2mao.com/Other/RTOC68.html"
@@ -1166,6 +1312,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 14 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Zhang Chunqiao",
     "ano": "1975",
     "original": "https://serviraopovo.com.br/2016/02/11/acerca-da-ditadura-onimoda-sobre-a-burguesia-chang-chun-chiao/"
@@ -1176,7 +1323,8 @@ const registrosGuia = [
     "referencia": "A Grande Revolução Cultural Brilhará Para Sempre! - Partido Comunista da China, 1976",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 14 do PDF",
+    "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da China",
     "ano": "1976",
     "original": "https://serviraopovo.com.br/2015/08/16/a-grande-revolucao-cultural-brilhara-para-sempre-10o-aniversario-da-revolucao-cultural-partido-comunista-chines/"
@@ -1187,7 +1335,8 @@ const registrosGuia = [
     "referencia": "Chairman Mao’s Primary Directives - Mao Zedong, 1975-1976",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 14 do PDF",
+    "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1975-1976",
     "original": "https://bannedthought.net/USA/MCU/RedPages/issue_two/chairman-maos-primary-directives/#fnref:7"
@@ -1198,7 +1347,8 @@ const registrosGuia = [
     "referencia": "Teses para o II Congresso da Internacional Comunista - Vladimir Lenin, 1920",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 14 do PDF",
+    "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1920",
     "original": "https://www.marxists.org/portugues/lenin/1920/07/14.htm"
@@ -1210,6 +1360,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/lenin/1921/01/26.htm"
   },
   {
@@ -1219,6 +1370,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1921",
     "original": "https://www.marxists.org/archive/lenin/works/1921/10thcong/index.htm"
@@ -1230,6 +1382,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1921",
     "original": "https://www.marxists.org/portugues/lenin/1921/04/21.htm"
@@ -1241,6 +1394,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/archive/lenin/works/1921/jun/12.htm"
   },
   {
@@ -1250,6 +1404,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1922",
     "original": "https://www.marxists.org/portugues/lenin/1922/01/04.htm"
@@ -1261,6 +1416,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1924",
     "original": "https://www.marxists.org/portugues/stalin/1924/09/20.htm"
@@ -1272,6 +1428,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1925/06/09.htm"
   },
   {
@@ -1281,6 +1438,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 15 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1927",
     "original": "https://www.marxists.org/portugues/stalin/1927/09/09.pdf"
@@ -1291,7 +1449,8 @@ const registrosGuia = [
     "referencia": "Caráter Internacional da Revolução de Outubro - Josef Stalin, 1927",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 15 do PDF",
+    "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1927",
     "original": "https://www.marxists.org/portugues/stalin/1927/11/07-01.htm"
@@ -1302,7 +1461,8 @@ const registrosGuia = [
     "referencia": "Speech Delivered at the Eighth Congress of the All-Union Leninist Young Communist League - Josef Stalin, 1928",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 15 do PDF",
+    "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1928",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1928/05/16.htm#1"
@@ -1313,7 +1473,8 @@ const registrosGuia = [
     "referencia": "Contra a vulgarização da autocrítica - Josef Stalin, 1928",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 15 do PDF",
+    "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1928",
     "original": "https://www.novacultura.info/post/2022/09/22/stalin-contra-a-vulgarizacao-da-autocritica"
@@ -1325,6 +1486,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1929",
     "original": "https://www.marxists.org/portugues/stalin/1929/12/28.htm"
@@ -1336,6 +1498,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1931",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1931/dec/13.htm"
@@ -1347,6 +1510,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1933",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1933/01/07.htm"
@@ -1358,6 +1522,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1934",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1934/01/26.htm"
@@ -1369,6 +1534,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1934",
     "original": "https://www.marxists.org/portugues/stalin/1934/07/23.htm"
@@ -1380,6 +1546,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1936",
     "original": "https://www.novacultura.info/post/2019/12/12/entrevista-de-stalin-a-roy-howard"
@@ -1391,6 +1558,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 16 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1936",
     "original": "https://www.marxists.org/portugues/stalin/1936/11/25.htm"
@@ -1401,7 +1569,8 @@ const registrosGuia = [
     "referencia": "O Marxismo e o Problema Nacional e Colonial - Josef Stalin, 1913-1936",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 16 do PDF",
+    "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1913-1936",
     "original": "https://www.marxists.org/portugues/stalin/obras/problema/index.htm"
@@ -1412,7 +1581,8 @@ const registrosGuia = [
     "referencia": "Teses Acerca do Movimento Revolucionário nos Países Coloniais e Semi-Coloniais - Comintern, 1928",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 16 do PDF",
+    "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Comintern",
     "ano": "1928",
     "original": "https://www.marxists.org/portugues/tematica/1928/09/teses_comintern.htm"
@@ -1423,7 +1593,8 @@ const registrosGuia = [
     "referencia": "О недостатках партийной работы и мерах ликвидации троцкистских и иных двурушников: Доклад на Пленуме ЦК ВКП(б) - Josef Stalin, 1937",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 16 do PDF",
+    "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1937",
     "original": "https://c21ch.newcastle.edu.au/stalin/t14/t14_42.htm"
@@ -1435,6 +1606,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1937",
     "original": "https://c21ch.newcastle.edu.au/stalin/t14/t14_43.htm"
@@ -1446,6 +1618,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1937",
     "original": "https://valedospomares.wordpress.com/2024/07/13/entrevista-com-lion-feuchtwanger-1937/"
@@ -1457,6 +1630,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1939",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1939/03/10.htm"
@@ -1468,6 +1642,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1946",
     "original": "https://www.marxists.org/portugues/stalin/1946/02/09.htm"
@@ -1479,6 +1654,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1951",
     "original": "https://www.revolutionarydemocracy.org/rdv9n2/stalin.htm"
@@ -1490,6 +1666,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1950-1951",
     "original": "https://www.marxists.org/history/erol/uk.postww2/stalin-pollitt.pdf"
@@ -1501,6 +1678,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1951",
     "original": "https://www.revolutionarydemocracy.org/rdv12n2/cpi2.htm"
@@ -1512,6 +1690,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 17 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://revolutionarydemocracy.org/rdv8n1/stalin.htm"
   },
   {
@@ -1520,7 +1699,8 @@ const registrosGuia = [
     "referencia": "19th Congress of the CPSU (B), 1952",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 17 do PDF",
+    "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "original": "http://ciml.250x.com/archive/cpsu/english/1952_19th_congress_cpsu-b_documents.pdf"
   },
   {
@@ -1529,7 +1709,8 @@ const registrosGuia = [
     "referencia": "Selected Works of Andrei Zhdanov",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 17 do PDF",
+    "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://november8ph.ca/zhdanov-selected-works/"
   },
   {
@@ -1538,7 +1719,8 @@ const registrosGuia = [
     "referencia": "Strengthen and Democratize The People's Power - Enver Hoxha, 1952 (pag.288-307)",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 17 do PDF",
+    "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1952",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol2.pdf"
@@ -1550,6 +1732,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1963",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol3.pdf"
@@ -1561,6 +1744,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1968",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol4.pdf"
@@ -1572,6 +1756,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1975",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol4.pdf"
@@ -1583,6 +1768,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1978",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol5.pdf"
@@ -1594,6 +1780,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1980",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol6.pdf"
@@ -1605,6 +1792,7 @@ const registrosGuia = [
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
     "nota": "Guia de estudos · página 18 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Samora Machel",
     "ano": "1976",
     "original": "https://www.marxists.org/portugues/machel/1976/11/05.pdf"
@@ -1615,7 +1803,8 @@ const registrosGuia = [
     "referencia": "A Luta das Classes Trabalhadoras é Para Derrubar a Burguesia - Samora Machel, 1976",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 18 do PDF",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Samora Machel",
     "ano": "1976",
     "original": "https://www.marxists.org/portugues/machel/1976/12/26.pdf"
@@ -1626,7 +1815,8 @@ const registrosGuia = [
     "referencia": "Socialism and the Individual - M.D Kammari, 1950",
     "assunto": "Seção 4 – Socialismo Científico · Sobre a Grande Revolução Cultural Proletária",
     "secao": "Seção 4 – Socialismo Científico",
-    "nota": "Guia de estudos · página 18 do PDF",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "M.D Kammari",
     "ano": "1950",
     "original": "https://november8ph.ca/wp-content/uploads/2022/04/socialism-and-the-individual.pdf"
@@ -1637,7 +1827,8 @@ const registrosGuia = [
     "referencia": "Sobre o Marxismo na Linguística - Josef Stalin, 1950",
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
-    "nota": "Guia de estudos · página 18 do PDF",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1950",
     "original": "https://www.marxists.org/portugues/stalin/1950/06/20.htm"
@@ -1649,6 +1840,7 @@ const registrosGuia = [
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
     "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Friedrich Engels",
     "ano": "1884",
     "original": "https://www.marxists.org/portugues/marx/1884/origem/index.htm"
@@ -1660,9 +1852,23 @@ const registrosGuia = [
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
     "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1850",
     "original": "https://www.marxists.org/portugues/marx/1850/11/lutas_class/index.htm"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "A Comuna de Paris de 1871",
+    "referencia": "A Comuna de Paris de 1871 - I. Galkin, 1946",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "I. Galkin",
+    "ano": "1946",
+    "original": "https://www.novacultura.info/post/2024/03/18/a-comuna-de-paris-de-1871",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -1671,6 +1877,7 @@ const registrosGuia = [
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
     "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1952",
     "original": "https://www.marxists.org/portugues/marx/1852/brumario/index.htm"
@@ -1682,6 +1889,7 @@ const registrosGuia = [
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
     "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Olivier Lissagaray",
     "ano": "1876",
     "original": "https://www.marxists.org/history/france/archive/lissagaray/index.htm"
@@ -1693,6 +1901,7 @@ const registrosGuia = [
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
     "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Christopher Hill",
     "ano": "1940",
     "original": "https://www.marxists.org/archive/hill-christopher/english-revolution/index.htm"
@@ -1704,6 +1913,7 @@ const registrosGuia = [
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
     "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Max Beer",
     "ano": "1944",
     "original": "https://www.marxists.org/portugues/beer/ano/historia/index.htm"
@@ -1714,7 +1924,8 @@ const registrosGuia = [
     "referencia": "Histoire du mouvement ouvrier - Parti Communiste Maoïste de France (PCmF), 2013",
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
-    "nota": "Guia de estudos · página 19 do PDF",
+    "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Parti Communiste Maoïste de France (PCmF)",
     "ano": "2013",
     "original": "https://drive.google.com/file/d/1M_egg3p-xjxMZBEwiHbYxjgyrjqbvTgH/view"
@@ -1725,7 +1936,8 @@ const registrosGuia = [
     "referencia": "História do Mundo Volume I e II - Albert Manfred, 1977",
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
-    "nota": "Guia de estudos · página 19 do PDF",
+    "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albert Manfred",
     "ano": "1977",
     "original": "https://www.marxists.org/portugues/manfred/historia/v01/index.htm",
@@ -1739,7 +1951,8 @@ const registrosGuia = [
     "referencia": "Bourgeois Nations and Socialist Nations — V. Kozlov, 1954",
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
-    "nota": "Guia de estudos · página 19 do PDF",
+    "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "V. Kozlov",
     "ano": "1954",
     "original": "https://november8ph.ca/wp-content/uploads/2023/08/bourgeois-and-socialist-nations.pdf"
@@ -1750,10 +1963,24 @@ const registrosGuia = [
     "referencia": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme - Blog “Matérialisme Dialectique”",
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
-    "nota": "Guia de estudos · página 19 do PDF",
+    "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Matérialisme Dialectique”",
     "ano": "",
     "original": "https://materialisme-dialectique.com/"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Karl Marx sobre a religião",
+    "referencia": "Karl Marx sobre a religião - Yemelyan Yaroslavsky, 1941",
+    "assunto": "Seção 6 – Marxismo e Ateísmo",
+    "secao": "Seção 6 – Marxismo e Ateísmo",
+    "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Yemelyan Yaroslavsky",
+    "ano": "1941",
+    "original": "https://www.marxists.org/portugues/yaroslavsky/1941/mes/40.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -1762,6 +1989,7 @@ const registrosGuia = [
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1909",
     "original": "https://www.marxists.org/portugues/lenin/1909/05/26.htm"
@@ -1773,6 +2001,7 @@ const registrosGuia = [
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1922",
     "original": "https://www.marxists.org/portugues/lenin/1922/03/12-1.htm"
@@ -1780,13 +2009,15 @@ const registrosGuia = [
   {
     "colecao": "guia",
     "titulo": "Resolução do Terceiro Plenário do CIC Sobre a Atitude Comunista em Relação a à Religião",
-    "referencia": "Resolução do Terceiro Plenário do CIC Sobre a Atitude Comunista em Relação a à Religião- Comintern, 1923",
+    "referencia": "Resolução do Terceiro Plenário do CIC Sobre a Atitude Comunista em Relação a à Religião - Comintern, 1923",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Comintern",
     "ano": "1923",
-    "original": "https://valedospomares.wordpress.com/2024/07/13/resolucao-do-terceiro-plenario-do-cic-sobre-a-atitude-comunista-emrelacao-a-religiao/"
+    "original": "https://valedospomares.wordpress.com/2024/07/13/resolucao-do-terceiro-plenario-do-cic-sobre-a-atitude-comunista-emrelacao-a-religiao/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -1795,6 +2026,7 @@ const registrosGuia = [
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "N.I. Bukharin e E. Preobrazhensky",
     "ano": "1920",
     "original": "https://www.marxists.org/archive/bukharin/works/1920/abc/11.htm"
@@ -1805,7 +2037,8 @@ const registrosGuia = [
     "referencia": "The Conflict Between Communism and Religion - Leslie Mason, 1924",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 20 do PDF",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Leslie Mason",
     "ano": "1924",
     "original": "https://www.marxists.org/history/international/comintern/sections/britain/periodicals/communist_review/1924/02/mason.htm"
@@ -1816,7 +2049,8 @@ const registrosGuia = [
     "referencia": "Reply to Questionnaire From the Journal Mercure de France on the Future of Religion - Georgi Plekhanov, 1907",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 20 do PDF",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1907",
     "original": "https://www.marxists.org/archive/plekhanov/1907/future-religion.htm"
@@ -1827,7 +2061,8 @@ const registrosGuia = [
     "referencia": "Synopsis of Lecture ‘Scientific Socialism and Religion’ - Georgi Plekhanov, 1904",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 20 do PDF",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1904",
     "original": "https://www.marxists.org/archive/plekhanov/1904/religion-socialism.htm"
@@ -1838,7 +2073,8 @@ const registrosGuia = [
     "referencia": "On the So-Called Religious Seekings in Russia - Georgi Plekhanov, 1909",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 20 do PDF",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1909",
     "original": "https://www.marxists.org/archive/plekhanov/1909/religion/index.htm"
@@ -1846,13 +2082,28 @@ const registrosGuia = [
   {
     "colecao": "guia",
     "titulo": "A Religião na URSS",
-    "referencia": "A Religião na URSS - E. Yaroslavsky, 1934",
+    "referencia": "A Religião na URSS - Emelyan Yaroslavsky, 1934",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 20 do PDF",
-    "autor": "E. Yaroslavsky",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Emelyan Yaroslavsky",
     "ano": "1934",
-    "original": "https://www.marxists.org/portugues/iaroslavski/1934/mes/religiao/index.htm"
+    "original": "https://www.marxists.org/portugues/yaroslavsky/1934/mes/religiao/index.htm",
+    "edicaoStatus": "Referência atualizada na revisão"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Os resquícios religiosos e as tarefas da agitação e propaganda ateísta e antirreligiosa",
+    "referencia": "Os resquícios religiosos e as tarefas da agitação e propaganda ateísta e antirreligiosa - Emelyan Yaroslavsky, 1937",
+    "assunto": "Seção 6 – Marxismo e Ateísmo",
+    "secao": "Seção 6 – Marxismo e Ateísmo",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Emelyan Yaroslavsky",
+    "ano": "1937",
+    "original": "https://www.marxists.org/portugues/yaroslavsky/1937/07/14.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -1860,7 +2111,8 @@ const registrosGuia = [
     "referencia": "Freedom of Conscience - Albania Today, 1974",
     "assunto": "Seção 6 – Marxismo e Ateísmo",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 20 do PDF",
+    "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albania Today",
     "ano": "1974",
     "original": "http://ciml.250x.com/archive/pla/english/at_1974_2_freedom_of_conscience.pdf"
@@ -1872,6 +2124,7 @@ const registrosGuia = [
     "assunto": "Seção 6 – Marxismo e Ateísmo · Liberdade Religiosa na União Soviética",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "В. Карпов",
     "ano": "2006",
     "original": "https://stalinism.ru/stalin-i-tserkov/stalin-i-tserkovstalin-i-russkaya-pravoslavnaya-tserkov.html"
@@ -1883,6 +2136,7 @@ const registrosGuia = [
     "assunto": "Seção 6 – Marxismo e Ateísmo · Liberdade Religiosa na União Soviética",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Corliss Lamont",
     "ano": "1936",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/soviet-russia-and-religion-by-corliss-lamont-1936"
@@ -1894,6 +2148,7 @@ const registrosGuia = [
     "assunto": "Seção 6 – Marxismo e Ateísmo · Liberdade Religiosa na União Soviética",
     "secao": "Seção 6 – Marxismo e Ateísmo",
     "nota": "Guia de estudos · página 21 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rev. Willian Howard Melish",
     "ano": "1945",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/religion-today-in-the-u-s-s-r-by-rev-willian-howard-melish-1945"
@@ -1904,7 +2159,8 @@ const registrosGuia = [
     "referencia": "Freedom of religion in the U.S.S.R. - G. Spasov, 1951",
     "assunto": "Seção 6 – Marxismo e Ateísmo · Liberdade Religiosa na União Soviética",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 21 do PDF",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "G. Spasov",
     "ano": "1951",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/freedom-of-religion-in-the-u-s-s-r-by-g-spasov-1951"
@@ -1915,7 +2171,8 @@ const registrosGuia = [
     "referencia": "Existe Liberdade Religiosa na União Soviética? - Conselho Nacional de Amizade Americano-Soviético, 1951",
     "assunto": "Seção 6 – Marxismo e Ateísmo · Liberdade Religiosa na União Soviética",
     "secao": "Seção 6 – Marxismo e Ateísmo",
-    "nota": "Guia de estudos · página 21 do PDF",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Conselho Nacional de Amizade Americano-Soviético",
     "ano": "1951",
     "original": "https://valedospomares.wordpress.com/2024/06/19/traducao-existe-liberdade-religiosa-na-uniao-sovietica-1950-1951/"
@@ -1926,7 +2183,8 @@ const registrosGuia = [
     "referencia": "Elecciones, No! Guerra Popular, Si! - Partido Comunista do Peru, 1990",
     "assunto": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
     "secao": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
-    "nota": "Guia de estudos · página 21 do PDF",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Peru",
     "ano": "1990",
     "original": "https://michaelharrison.org.uk/wp-content/uploads/2020/12/Elecciones-No-Guerra-Popular-Si.pdf"
@@ -1937,7 +2195,8 @@ const registrosGuia = [
     "referencia": "As Eleições Como Instrumento de Guerra Contrarrevolucionária - Blog “Struggle Sessions”, 2020",
     "assunto": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
     "secao": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
-    "nota": "Guia de estudos · página 21 do PDF",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Struggle Sessions”",
     "ano": "2020",
     "original": "https://valedospomares.wordpress.com/2024/08/13/traducao-as-eleicoes-como-instrumento-de-guerra-contrarrevolucionaria/"
@@ -1948,7 +2207,8 @@ const registrosGuia = [
     "referencia": "Eleição Não! Revolução Sim! - Frente Revolucionária de Defesa dos Direitos do Povo, 2015",
     "assunto": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
     "secao": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
-    "nota": "Guia de estudos · página 21 do PDF",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Frente Revolucionária de Defesa dos Direitos do Povo",
     "ano": "2015",
     "original": "https://serviraopovo.com.br/2015/07/22/eleicao-nao-revolucao-sim/"
@@ -1959,7 +2219,8 @@ const registrosGuia = [
     "referencia": "Fascismo, oportunismo e farsa eleitoral - Frente Revolucionária de Defesa dos Direitos do Povo, 2014",
     "assunto": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
     "secao": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
-    "nota": "Guia de estudos · página 21 do PDF",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Frente Revolucionária de Defesa dos Direitos do Povo",
     "ano": "2014",
     "original": "https://serviraopovo.com.br/2023/08/19/frente-revolucionaria-frddp-fascismo-oportunismo-e-farsa-eleitoral-resposta-a-jones-manoel-2014/"
@@ -1971,9 +2232,23 @@ const registrosGuia = [
     "assunto": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
     "secao": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
     "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Luta Continua”",
     "ano": "2020",
     "original": "https://lutacontinuablog.blogspot.com/2020/09/sobre-o-oportunismo-eleitoreiro-um.html"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Registro da conversa do Presidente Mao com a delegação comunista italiana (marxista-leninista)",
+    "referencia": "Registro da conversa do Presidente Mao com a delegação comunista italiana (marxista-leninista) - Mao Zedong, 1968",
+    "assunto": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
+    "secao": "Seção 7 – Sobre a Tática do Boicote Eleitoral",
+    "nota": "Guia de estudos · página 22 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Mao Zedong",
+    "ano": "1968",
+    "original": "https://www.marxists.org/chinese/maozedong/mia-chinese-mao-19680813b.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -1981,7 +2256,8 @@ const registrosGuia = [
     "referencia": "As Tarefas das Uniões da Juventude - Vladimir Lenin, 1920",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1920",
     "original": "https://www.marxists.org/portugues/lenin/1920/10/02.htm"
@@ -1992,7 +2268,8 @@ const registrosGuia = [
     "referencia": "A Educação Comunista - Mikhail Kalinin",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mikhail Kalinin",
     "ano": "",
     "original": "https://www.marxists.org/portugues/kalinin/livros/educa/index.htm"
@@ -2003,7 +2280,8 @@ const registrosGuia = [
     "referencia": "A Moral Comunista - V. Kolbanoski, 1947",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "V. Kolbanoski",
     "ano": "1947",
     "original": "https://www.marxists.org/portugues/tematica/rev_prob/17/moral.htm"
@@ -2014,7 +2292,8 @@ const registrosGuia = [
     "referencia": "A Formação da Moral Comunista- Nikolai Ivanovich Boldyriev, 1951",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nikolai Ivanovich Boldyriev",
     "ano": "1951",
     "original": "https://doceru.com/doc/n8xnvxss"
@@ -2025,7 +2304,8 @@ const registrosGuia = [
     "referencia": "A Luta Ideológica e a Educação do Homem Novo - Enver Hoxha, 1971",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1971",
     "original": "https://www.marxists.org/portugues/hoxha/1974/mes/educacao-homem-novo.htm"
@@ -2036,7 +2316,8 @@ const registrosGuia = [
     "referencia": "Anton Makarenko (compilado)",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "original": "http://www.dominiopublico.gov.br/download/texto/me4659.pdf"
   },
   {
@@ -2045,7 +2326,8 @@ const registrosGuia = [
     "referencia": "Lectures to Parents - Anton Makarenko, 1939",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anton Makarenko",
     "ano": "1939",
     "original": "https://www.marxists.org/reference/archive/makarenko/works/lectures/index.html"
@@ -2056,7 +2338,8 @@ const registrosGuia = [
     "referencia": "Problems of Soviet School Education - Anton Makarenko",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anton Makarenko",
     "ano": "",
     "original": "https://www.marxists.org/reference/archive/makarenko/works/problems-soviet-school-education.pdf"
@@ -2067,7 +2350,8 @@ const registrosGuia = [
     "referencia": "A Construção da Pedagogia Socialista - Nadejda Krupskaia",
     "assunto": "Seção 8 – Sobre a Educação e Moral Comunista",
     "secao": "Seção 8 – Sobre a Educação e Moral Comunista",
-    "nota": "Guia de estudos · página 22 do PDF",
+    "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nadejda Krupskaia",
     "ano": "",
     "original": "https://edisciplinas.usp.br/pluginfile.php/6695541/mod_resource/content/0/A%20constru%C3%A7%C3%A3o%20da%20pedagogia%20socialista%20by%20Nadezhda%20Konstantinovna%20Krupskaya%20%28z-lib.org%29.pdf"
@@ -2079,6 +2363,7 @@ const registrosGuia = [
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
     "nota": "Guia de estudos · página 23 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Marx e Engels (compilado)",
     "ano": "",
     "original": "https://edisciplinas.usp.br/pluginfile.php/7900892/mod_resource/content/1/Sobre%20literatura%20e%20arte.pdf"
@@ -2089,7 +2374,8 @@ const registrosGuia = [
     "referencia": "Trechos Escolhidos sobre Literatura e Arte - Marx, Engels, Lenin e Stalin (compilado)",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/freville/1936/literatura/index.htm"
   },
   {
@@ -2098,7 +2384,8 @@ const registrosGuia = [
     "referencia": "On Literature and Art - Vladimir Lenin (compilado)",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin (compilado)",
     "ano": "",
     "original": "http://ciml.250x.com/archive/lenin/english/lenin_on_literature_and_art.pdf"
@@ -2109,7 +2396,8 @@ const registrosGuia = [
     "referencia": "Intervenções nos Colóquios de Ien-An Sobre Literatura e Arte - Mao Zedong, 1942",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1942",
     "original": "https://www.marxists.org/portugues/mao/1942/05/23.htm"
@@ -2120,7 +2408,8 @@ const registrosGuia = [
     "referencia": "A criação artística das massas - Tsin Yen, 1972",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tsin Yen",
     "ano": "1972",
     "original": "https://anovademocracia.com.br/materias-impressas/a-criacao-artistica-das-massas/"
@@ -2131,7 +2420,8 @@ const registrosGuia = [
     "referencia": "Literatura Soviética: a mais rica em ideias, a literatura mais avançada - Andrei Zhdanov, 1934",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Andrei Zhdanov",
     "ano": "1934",
     "original": "https://www.marxists.org/portugues/zhdanov/1934/08/90.htm"
@@ -2142,7 +2432,8 @@ const registrosGuia = [
     "referencia": "As Tarefas da Literatura na Sociedade Soviética - Andrei Zhdanov, 1947",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Andrei Zhdanov",
     "ano": "1947",
     "original": "https://www.marxists.org/portugues/zhdanov/ano/mes/tarefas.htm"
@@ -2153,7 +2444,8 @@ const registrosGuia = [
     "referencia": "A Tendência Ideológica Da Música Soviética - Andrei Zhdanov, 1948",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 23 do PDF",
+    "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Andrei Zhdanov",
     "ano": "1948",
     "original": "https://www.marxists.org/portugues/zhdanov/ano/mes/musica.htm"
@@ -2165,6 +2457,7 @@ const registrosGuia = [
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
     "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Máximo Gorki",
     "ano": "1934",
     "original": "https://www.marxists.org/portugues/gorki/1934/mes/realismo.htm"
@@ -2176,6 +2469,7 @@ const registrosGuia = [
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
     "nota": "Guia de estudos · página 24 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Máximo Gorki",
     "ano": "1934",
     "original": "https://www.marxists.org/archive/gorky-maxim/1934/soviet-literature.htm"
@@ -2186,7 +2480,8 @@ const registrosGuia = [
     "referencia": "Arte, cultura e revolução no século XX - José Antonio Egido",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "José Antonio Egido",
     "ano": "",
     "original": "https://www.novacultura.info/post/2024/10/11/arte-cultura-e-revolucao-no-seculo-xx"
@@ -2197,7 +2492,8 @@ const registrosGuia = [
     "referencia": "Leninismo e Crítica da Arte - Mikhail Lifschitz, 1936",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mikhail Lifschitz",
     "ano": "1936",
     "original": "https://www.novacultura.info/post/2023/05/12/leninismo-e-critica-da-arte"
@@ -2208,7 +2504,8 @@ const registrosGuia = [
     "referencia": "O Caráter Popular da Arte e o Realismo - Bertolt Brecht",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bertolt Brecht",
     "ano": "",
     "original": "https://www.marxists.org/portugues/brecht/ano/mes/arte.htm"
@@ -2219,7 +2516,8 @@ const registrosGuia = [
     "referencia": "Brecht no teatro - Bertolt Brecht (compilado)",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bertolt Brecht (compilado)",
     "ano": "",
     "original": "https://www.marxists.org/portugues/brecht/ano/teatro/index.htm"
@@ -2230,7 +2528,8 @@ const registrosGuia = [
     "referencia": "On literature and art – 1949-1980 - Enver Hoxha (compilado)",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://michaelharrison.org.uk/wp-content/uploads/2024/09/On-Literature-and-Art-%E2%80%94-Enver-Hoxha.pdf"
   },
   {
@@ -2239,7 +2538,8 @@ const registrosGuia = [
     "referencia": "On socialist literature - Dritëro AGOLLI, 1979",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Dritëro AGOLLI",
     "ano": "1979",
     "original": "http://ciml.250x.com/archive/literature/english/agolli_socialist_literature.html"
@@ -2250,7 +2550,8 @@ const registrosGuia = [
     "referencia": "The Place of Folk Art in Socialist Artistic Culture - Prof. Alfred Uçi, 1984",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 24 do PDF",
+    "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Prof. Alfred Uçi",
     "ano": "1984",
     "original": "http://ciml.250x.com/archive/pla/english/alfred_uci_albanian_folklore.html"
@@ -2262,6 +2563,7 @@ const registrosGuia = [
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
     "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Osip Beskin",
     "ano": "1936",
     "original": "http://ciml.250x.com/archive/ussr/english/1936_the_place_of_art_in_the_soviet_union.pdf"
@@ -2273,6 +2575,7 @@ const registrosGuia = [
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
     "nota": "Guia de estudos · página 25 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Pravda",
     "ano": "1949",
     "original": "http://ciml.250x.com/archive/literature/english/pravda_criticism_theatre-group.html"
@@ -2283,7 +2586,8 @@ const registrosGuia = [
     "referencia": "To Trumpet Bourgeois Literature and Art is to Restore Capitalism - Shanghai Writing Group for Revolutionary Mass Criticism, 1971",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 25 do PDF",
+    "nota": "Guia de estudos · página 26 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Shanghai Writing Group for Revolutionary Mass Criticism",
     "ano": "1971",
     "original": "https://bannedthought.net/China/MaoEra/Arts/General/ToTrumpetBourgeoisArt-1971.pdf"
@@ -2294,7 +2598,8 @@ const registrosGuia = [
     "referencia": "Materialismo Histórico e as Artes - Georgi Plekhanov 1899",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 25 do PDF",
+    "nota": "Guia de estudos · página 26 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Plekhanov",
     "ano": "1899",
     "original": "https://www.marxists.org/archive/plekhanov/1899/arts.htm"
@@ -2305,7 +2610,8 @@ const registrosGuia = [
     "referencia": "Aesthetics and Revolution - Alliance ML",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 25 do PDF",
+    "nota": "Guia de estudos · página 26 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alliance ML",
     "ano": "",
     "original": "https://ml-review.ca/aml/AllianceIssues/A2004/ALLIANCE53.htm"
@@ -2316,7 +2622,8 @@ const registrosGuia = [
     "referencia": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme - Blog “Matérialisme Dialectique”",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 25 do PDF",
+    "nota": "Guia de estudos · página 26 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Matérialisme Dialectique”",
     "ano": "",
     "original": "https://materialisme-dialectique.com/"
@@ -2327,7 +2634,8 @@ const registrosGuia = [
     "referencia": "Obras literárias de diversos autores do realismo socialista disponibilizadas aqui:",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 25 do PDF",
+    "nota": "Guia de estudos · página 26 do PDF",
+    "edicao": "Revisão recebida",
     "original": "http://ciml.250x.com/archive/revolutionary_literature.html"
   },
   {
@@ -2336,7 +2644,8 @@ const registrosGuia = [
     "referencia": "O realismo socialista na pintura - Jornal “Hora do Povo”, 2019",
     "assunto": "Seção 9 – Realismo Socialista e Arte",
     "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 25 do PDF",
+    "nota": "Guia de estudos · página 26 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “Hora do Povo”",
     "ano": "2019",
     "original": "https://horadopovo.com.br/o-realismo-socialista-na-pintura-i-alexander-gerasimov/",
@@ -2359,7 +2668,8 @@ const registrosGuia = [
     "referencia": "Quem são os Amigos do Povo ? - Blog “Vale dos Pomares”",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 26 do PDF",
+    "nota": "Guia de estudos · página 27 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Vale dos Pomares”",
     "ano": "",
     "original": "https://valedospomares.wordpress.com/2024/02/26/quem-sao-os-amigos-do-povo/"
@@ -2370,7 +2680,8 @@ const registrosGuia = [
     "referencia": "Levantar alto a bandeira da Internacional Comunista e do seu VII Congresso - Partido Comunista do Brasil (P.C.B.), 2022",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 26 do PDF",
+    "nota": "Guia de estudos · página 27 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Brasil (P.C.B.)",
     "ano": "2022",
     "original": "https://serviraopovo.com.br/2022/01/05/partido-comunista-do-brasil-p-c-b-levantar-alto-a-bandeira-vermelha-da-ic-e-do-seu-vii-congresso/"
@@ -2381,7 +2692,8 @@ const registrosGuia = [
     "referencia": "Entrevista - Georgi Dimitrov, 1935",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 26 do PDF",
+    "nota": "Guia de estudos · página 27 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Dimitrov",
     "ano": "1935",
     "original": "https://www.marxists.org/portugues/dimitrov/1935/08/20-1.htm"
@@ -2392,7 +2704,8 @@ const registrosGuia = [
     "referencia": "The United Front, The Struggle Against Fascism and War - Georgi Dimitrov, 1938",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 26 do PDF",
+    "nota": "Guia de estudos · página 27 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Dimitrov",
     "ano": "1938",
     "original": "https://www.revolutionarydemocracy.org/archive/dimitrov.pdf"
@@ -2404,6 +2717,7 @@ const registrosGuia = [
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "nota": "Guia de estudos · página 27 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Peru",
     "ano": "2011",
     "original": "https://valedospomares.wordpress.com/2024/08/06/traducao-sobre-o-fascismo-reacao-em-toda-linha-partido-comunista-do-peru/"
@@ -2415,6 +2729,7 @@ const registrosGuia = [
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "nota": "Guia de estudos · página 27 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Abram Deborin",
     "ano": "1936",
     "original": "https://www.marxists.org/archive/deborin/1936/fascism.htm"
@@ -2425,7 +2740,8 @@ const registrosGuia = [
     "referencia": "Presidente Gonzalo sobre o processo de reacionarização do Estado burguês - Blog “Nuevo Peru”, 2017",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Nuevo Peru”",
     "ano": "2017",
     "original": "https://serviraopovo.com.br/2017/02/15/presidente-gonzalo-sobre-o-processo-de-reacionarizacao-do-estado-burgues/"
@@ -2436,7 +2752,8 @@ const registrosGuia = [
     "referencia": "The Blueprint of People’s Democratic Governance - Saed Teymuri, 2023",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Blueprint-PD.htm"
@@ -2447,7 +2764,8 @@ const registrosGuia = [
     "referencia": "Concluding Speech before the 5th Congress of the BCP - Georgi Dimitrov, 1948",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Georgi Dimitrov",
     "ano": "1948",
     "original": "https://www.marxists.org/reference/archive/dimitrov/works/1948/concl.htm"
@@ -2458,7 +2776,8 @@ const registrosGuia = [
     "referencia": "People’s Front and People’s Democracy - William Z. Foster, 1950",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Z. Foster",
     "ano": "1950",
     "original": "http://ciml.250x.com/archive/cominform/english/cominform_organ_1950_august_11_number_92.html"
@@ -2469,10 +2788,24 @@ const registrosGuia = [
     "referencia": "O Tipo de Estado da Democracia Popular - Matyas Rakosi, 1949",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Matyas Rakosi",
     "ano": "1949",
     "original": "https://www.marxists.org/portugues/rakosi/ano/mes/tipo.htm"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Pela Paz, a Democracia e a Independência dos Povos",
+    "referencia": "Pela Paz, a Democracia e a Independência dos Povos - Andrei Zhdanov, 1947",
+    "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
+    "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Andrei Zhdanov",
+    "ano": "1947",
+    "original": "https://www.marxists.org/portugues/zhdanov/1947/09/paz.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -2480,7 +2813,8 @@ const registrosGuia = [
     "referencia": "People's Democracy - Jornal “Revolutionary Democracy”",
     "assunto": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
     "secao": "Seção 10 – Sobre a Frente Única, o Fascismo e a Democracia Popular",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “Revolutionary Democracy”",
     "ano": "",
     "original": "https://www.revolutionarydemocracy.org/archive/index.htm#pd"
@@ -2491,7 +2825,8 @@ const registrosGuia = [
     "referencia": "Communist International Marxist-Leninist-Maoist Online Newspaper",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://ci-ic.org/"
   },
   {
@@ -2500,7 +2835,8 @@ const registrosGuia = [
     "referencia": "I. - II. - III. International and the Communist World Movement",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 27 do PDF",
+    "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "II. - III. International and the Communist World Movement",
     "ano": "",
     "original": "http://ciml.250x.com/archive/internationals.html"
@@ -2512,6 +2848,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Z. Foster",
     "ano": "1948",
     "original": "https://redstarpublishers.org/Foster3I.pdf"
@@ -2523,6 +2860,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 28 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “A Nova Democracia”",
     "ano": "2017",
     "original": "https://anovademocracia.com.br/materias-impressas/guerras-populares-ao-redor-do-mundo/"
@@ -2533,7 +2871,8 @@ const registrosGuia = [
     "referencia": "When We Ride On Our Enemies - Kenny Lake, 2021",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 28 do PDF",
+    "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Kenny Lake",
     "ano": "2021",
     "original": "https://revolutionaryinitiative.files.wordpress.com/2021/02/when-we-ride.pdf"
@@ -2544,7 +2883,8 @@ const registrosGuia = [
     "referencia": "Guerras Populares em Desenvolvimento - Canal do Youtube “João Pedro Fragoso - Rompendo com Velhas Ideias”, 2024",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 28 do PDF",
+    "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rompendo com Velhas Ideias”",
     "ano": "2024",
     "original": "https://www.youtube.com/playlist?list=PLMEM-zKbD12MdcTxTU1pDKz3jasSZAuIG"
@@ -2555,7 +2895,8 @@ const registrosGuia = [
     "referencia": "Against Avakianism - Ajith, 2017",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 28 do PDF",
+    "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ajith",
     "ano": "2017",
     "original": "https://foreignlanguages.press/wp-content/uploads/2021/11/S09-Against-Avakianism-5th-Printing.pdf"
@@ -2566,10 +2907,12 @@ const registrosGuia = [
     "referencia": "A Revolução de Nova Democracia é a força principal da Revolução Proletária Mundial - Partido Comunista do Brasil ( P.C.B), 2023",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 28 do PDF",
+    "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Brasil ( P.C.B)",
     "ano": "2023",
-    "original": "https://serviraopovo.com.br/2023/12/27/a-revolucao-de-nova-democracia-e-a-forca-principal-da-revolucao-proletaria-mundial-partido-comunista-do-brasil-p-c-b-dezembro-de-2023/"
+    "original": "https://serviraopovo.com.br/2024/07/15/a-revolucao-de-nova-democracia-e-a-forca-principal-da-revolucao-proletaria-mundial-partido-comunista-do-brasil-p-c-b-dezembro-de-2023/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -2577,7 +2920,8 @@ const registrosGuia = [
     "referencia": "Documents of the Communist Party of Peru - Blog “Left side of the road”",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 28 do PDF",
+    "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Left side of the road”",
     "ano": "",
     "original": "https://michaelharrison.org.uk/2020/12/documents-of-the-communist-party-of-peru/"
@@ -2588,7 +2932,8 @@ const registrosGuia = [
     "referencia": "FOGO nos ANDES! A história da GUERRA POPULAR no PERU (REVOLUÇÃO PERUANA e SENDERO LUMINOSO) - Canal do Youtube “João Pedro Fragoso - Rompendo com Velhas Ideias”, 2024",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 28 do PDF",
+    "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rompendo com Velhas Ideias”",
     "ano": "2024",
     "original": "https://www.youtube.com/watch?v=MKQffXlaBW0"
@@ -2600,6 +2945,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 29 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Luis Arce Borja",
     "ano": "2009",
     "original": "https://annas-archive.org/md5/66b36dc8f4f589f52b620e643da04a62"
@@ -2610,7 +2956,8 @@ const registrosGuia = [
     "referencia": "Sendero Luminoso: Fogo nos Andes - Rosana Bond, 1991",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rosana Bond",
     "ano": "1991",
     "original": "https://drive.google.com/file/d/10VhTwgXD-vccmAHNKMWwV2k9syiwGH9L/view?usp=sharing"
@@ -2621,7 +2968,8 @@ const registrosGuia = [
     "referencia": "Peru: Do Império dos Incas ao Império da Cocaína - Rosana Bond, 2004",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rosana Bond",
     "ano": "2004",
     "original": "https://drive.google.com/file/d/13Fy95clzJS8ymz-RATfBY6aVby6OF5jr/view?usp=drive_link"
@@ -2632,7 +2980,8 @@ const registrosGuia = [
     "referencia": "Revolutionary Movements in Latin America. Chapter 2 - Cynthia McClintock, 1998",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Cynthia McClintock",
     "ano": "1998",
     "original": "https://annas-archive.org/md5/8c0a0b207b10ae189871370d7a36a8c2"
@@ -2643,7 +2992,8 @@ const registrosGuia = [
     "referencia": "ROMPIENDO EL SILENCIO: Raucana, historia de una posible base de apoyo del Partido Comunista del Perú, o de cómo se formó el “nuevo poder” - Carlos Alberto Castillo Vargas, 2006",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Carlos Alberto Castillo Vargas",
     "ano": "2006",
     "original": "https://drive.google.com/file/d/13WElAagz3xl4hkYcDO_8coB27YdKVtvJ/view?usp=drive_link"
@@ -2654,7 +3004,8 @@ const registrosGuia = [
     "referencia": "People's War Frequently Asked Questions - Movimento Popular Peru, 1998",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Popular Peru",
     "ano": "1998",
     "original": "https://web.archive.org/web/19980220141240/http://www.blythe.org/peru-pcp/pcp_faq.htm"
@@ -2665,7 +3016,8 @@ const registrosGuia = [
     "referencia": "A Sober Look at the Situation of the Peru Revolution and Its Needs - Movimento Revolucionário Internacionalista, 2006",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Revolucionário Internacionalista",
     "ano": "2006",
     "original": "http://www.bannedthought.net/International/RIM/AWTW/2006-32/32Peru.htm"
@@ -2676,7 +3028,8 @@ const registrosGuia = [
     "referencia": "Desenvolvimento da Campanha pela Defesa de nossa Chefatura o Presidente Gonzalo: Conversas com a Camarada Laura nas Bases das Montanhas Vizcatán - Movimento Popular Peru, 2017",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 29 do PDF",
+    "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Popular Peru",
     "ano": "2017",
     "original": "https://serviraopovo.wordpress.com/2017/07/10/desenvolvimento-da-campanha-pela-defesa-de-nossa-chefatura-o-presidente-gonzalo-conversas-com-a-camarada-laura-nas-bases-das-montanhas-vizcatan"
@@ -2688,6 +3041,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 30 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=PClxCk6yMJE"
   },
   {
@@ -2696,7 +3050,8 @@ const registrosGuia = [
     "referencia": "Capturing correctly: A reanalysis of the indirect capture–recapture methods in the Peruvian Truth and Reconciliation Commission - Silvio Rendon, 2019",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Silvio Rendon",
     "ano": "2019",
     "original": "https://journals.sagepub.com/doi/10.1177/2053168018820375"
@@ -2707,7 +3062,8 @@ const registrosGuia = [
     "referencia": "A truth commission did not tell the truth: A rejoinder to Manrique-Vallier and Ball - Silvio Rendon, 2019",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Silvio Rendon",
     "ano": "2019",
     "original": "https://journals.sagepub.com/doi/full/10.1177/2053168019840972"
@@ -2718,7 +3074,8 @@ const registrosGuia = [
     "referencia": "Assim morrem os inimigos da classe: Lucanamarca 1983 e violência revolucionária - Blog “Struggle Sessions”, 2018",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Struggle Sessions”",
     "ano": "2018",
     "original": "https://bandeiravermelhabr.wordpress.com/2022/01/18/assim-morrem-os-inimigos-da-classe-lucanamarca-1983-e-violencia-revolucionaria-de-struggle-sessions/"
@@ -2729,7 +3086,8 @@ const registrosGuia = [
     "referencia": "LA FARSA DEL JUICIO DE TARATA - Gabriel Adrián, 2017",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gabriel Adrián",
     "ano": "2017",
     "original": "http://www.eldiariointernacional.com/spip.php?article4374"
@@ -2740,7 +3098,8 @@ const registrosGuia = [
     "referencia": "JUICIO DE TARATA: LEYES Y JUECES DE LA CORRUPCION - Gabriel Adrián, 2017",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular no Peru",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gabriel Adrián",
     "ano": "2017",
     "original": "http://www.eldiariointernacional.com/spip.php?article4424"
@@ -2751,7 +3110,8 @@ const registrosGuia = [
     "referencia": "Communist Party of India (M-L) [Original Party formed in 1969] Documents, Statements, Liberation Magazine, and Writings of its Founding Leader, Charu Mazumdar - Blog “Banned Thought”",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Banned Thought”",
     "ano": "",
     "original": "https://bannedthought.net/India/CPI(ML)-Orig/index.htm"
@@ -2762,7 +3122,8 @@ const registrosGuia = [
     "referencia": "Communist Party of India (Maoist) Documents, Statements, and Interviews of Leaders - Blog “Banned Thought”",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Banned Thought”",
     "ano": "",
     "original": "https://bannedthought.net/India/CPI-Maoist-Docs/index.htm"
@@ -2773,7 +3134,8 @@ const registrosGuia = [
     "referencia": "Jangalnama: Travels in a Maoist Guerilla Zone - Gurmeet “Satnam” Singh, 2010",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 30 do PDF",
+    "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gurmeet “Satnam” Singh",
     "ano": "2010",
     "original": "https://annas-archive.org/md5/1a1ec7d7feac83225654923cfc223954"
@@ -2785,6 +3147,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 31 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Arundhati Roy",
     "ano": "2014",
     "original": "https://annas-archive.org/md5/bf65ebecce25a4b4aa2bd39fd38e2cef"
@@ -2795,7 +3158,8 @@ const registrosGuia = [
     "referencia": "Na Linha de Frente da Revolução: Uma Entrevista Exclusiva com o Partido Comunista da Índia (Maoista) - Red., 2024",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Red.",
     "ano": "2024",
     "original": "https://valedospomares.wordpress.com/2024/07/13/na-linha-de-frente-da-revolucao-uma-entrevista-exclusiva-com-o-partido-comunista-da-india-maoista-red/"
@@ -2806,7 +3170,8 @@ const registrosGuia = [
     "referencia": "India's Red Tide”: a realidade da Guerra Popular na Índia",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=2Th-_a4LaNI"
   },
   {
@@ -2815,7 +3180,8 @@ const registrosGuia = [
     "referencia": "A Guerrilha Comunista Maoísta na Índia",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Índia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=GGPD-oxQiV8&t=1520s"
   },
   {
@@ -2824,7 +3190,8 @@ const registrosGuia = [
     "referencia": "Documents and Publications of the Communist Party of the Philippines - Blog “Banned Thought”",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Banned Thought”",
     "ano": "",
     "original": "https://bannedthought.net/Philippines/CPP/index.htm"
@@ -2835,7 +3202,8 @@ const registrosGuia = [
     "referencia": "Philippine Revolution Web Central",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://philippinerevolution.nu/"
   },
   {
@@ -2844,7 +3212,8 @@ const registrosGuia = [
     "referencia": "The Never Ending War in the Wounded Land: The New People’s Army on Samar - William Holden, 2009",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Holden",
     "ano": "2009",
     "original": "https://www.ccsenet.org/journal/index.php/jgg/article/view/29563"
@@ -2855,7 +3224,8 @@ const registrosGuia = [
     "referencia": "Por Dentro do Novo Exército Popular das Filipinas",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=MyY_WwoHl1Q",
     "enderecosAdicionais": [
       "https://www.youtube.com/watch?v=czR_Iuk_cO0"
@@ -2867,7 +3237,8 @@ const registrosGuia = [
     "referencia": "Vida comunista II: Na Garganta da Besta",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=zUC3gsXC4ag"
   },
   {
@@ -2876,7 +3247,8 @@ const registrosGuia = [
     "referencia": "Por que há uma revolução armada acontecendo nas Filipinas?",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 31 do PDF",
+    "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=VIfAu2drmA0"
   },
   {
@@ -2886,6 +3258,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "O Cotidiano da Luta Armada",
     "ano": "",
     "original": "https://www.youtube.com/watch?v=l4Y2H8tkMwE"
@@ -2897,6 +3270,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 32 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=CRuPdZt8Y-0"
   },
   {
@@ -2905,7 +3279,8 @@ const registrosGuia = [
     "referencia": "Guerrilheiros Verdes - A luta do Partido Comunista das Filipinas",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "A luta do Partido Comunista das Filipinas",
     "ano": "",
     "original": "https://www.youtube.com/watch?v=KqgV1Xh73bM"
@@ -2916,7 +3291,8 @@ const registrosGuia = [
     "referencia": "NDFP: Proteger e defender os direitos das crianças filipinas!",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular nas Filipinas",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=xDiMN38AIUg"
   },
   {
@@ -2925,7 +3301,8 @@ const registrosGuia = [
     "referencia": "TKP/ML",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Turquia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.tkpml5.net/"
   },
   {
@@ -2934,7 +3311,8 @@ const registrosGuia = [
     "referencia": "Our party’s ultimate action and evaluation towards right liquidationist group who left our party - Partido Comunista da Turquia/Marxista-Leninista, 2017",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Turquia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da Turquia/Marxista-Leninista",
     "ano": "2017",
     "original": "https://www.demvolkedienen.org/index.php/en/t-dokumente-en/1930-our-party-s-ultimate-action-and-evaluation-towards-right-liquidationist-group-who-left-our-party"
@@ -2945,7 +3323,8 @@ const registrosGuia = [
     "referencia": "Declaration of the TKP/ML on their 1st Congress - Partido Comunista da Turquia / Marxista-Leninista, 2019",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Turquia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da Turquia / Marxista-Leninista",
     "ano": "2019",
     "original": "https://bannedthought.net/Turkey/TKP-ML-MK/2019/DeclarationOfTKP-ML-OnFirstCongress.pdf"
@@ -2956,7 +3335,8 @@ const registrosGuia = [
     "referencia": "Selected Works - Ibrahim Kaypakkaya",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Turquia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ibrahim Kaypakkaya",
     "ano": "",
     "original": "https://www.bannedthought.net/Turkey/TKP-ML/SelectedWorks-IbrahimKaypakkaya-2014.pdf"
@@ -2967,7 +3347,8 @@ const registrosGuia = [
     "referencia": "Quatro Estações Com a Guerrilha",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Guerra Popular na Turquia",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=qB75TNXQhg0"
   },
   {
@@ -2976,7 +3357,8 @@ const registrosGuia = [
     "referencia": "Dispatches from the People's War in Nepal - Li Onesto, 2005",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Capitulação da Guerra Popular no Nepal",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 32 do PDF",
+    "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Li Onesto",
     "ano": "2005",
     "original": "http://library.lol/main/4098275FA3FC4A1F5D50060A97CD4137"
@@ -2988,6 +3370,7 @@ const registrosGuia = [
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Capitulação da Guerra Popular no Nepal",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
     "nota": "Guia de estudos · página 33 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2009",
     "original": "https://anovademocracia.com.br/materias-impressas/os-13-anos-do-inicio-da-guerra-popular-no-nepal/"
@@ -2998,7 +3381,8 @@ const registrosGuia = [
     "referencia": "The Nepalese Revolution in the Clasp of Reformism and Revisionism - Partido Comunista da Turquia / Marxista-Leninista, 2012",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Capitulação da Guerra Popular no Nepal",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 33 do PDF",
+    "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da Turquia / Marxista-Leninista",
     "ano": "2012",
     "original": "https://bannedthought.net/Turkey/TKP-ML/2012/NepalRevReformism-121000-Eng.pdf"
@@ -3009,21 +3393,24 @@ const registrosGuia = [
     "referencia": "Nepal: Biplav Group Comes Full-Circle to ‘Prachanda Path’ - Jakob Stein, 2021",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Capitulação da Guerra Popular no Nepal",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 33 do PDF",
+    "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jakob Stein",
     "ano": "2021",
     "original": "https://tribuneofthepeoplenews.wordpress.com/2021/03/12/nepal-biplav-group-comes-full-circle-to-prachanda-path/"
   },
   {
     "colecao": "guia",
-    "titulo": "Declaração à Imprensa sobre o Vigésimo Nono Dia da Guerra Popular",
-    "referencia": "Declaração à Imprensa sobre o Vigésimo Nono Dia da Guerra Popular - Partido Comunista Revolucionário do Nepal, 2024",
+    "titulo": "Press Statement on the Twenty-Ninth People's War Day",
+    "referencia": "Press Statement on the Twenty-Ninth People's War Day - Partido Comunista Revolucionário do Nepal, 2024",
     "assunto": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial · Sobre a Capitulação da Guerra Popular no Nepal",
     "secao": "Seção 11 - Sobre a Situação Internacional e Revolução Mundial",
-    "nota": "Guia de estudos · página 33 do PDF",
+    "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista Revolucionário do Nepal",
     "ano": "2024",
-    "original": "https://aquihadragoespodcast.wordpress.com/2024/02/16/nepal-declaracao-a-imprensa-sobre-o-vigesimo-nono-dia-da-guerra-popular-partido-comunista-revolucionario-do-nepal-2024/"
+    "original": "https://www.bannedthought.net/Nepal/CPN-Maoist/2024/2024-02-13-StmtOn29thPW-Day-Eng.pdf",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -3031,7 +3418,8 @@ const registrosGuia = [
     "referencia": "VIVA OS 99 ANOS DO PARTIDO COMUNISTA DO BRASIL - Grupo de Estudos Ao Povo Brasileiro.",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 33 do PDF",
+    "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grupo de Estudos Ao Povo Brasileiro.",
     "ano": "",
     "original": "https://drive.google.com/file/d/1lvOlI_5gv3ok9V9dPTbvdRkAvGEgojxE/view"
@@ -3042,7 +3430,8 @@ const registrosGuia = [
     "referencia": "Problemas da história do Partido Comunista do Brasil - Núcleo de Estudos do Marxismo-Leninismo-Maoismo, 2016",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 33 do PDF",
+    "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Núcleo de Estudos do Marxismo-Leninismo-Maoismo",
     "ano": "2016",
     "original": "https://pdfhost.io/v/ayD074xVf_Problemas_da_histria_do_PCB"
@@ -3053,7 +3442,8 @@ const registrosGuia = [
     "referencia": "Linha do blog - Blog “Servir ao Povo”",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 33 do PDF",
+    "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Servir ao Povo”",
     "ano": "",
     "original": "https://drive.google.com/file/d/1H31J_shUdmaPmXgkUMWzCINYw2PLXFt3/view?usp=sharing"
@@ -3065,6 +3455,7 @@ const registrosGuia = [
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
     "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Frente Revolucionária de Defesa dos Direitos do Povo",
     "ano": "2013",
     "original": "https://serviraopovo.com.br/2023/10/23/o-brasil-precisa-de-uma-grande-revolucao-frente-revolucionaria-de-defesa-dos-direitos-do-povo-frddp-2013/"
@@ -3076,6 +3467,7 @@ const registrosGuia = [
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
     "nota": "Guia de estudos · página 34 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "",
     "original": "https://anovademocracia.com.br/linha-editorial/"
@@ -3086,7 +3478,8 @@ const registrosGuia = [
     "referencia": "Construção da LIGA OPERÁRIA - Liga Operária",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Liga Operária",
     "ano": "",
     "original": "http://ligaoperaria1.hospedagemdesites.ws/construcao-da-liga-operaria/"
@@ -3097,7 +3490,8 @@ const registrosGuia = [
     "referencia": "Teses do 3° Congresso - Liga Operária, 2006",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Liga Operária",
     "ano": "2006",
     "original": "http://ligaoperaria1.hospedagemdesites.ws/wp-content/uploads/2019/05/1-Teses-do-3%C2%BA-Congresso-da-Liga-Oper%C3%A1ria-abril-de-2006.pdf"
@@ -3108,7 +3502,8 @@ const registrosGuia = [
     "referencia": "Breve histórico de alguns dos principais momentos da Marreta - Sindicato Marreta, 2011",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Sindicato Marreta",
     "ano": "2011",
     "original": "http://sticbh.org.br/wp-content/uploads/2014/07/cartilha_marreta_2011_web.pdf"
@@ -3119,7 +3514,8 @@ const registrosGuia = [
     "referencia": "6° Congresso do Marreta - Sindicato Marreta, 2010",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Sindicato Marreta",
     "ano": "2010",
     "original": "https://web.archive.org/web/20101022093053/http://www.sticbh.org.br/congresso2.html"
@@ -3130,7 +3526,8 @@ const registrosGuia = [
     "referencia": "Quando falam os camponeses pobres - Jornal A Nova Democracia, 2008",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/quando-falam-os-camponeses-pobres/"
@@ -3141,7 +3538,8 @@ const registrosGuia = [
     "referencia": "Um movimento camponês de novo tipo - Jornal A Nova Democracia, 2008",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/um-movimento-campones-de-novo-tipo/"
@@ -3152,7 +3550,8 @@ const registrosGuia = [
     "referencia": "Nosso Caminho: Liga dos Camponeses Pobres, 2018",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/tematica/2018/mes/lcp.htm"
   },
   {
@@ -3161,7 +3560,8 @@ const registrosGuia = [
     "referencia": "Imperialismo e educação do campo - Marilsa Miranda de Souza, 2014",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 34 do PDF",
+    "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Marilsa Miranda de Souza",
     "ano": "2014",
     "original": "https://www.fclar.unesp.br/Home/Instituicao/Administracao/DivisaoTecnicaAcademica/ApoioaoEnsino/LaboratorioEditorial/serie-temas-em-educacao-escolar-n.19.pdf"
@@ -3173,6 +3573,7 @@ const registrosGuia = [
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
     "nota": "Guia de estudos · página 35 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alisson Diôni Gomes",
     "ano": "2014",
     "original": "https://www.ri.unir.br/jspui/handle/123456789/1180"
@@ -3183,7 +3584,8 @@ const registrosGuia = [
     "referencia": "O confronto entre policiais e Liga dos Camponeses Pobres em Rondônia, onde o bolsonarismo e a luta pela terra encontram seus extremos - Daniel Camargo, 2021",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 35 do PDF",
+    "nota": "Guia de estudos · página 36 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Daniel Camargo",
     "ano": "2021",
     "original": "https://reporterbrasil.org.br/2021/03/o-confronto-entre-policiais-e-liga-dos-camponeses-pobres-em-rondonia-onde-o-bolsonarismo-e-a-luta-pela-terra-encontram-seus-extremos/"
@@ -3194,7 +3596,8 @@ const registrosGuia = [
     "referencia": "The LCP is laying the Basis for Building New Power in the Countryside of Brazil - Blog “Redspark, 2020",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 35 do PDF",
+    "nota": "Guia de estudos · página 36 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Redspark",
     "ano": "2020",
     "original": "https://www.redspark.nu/en/brazil/the-lcp-is-laying-the-basis-for-building-new-power-in-the-countryside-of-brazil/"
@@ -3205,7 +3608,8 @@ const registrosGuia = [
     "referencia": "Dois Caminhos No Movimento Estudantil - Movimento Estudantil Popular Revolucionário, 2005",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 35 do PDF",
+    "nota": "Guia de estudos · página 36 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Estudantil Popular Revolucionário",
     "ano": "2005",
     "original": "https://meprbrasil.com.br/2005/01/01/tese-dois-caminhos-no-movimento-estudantil/"
@@ -3216,7 +3620,8 @@ const registrosGuia = [
     "referencia": "10 anos do Movimento Estudantil Popular Revolucionário: Como o aço, essa juventude se tempera no fogo - Jornal A Nova Democracia, 2011",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 35 do PDF",
+    "nota": "Guia de estudos · página 36 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2011",
     "original": "https://anovademocracia.com.br/materias-impressas/10-anos-do-movimento-estudantil-popular-revolucionario-como-o-aco-essa-juventude-se-tempera-no-fogo/"
@@ -3227,7 +3632,8 @@ const registrosGuia = [
     "referencia": "A pseudo-refundação da “UV”/Nova Pátria e seu nacional-reformismo eleitoreiro - Unidade Vermelha – Liga da Juventude Revolucionária, 2018",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 35 do PDF",
+    "nota": "Guia de estudos · página 36 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Liga da Juventude Revolucionária",
     "ano": "2018",
     "original": "https://uvljr.wordpress.com/2018/10/30/a-pseudo-refundacao-da-uv-nova-patria-e-seu-nacional-reformismo-eleitoreiro/"
@@ -3238,7 +3644,8 @@ const registrosGuia = [
     "referencia": "O problema do “propagandismo” e da ilusão do ativismo exclusivamente virtual - Unidade Vermelha – Liga da Juventude Revolucionária, 2021",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Movimento Comunista e Democratico Revolucionário no Brasil",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 35 do PDF",
+    "nota": "Guia de estudos · página 36 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Liga da Juventude Revolucionária",
     "ano": "2021",
     "original": "https://uvljr.wordpress.com/2021/09/18/o-problema-do-propagandismo-e-da-ilusao-do-ativismo-exclusivamente-virtual/"
@@ -3249,7 +3656,8 @@ const registrosGuia = [
     "referencia": "PCdoB e PCB: variantes eleitoreiras de um mesmo revisionismo - Blog “Servir ao Povo”, 2015",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Servir ao Povo”",
     "ano": "2015",
     "original": "https://serviraopovo.com.br/2015/12/24/pcbrasileiro-e-o-mesmo-oportunismo-de-sempre/"
@@ -3260,7 +3668,8 @@ const registrosGuia = [
     "referencia": "PCBrasileiro e o mesmo oportunismo de sempre - Blog “Servir ao Povo”, 2015",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Servir ao Povo”",
     "ano": "2015",
     "original": "https://serviraopovo.com.br/2015/12/24/pcbrasileiro-e-o-mesmo-oportunismo-de-sempre/"
@@ -3271,7 +3680,8 @@ const registrosGuia = [
     "referencia": "A minha ruptura com o revisionismo da direção do PCB - Blog “Servir ao Povo”, 2020",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Servir ao Povo”",
     "ano": "2020",
     "original": "https://serviraopovo.com.br/2020/07/13/a-minha-ruptura-com-o-revisionismo-da-direcao-do-pcb/"
@@ -3282,7 +3692,8 @@ const registrosGuia = [
     "referencia": "PCBrasileiro: uma cisão, dois descaminhos, Blog “Servir ao Povo”, 2023",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://serviraopovo.com.br/2023/08/16/pcbrasileiro-uma-cisao-dois-descaminhos/"
   },
   {
@@ -3291,8 +3702,22 @@ const registrosGuia = [
     "referencia": "‘Culto à personalidade’: desmascarando o kruschovismo do PCBrasileiro",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://serviraopovo.com.br/2024/09/05/culto-a-personalidade-desmascarando-o-kruschovismo-do-pcbrasileiro/"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Congresso do PCBR reafirma o caminho oportunista do PCBrasileiro",
+    "referencia": "Congresso do PCBR reafirma o caminho oportunista do PCBrasileiro - Blog “Servir ao Povo”, 2024",
+    "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
+    "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Blog “Servir ao Povo”",
+    "ano": "2024",
+    "original": "https://serviraopovo.com.br/2024/11/04/congresso-do-pcbr-reafirma-o-caminho-oportunista-do-pcbrasileiro/",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -3300,7 +3725,8 @@ const registrosGuia = [
     "referencia": "Carta aberta de ex-militante do PCB-RR: “Contribuição à crítica ao revisionismo” - Blog “Servir ao Povo”, 2024",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Servir ao Povo”",
     "ano": "2024",
     "original": "https://serviraopovo.com.br/2024/03/07/carta-aberta-de-ex-militante-do-pcb-rr-contribuicao-a-critica-ao-revisionismo/"
@@ -3311,7 +3737,8 @@ const registrosGuia = [
     "referencia": "Carta de afastamento do PCR - Manoel Coelho Raposo, 2004",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 36 do PDF",
+    "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Manoel Coelho Raposo",
     "ano": "2004",
     "original": "https://serviraopovo.com.br/2016/01/28/carta-de-afastamento-do-pcr-de-manoel-coelho-raposo/"
@@ -3323,6 +3750,7 @@ const registrosGuia = [
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Crítica aos Partidos Revisionistas",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
     "nota": "Guia de estudos · página 37 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Davi Lira",
     "ano": "2021",
     "original": "https://bandeiravermelhabr.wordpress.com/2021/11/11/carta-de-afastamento-do-partido-comunista-revolucionario-pcr-relato-sobre-violencia-cometida-por-pessoas-ligadas-a-direcao-do-pcr-up-e-do-mlb-davi-lira/"
@@ -3333,7 +3761,8 @@ const registrosGuia = [
     "referencia": "Desenvolvimento capitalista e capitalismo burocrático - Jornal A Nova Democracia, 2008",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 37 do PDF",
+    "nota": "Guia de estudos · página 38 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/desenvolvimento-capitalista-e-capitalismo-burocratico/"
@@ -3344,7 +3773,8 @@ const registrosGuia = [
     "referencia": "A mistificação burguesa do campo e a atualidade da revolução agrária - Jornal A Nova Democracia, 2008",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 37 do PDF",
+    "nota": "Guia de estudos · página 38 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/a-mistificacao-burguesa-do-campo-e-a-atualidade-da-revolucao-agraria/"
@@ -3355,7 +3785,8 @@ const registrosGuia = [
     "referencia": "A categoria marxista do capitalismo burocrático: Uma tese na explicação da realidade do subdesenvolvimento e do atraso social - Franciel Coelho Luz de Amorim, 2017",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 37 do PDF",
+    "nota": "Guia de estudos · página 38 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Franciel Coelho Luz de Amorim",
     "ano": "2017",
     "original": "https://periodicos.upe.br/index.php/revistaescripturas/article/view/212"
@@ -3366,7 +3797,8 @@ const registrosGuia = [
     "referencia": "Semifeudalidade ‘não’ é um conceito científico - Jornal A Nova Democracia, 2023",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 37 do PDF",
+    "nota": "Guia de estudos · página 38 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2023",
     "original": "https://anovademocracia.com.br/semifeudalidade-nao-e-um-conceito-cientifico-i/#:~:text=Em%20primeiro%20lugar%2C%20para%20come%C3%A7o,observa%C3%A7%C3%A3o%2C%20pesquisa%20e%20estudo%20comprovado",
@@ -3380,7 +3812,8 @@ const registrosGuia = [
     "referencia": "O governo petista, a república de Sarney e a democracia - Fausto Arruda, 2008",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 37 do PDF",
+    "nota": "Guia de estudos · página 38 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Fausto Arruda",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/o-governo-petista-a-republica-de-sarney-e-a-democracia/"
@@ -3391,7 +3824,8 @@ const registrosGuia = [
     "referencia": "Artigos Escolhidos - Fausto Arruda",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 37 do PDF",
+    "nota": "Guia de estudos · página 38 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Fausto Arruda",
     "ano": "",
     "original": "https://drive.google.com/file/d/1lEX0NDeXRwvDc7icSefKjoqxRVkO7KoK/view"
@@ -3402,7 +3836,8 @@ const registrosGuia = [
     "referencia": "Não existe burguesia nacional no Brasil? Alguns comentários e dados sobre o assunto - Bruno Torres, 2017",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bruno Torres",
     "ano": "2017",
     "original": "https://jornalapatria.wordpress.com/2017/10/18/nao-existe-burguesia-nacional-no-brasil-alguns-comentarios-e-dados-sobre-o-assunto-por-bruno-torres/"
@@ -3413,7 +3848,8 @@ const registrosGuia = [
     "referencia": "Polêmicas sobre a burguesia nacional: respostas para as indagações mais frequentes - Bruno Torres, 2017",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bruno Torres",
     "ano": "2017",
     "original": "https://jornalapatria.wordpress.com/2017/10/20/polemicas-sobre-a-burguesia-nacional-respostas-para-as-indagacoes-mais-frequentes/"
@@ -3424,7 +3860,8 @@ const registrosGuia = [
     "referencia": "A Renda Fundiária na Transposição do Rio São Francisco: Uma Análise da Propriedade Camponesa do Alto Paranaíba - Maria José de Melo, 2019",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Maria José de Melo",
     "ano": "2019",
     "original": "https://drive.google.com/file/d/13GVQy-EzsfA0LfpuPu1C2HUrrAQ3065f/view?usp=sharing"
@@ -3435,7 +3872,8 @@ const registrosGuia = [
     "referencia": "A Semifeudalidade em Alagoas: latifúndio versus minifúndio - Mônica Silva de Lima; José Nascimento de França, 2013",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mônica Silva de Lima; José Nascimento de França",
     "ano": "2013",
     "original": "https://www.joinpp.ufma.br/jornadas/joinpp2013/JornadaEixo2013/anais-eixo12-questaoagricolaquestaoagrariasegurancaalimentarepoliticaspublicas/semifeudalidadeemalagoas-latifundioversusminifundio.pdf"
@@ -3446,7 +3884,8 @@ const registrosGuia = [
     "referencia": "Elementos Feudais no Nordeste do Brasil - Manuel Bosco de Almeida, 1974",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Manuel Bosco de Almeida",
     "ano": "1974",
     "original": "https://repositorio.ufc.br/bitstream/riufc/4605/1/1974_art_MBAlmeida.pdf"
@@ -3457,7 +3896,8 @@ const registrosGuia = [
     "referencia": "Josué e as marcas profundas da semifeudalidade - José Ricardo Prieto, 2007",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "José Ricardo Prieto",
     "ano": "2007",
     "original": "https://anovademocracia.com.br/materias-impressas/josue-e-as-marcas-profundas-da-semifeudalidade/"
@@ -3468,7 +3908,8 @@ const registrosGuia = [
     "referencia": "Julião, as raízes da semifeudalidade e da resistência camponesa - Jornal A Nova Democracia, 2015",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 38 do PDF",
+    "nota": "Guia de estudos · página 39 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2015",
     "original": "https://anovademocracia.com.br/materias-impressas/juliao-as-raizes-da-semifeudalidade-e-da-resistencia-camponesa/"
@@ -3479,7 +3920,8 @@ const registrosGuia = [
     "referencia": "O Censo Agropecuário do IBGE e a propaganda do ‘agro pop’ - Jornal A Nova Democracia, 2018",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2018",
     "original": "https://anovademocracia.com.br/materias-impressas/o-censo-agropecuario-do-ibge-e-a-propaganda-do-agro-pop/"
@@ -3490,7 +3932,8 @@ const registrosGuia = [
     "referencia": "População urbana e rural no Brasil – Análise comparativa dos percentuais segundo critérios do IBGE e da OCDE - Jornal A Nova Democracia, 2018",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2018",
     "original": "https://anovademocracia.com.br/populacao-urbana-e-rural-no-brasil-analise-comparativa-dos-percentuais-segundo-criterios-do-ibge-e-da-ocde/"
@@ -3501,7 +3944,8 @@ const registrosGuia = [
     "referencia": "O mito do esvaziamento demográfico do campo brasileiro - Jornal A Nova Democracia, 2019",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2019",
     "original": "https://anovademocracia.com.br/o-mito-do-esvaziamento-demografico-do-campo-brasileiro/"
@@ -3512,7 +3956,8 @@ const registrosGuia = [
     "referencia": "Latifúndio e servidão: irmãos siameses - Jornal A Nova Democracia, 2019",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2019",
     "original": "https://anovademocracia.com.br/materias-impressas/latifundio-e-servidao-irmaos-siameses/"
@@ -3523,7 +3968,8 @@ const registrosGuia = [
     "referencia": "A dupla negação da TMD: nem leninismo, nem marxismo - (Núcleo de estudos do marxismo-leninismo-maoísmo, 2021",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "(Núcleo de estudos do marxismo-leninismo-maoísmo",
     "ano": "2021",
     "original": "https://drive.google.com/file/d/1KP0iWA-ID1bKjcUmaIyhqCmU0xR4oJ-7/view"
@@ -3534,7 +3980,8 @@ const registrosGuia = [
     "referencia": "Um falso conceito sobre a Revolução Brasileira – Uma crítica a Caio Prado Jr. - Rui Facó, 1955",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rui Facó",
     "ano": "1955",
     "original": "https://www.marxists.org/portugues/faco/1955/mes/polemica.htm"
@@ -3545,7 +3992,8 @@ const registrosGuia = [
     "referencia": "Alguns Aspectos da Renda da Terra no Brasil - Carlos Marighella, 1958",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Carlos Marighella",
     "ano": "1958",
     "original": "https://www.marxists.org/portugues/marighella/1958/renda/index.htm"
@@ -3556,10 +4004,12 @@ const registrosGuia = [
     "referencia": "Quatro séculos de latifúndio - Alberto Passos Guimarães, 1964",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 39 do PDF",
+    "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alberto Passos Guimarães",
     "ano": "1964",
-    "original": "https://edisciplinas.usp.br/pluginfile.php/7956003/mod_resource/content/2/livro_quatro-seculos-de-latifundio-alberto-passos-guimaraespdf-pr.pdf"
+    "original": "https://annas-archive.org/md5/2df376c044d029e2bf83a09a2daee394",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -3568,6 +4018,7 @@ const registrosGuia = [
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
     "nota": "Guia de estudos · página 40 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rui Facó",
     "ano": "1963",
     "original": "https://marxismo21.org/wp-content/uploads/2014/06/Cangaceiros-e-Fan%C3%A1ticos.pdf"
@@ -3578,7 +4029,8 @@ const registrosGuia = [
     "referencia": "Formação Histórica do Brasil - Nelson Werneck Sodré, 1978",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nelson Werneck Sodré",
     "ano": "1978",
     "original": "https://annas-archive.org/md5/1d0e45b21627841d049090515f42423c"
@@ -3589,7 +4041,8 @@ const registrosGuia = [
     "referencia": "Formação Histórica do Brasil - Nelson Werneck Sodré, 1962",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nelson Werneck Sodré",
     "ano": "1962",
     "original": "https://www.marxists.org/portugues/sodre/1962/mes/90.pdf"
@@ -3600,7 +4053,8 @@ const registrosGuia = [
     "referencia": "Capitalismo e Revolução Burguesa no Brasil - Nelson Werneck Sodré",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nelson Werneck Sodré",
     "ano": "",
     "original": "https://www.marxists.org/portugues/sodre/1990/mes/drg799469.pdf"
@@ -3611,7 +4065,8 @@ const registrosGuia = [
     "referencia": "Globalização versus Desenvolvimento - Adriano Benayon, 1998",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Adriano Benayon",
     "ano": "1998",
     "original": "https://annas-archive.org/md5/09bf13413d2adf72cb19d3c609c24918"
@@ -3622,7 +4077,8 @@ const registrosGuia = [
     "referencia": "Coletânea de Artigos - Adriano Benayon",
     "assunto": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil · Capitalismo Burocrático, Semi-Feudalidade e Semi-colonialidade",
     "secao": "Seção 12 - Sobre a Situação Nacional e Revolução no Brasil",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Adriano Benayon",
     "ano": "",
     "original": "https://auditoriacidada.org.br/wp-content/uploads/2020/02/Adriano-Benayon-Colet%C3%A2nea-de-artigos-2011-2016-com-%C3%ADndice-247-fls.pdf"
@@ -3633,7 +4089,8 @@ const registrosGuia = [
     "referencia": "Documento Básico do MFP - Movimento Feminino Popular, 2018",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Feminino Popular",
     "ano": "2018",
     "original": "https://brasilmfp.blogspot.com/2018/05/documento-basico-do-mfp.html"
@@ -3644,7 +4101,8 @@ const registrosGuia = [
     "referencia": "Conquistar a metade do céu - Movimento Feminino Popular, 2018",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Feminino Popular",
     "ano": "2018",
     "original": "https://brasilmfp.blogspot.com/2018/06/conquistar-metade-do-ceu.html"
@@ -3655,7 +4113,8 @@ const registrosGuia = [
     "referencia": "‘Só a mulher proletária pode combater a opressão feminina’ - Jornal A Nova Democracia, 2022",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2022",
     "original": "https://anovademocracia.com.br/so-a-mulher-proletaria-pode-combater-a-opressao-femimina-2/"
@@ -3666,7 +4125,8 @@ const registrosGuia = [
     "referencia": "Sandra Lima: a inteireza de uma revolucionária proletária - Movimento Feminino Popular, 2023",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 40 do PDF",
+    "nota": "Guia de estudos · página 41 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Feminino Popular",
     "ano": "2023",
     "original": "https://brasilmfp.blogspot.com/2023/03/sandra-lima-inteireza-de-uma.html"
@@ -3677,7 +4137,8 @@ const registrosGuia = [
     "referencia": "“Pós-modernismo” e feminismo: individualismo e relativismo burguês a serviço do imperialismo - Movimento Feminino Popular, 2023",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Feminino Popular",
     "ano": "2023",
     "original": "https://brasilmfp.blogspot.com/2023/02/pos-modernismo-e-feminismo.html"
@@ -3688,7 +4149,8 @@ const registrosGuia = [
     "referencia": "Pour un féminisme révolutionnaire - Parti Communiste Maoïste de France (PCmF), 2012",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Parti Communiste Maoïste de France (PCmF)",
     "ano": "2012",
     "original": "https://drive.google.com/file/d/1et4F3HD5ITGdenXs9ra-pLz4Y3sGLfwS/view"
@@ -3699,7 +4161,8 @@ const registrosGuia = [
     "referencia": "The Woman Question Selections from the Writings - Karl Marx, Frederick Engels, V. I. Lenin, Joseph Stalin",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://revolutionarydemocracy.org/archive/WQ.htm"
   },
   {
@@ -3708,7 +4171,8 @@ const registrosGuia = [
     "referencia": "Sobre o suicídio - Karl Marx, 1846",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karl Marx",
     "ano": "1846",
     "original": "http://library.lol/main/2B630DEC9989F46FD3E170A88869C584"
@@ -3719,7 +4183,8 @@ const registrosGuia = [
     "referencia": "Woman and Socialism - August Bebel, 1879",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "August Bebel",
     "ano": "1879",
     "original": "https://www.marxists.org/archive/bebel/1879/woman-socialism/index.htm"
@@ -3730,7 +4195,8 @@ const registrosGuia = [
     "referencia": "O Socialismo e a Emancipação da Mulher - Vladimir Lênin",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lênin",
     "ano": "",
     "original": "https://www.marxists.org/portugues/tematica/livros/soc_eman_mulher/index.htm"
@@ -3741,7 +4207,8 @@ const registrosGuia = [
     "referencia": "Os Fundamentos Sociais da Questão Feminina (KOLLONTAI, Alexandra Kollontai - 1907",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/kollontai/1907/mes/fundamentos.htm"
   },
   {
@@ -3750,7 +4217,8 @@ const registrosGuia = [
     "referencia": "As Relações entre os Sexos e a Luta de Classes Alexandra Kollontai, 1911",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/kollontai/1911/mes/luta.htm"
   },
   {
@@ -3759,7 +4227,8 @@ const registrosGuia = [
     "referencia": "Mulher Trabalhadora e Mãe - Alexandra Kollontai, 1916",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexandra Kollontai",
     "ano": "1916",
     "original": "https://www.marxists.org/portugues/kollontai/1916/mes/90.htm"
@@ -3770,7 +4239,8 @@ const registrosGuia = [
     "referencia": "International Women’s Day - Alexandra Kollontai, 1920",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 41 do PDF",
+    "nota": "Guia de estudos · página 42 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexandra Kollontai",
     "ano": "1920",
     "original": "https://www.marxists.org/archive/kollonta/1920/womens-day.htm"
@@ -3781,7 +4251,8 @@ const registrosGuia = [
     "referencia": "Methods and Forms of Work among Communist Party Women: Theses - Comintern, 1921",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Comintern",
     "ano": "1921",
     "original": "https://www.marxists.org/history/international/comintern/3rd-congress/women-theses.htm"
@@ -3792,7 +4263,8 @@ const registrosGuia = [
     "referencia": "Organizando Mulheres Trabalhadoras - Clara Zetkin,1922",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Clara Zetkin",
     "ano": "1922",
     "original": "https://www.marxists.org/portugues/zetkin/1922/11/90.htm"
@@ -3803,7 +4275,8 @@ const registrosGuia = [
     "referencia": "Report on Communist Women’s Movement - Clara Zetkin,1922",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Clara Zetkin",
     "ano": "1922",
     "original": "https://www.marxists.org/archive/zetkin/1921/zetkin06.htm"
@@ -3814,7 +4287,8 @@ const registrosGuia = [
     "referencia": "Report on Communist Work among Women - Clara Zetkin,1922",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Clara Zetkin",
     "ano": "1922",
     "original": "https://www.marxists.org/archive/zetkin/1922/zetkin03.htm"
@@ -3825,7 +4299,8 @@ const registrosGuia = [
     "referencia": "The International Communist Women’s Day - Clara Zetkin,1922",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Clara Zetkin",
     "ano": "1922",
     "original": "https://www.marxists.org/archive/zetkin/1922/03/icwd.html"
@@ -3836,7 +4311,8 @@ const registrosGuia = [
     "referencia": "A prostituição e as maneiras de combatê-la - Alexandra Kollontai,1921",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexandra Kollontai",
     "ano": "1921",
     "original": "https://www.marxists.org/portugues/kollontai/1921/mes/prostituicao.htm"
@@ -3847,7 +4323,8 @@ const registrosGuia = [
     "referencia": "Prostituição: novas formas, velha opressão - Movimento Feminino Popular, 2022",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Feminino Popular",
     "ano": "2022",
     "original": "https://brasilmfp.blogspot.com/2022/11/prostituicaonovas-formas-velha-opressao.html?m=1"
@@ -3858,7 +4335,8 @@ const registrosGuia = [
     "referencia": "Teses sobre a Moralidade Comunista na Esfera das Relações Conjugais - Alexandra Kollontai, 1921",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexandra Kollontai",
     "ano": "1921",
     "original": "https://www.marxists.org/portugues/kollontai/1921/mes/90.htm"
@@ -3869,7 +4347,8 @@ const registrosGuia = [
     "referencia": "O Comunismo e a Família - Alexandra Kollontai, 1920",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexandra Kollontai",
     "ano": "1920",
     "original": "https://www.marxists.org/portugues/kollontai/1920/mes/com_fam.htm"
@@ -3880,7 +4359,8 @@ const registrosGuia = [
     "referencia": "A Doutrina Comunista do Casamento - David Riazanov, 1927",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "David Riazanov",
     "ano": "1927",
     "original": "https://www.marxists.org/portugues/riazanov/ano/casamento/index.htm"
@@ -3891,7 +4371,8 @@ const registrosGuia = [
     "referencia": "Marriage and Morals in Soviet Russia - Anna Louise Strong, 1927",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 42 do PDF",
+    "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1927",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/marriage-and-morals-in-soviet-russia-by-anna-louise-strong-1927"
@@ -3903,6 +4384,7 @@ const registrosGuia = [
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
     "nota": "Guia de estudos · página 43 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Samora Machel",
     "ano": "1973",
     "original": "https://www.marxists.org/portugues/machel/1973/mulher/index.htm"
@@ -3913,7 +4395,8 @@ const registrosGuia = [
     "referencia": "As correntes filosóficas no movimento feminista - Anuradha Ghandy, 2006",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anuradha Ghandy",
     "ano": "2006",
     "original": "https://drive.google.com/file/d/1KxNZLMXuBpnrNlpU34MEVx3IpsSgXCsn/"
@@ -3924,7 +4407,8 @@ const registrosGuia = [
     "referencia": "The Position of Women in the U.S.S.R. - G. N. Serebrennikov, 1937",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "G. N. Serebrennikov",
     "ano": "1937",
     "original": "https://bannedthought.net/USSR/GeneralInfo-SocialistEra/ThePositionOfWomenInTheUSSR-Serebrennikov-1937-OCR.pdf"
@@ -3935,7 +4419,8 @@ const registrosGuia = [
     "referencia": "Revolução das Mulheres Emancipação Feminina na Rússia Soviética - Graziela Schneider, 2017",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Graziela Schneider",
     "ano": "2017",
     "original": "https://doceru.com/doc/s8csn5c"
@@ -3946,7 +4431,8 @@ const registrosGuia = [
     "referencia": "Protection of Women and Children in Soviet Russia - E.P. Dutton, 1932",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "E.P. Dutton",
     "ano": "1932",
     "original": "https://www.marxists.org/reference/archive/field-alice/protect/index.html"
@@ -3957,7 +4443,8 @@ const registrosGuia = [
     "referencia": "Love - Family Life - Career: Behind the Soviet Law Limiting Abortions and Increasing Aid to Mothers - The Woman Today Publishing Company, 1936",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "The Woman Today Publishing Company",
     "ano": "1936",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/love-family-life-career-behind-the-soviet-law-limiting-abortions-and-increasing-aid-to-mothers-1936"
@@ -3968,7 +4455,8 @@ const registrosGuia = [
     "referencia": "Soviet Women - Rose Maurer, 1944",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rose Maurer",
     "ano": "1944",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/soviet-women-by-rose-maurer-1944"
@@ -3979,7 +4467,8 @@ const registrosGuia = [
     "referencia": "Women Against Myth - Betty Millard, 1948",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Betty Millard",
     "ano": "1948",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/women-against-myth-by-betty-millard-1948"
@@ -3990,10 +4479,22 @@ const registrosGuia = [
     "referencia": "Women in the Land of Socialism — Nina Popova, 1949",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nina Popova",
     "ano": "1949",
     "original": "https://november8ph.ca/women-in-the-land-of-socialism-nina-popova/"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Chiang Ching The Revolutionary Ambitions of a Communist Leader, 1991",
+    "referencia": "Chiang Ching The Revolutionary Ambitions of a Communist Leader, 1991",
+    "assunto": "Seção 13 - Sobre a Questão Feminina",
+    "secao": "Seção 13 - Sobre a Questão Feminina",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "edicao": "Revisão recebida",
+    "original": "https://www.bannedthought.net/International/RIM/AWTW/1993-19/Chiang_Ching.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -4001,7 +4502,8 @@ const registrosGuia = [
     "referencia": "New Women in New China - Foreign Language Press, 1972",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 43 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1972",
     "original": "https://bannedthought.net/China/MaoEra/Women-Family/NewWomenInNewChina-1972.pdf"
@@ -4012,7 +4514,8 @@ const registrosGuia = [
     "referencia": "Chinese Women in the Fight for Socialism - Foreign Language Press, 1977",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1977",
     "original": "https://bannedthought.net/China/MaoEra/Women-Family/ChineseWomen-FightForSocialism-1977.pdf"
@@ -4023,7 +4526,8 @@ const registrosGuia = [
     "referencia": "A Metade do Céu – O movimento de libertação das mulheres na China - Claudie Broyelle, 2018",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Claudie Broyelle",
     "ano": "2018",
     "original": "https://drive.google.com/file/d/1MS0kSmBq249bGMmX_wT_D0iRmk34iB7H/"
@@ -4034,7 +4538,8 @@ const registrosGuia = [
     "referencia": "Problems of the Struggle for the Complete Emancipation of Women - State University of Tirana, 1973",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "State University of Tirana",
     "ano": "1973",
     "original": "https://bannedthought.net/Albania/Women/ProblemsOfTheStruggleForTheCompleteEmancipationOfWomen-1973.pdf"
@@ -4045,7 +4550,8 @@ const registrosGuia = [
     "referencia": "The Albanian Woman — A Great Force of the Revolution - \"8 NENTORI\" Publishing House, 1978",
     "assunto": "Seção 13 - Sobre a Questão Feminina",
     "secao": "Seção 13 - Sobre a Questão Feminina",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "\"8 NENTORI\" Publishing House",
     "ano": "1978",
     "original": "https://bannedthought.net/Albania/Women/AlbanianWoman-AGreatForceOfRevolution-1978.pdf"
@@ -4056,7 +4562,8 @@ const registrosGuia = [
     "referencia": "\"Russos e negros\" - Vladimir Lenin, 1913",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1913",
     "original": "https://www.novacultura.info/post/2023/06/07/lenin-russos-e-negros"
@@ -4067,7 +4574,8 @@ const registrosGuia = [
     "referencia": "\"Opor-se à discriminação racial do Imperialismo Estadunidense\" - Mao Zedong, 1963",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1963",
     "original": "https://www.novacultura.info/post/2024/01/19/mao-opor-se-a-discriminacao-racial-do-imperialismo-estadunidense"
@@ -4078,65 +4586,11 @@ const registrosGuia = [
     "referencia": "Marx nas Margens: nacionalismo, etnias e sociedades não ocidentais - Kevin Anderson, 2019",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 44 do PDF",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Kevin Anderson",
     "ano": "2019",
     "original": "https://annas-archive.org/md5/294875f9ae5a57d5c6f50854dcde4180"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Racismo Estrutural",
-    "referencia": "Racismo Estrutural - Silvio Almeida, 2019",
-    "assunto": "Seção 14 - Sobre a Questão Racial",
-    "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 44 do PDF",
-    "autor": "Silvio Almeida",
-    "ano": "2019",
-    "original": "https://annas-archive.org/md5/2e1147883eebb41c8cd8db80531aaa2c"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Racismo e Alienação",
-    "referencia": "Racismo e Alienação - Uelber B. Silva, 2012",
-    "assunto": "Seção 14 - Sobre a Questão Racial",
-    "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 44 do PDF",
-    "autor": "Uelber B. Silva",
-    "ano": "2012",
-    "original": "https://docs.wixstatic.com/ugd/46e7eb_be666321be6e4625a0f5e1f59f3b83c3.pdf"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "A Luta de Classes em África",
-    "referencia": "A Luta de Classes em África - Kwame Nkrumah, 1970",
-    "assunto": "Seção 14 - Sobre a Questão Racial",
-    "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
-    "autor": "Kwame Nkrumah",
-    "ano": "1970",
-    "original": "https://drive.google.com/file/d/1BSlQ7tpt7IL2FdBju6qLMpuLf5mTkUE2/view"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Pele Negra, Máscaras Brancas",
-    "referencia": "Pele Negra, Máscaras Brancas - Frantz Fanon, 1952",
-    "assunto": "Seção 14 - Sobre a Questão Racial",
-    "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
-    "autor": "Frantz Fanon",
-    "ano": "1952",
-    "original": "https://www.geledes.org.br/wp-content/uploads/2014/05/Frantz_Fanon_Pele_negra_mascaras_brancas.pdf"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Os Condenados da Terra",
-    "referencia": "Os Condenados da Terra - Frantz Fanon, 1961",
-    "assunto": "Seção 14 - Sobre a Questão Racial",
-    "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
-    "autor": "Frantz Fanon",
-    "ano": "1961",
-    "original": "https://www.marxists.org/portugues/fanon/1961/condenados/index.htm"
   },
   {
     "colecao": "guia",
@@ -4144,7 +4598,8 @@ const registrosGuia = [
     "referencia": "Outra África é possível com o socialismo - Jornal A Nova Democracia, 2008",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/outra-africa-e-possivel-com-o-socialismo/"
@@ -4155,7 +4610,8 @@ const registrosGuia = [
     "referencia": "A África e a africanização - Jornal A Nova Democracia, 2008",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal A Nova Democracia",
     "ano": "2008",
     "original": "https://anovademocracia.com.br/materias-impressas/a-africa-e-a-africanizacao/"
@@ -4166,7 +4622,8 @@ const registrosGuia = [
     "referencia": "\"Black like Mao: China Vermelha & Revolução Preta\" - Robin D. G. Kelley; Betsy. Esch, 1999",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Robin D. G. Kelley; Betsy. Esch",
     "ano": "1999",
     "original": "https://www.novacultura.info/post/2023/11/28/black-like-mao"
@@ -4177,7 +4634,8 @@ const registrosGuia = [
     "referencia": "Todo Poder ao Povo! - Partido dos Panteras Negras, 1972",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido dos Panteras Negras",
     "ano": "1972",
     "original": "https://annas-archive.org/md5/8cec7a495dc271a3ec65c389441bffbf"
@@ -4188,7 +4646,8 @@ const registrosGuia = [
     "referencia": "Negro Liberation - Harry Haywood, 1948",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Harry Haywood",
     "ano": "1948",
     "original": "https://www.marxists.org/history/erol/1956-1960/haywood-negro.pdf"
@@ -4199,7 +4658,8 @@ const registrosGuia = [
     "referencia": "National Liberation and Proletarian Revolution in the U.S. - Revolutionary Union, 1972",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revolutionary Union",
     "ano": "1972",
     "original": "https://www.marxists.org/history/erol/periodicals/red-papers/red-papers-5/index.htm"
@@ -4210,7 +4670,8 @@ const registrosGuia = [
     "referencia": "El Problema de las Razas en la America Latina- Jose Carlos Mariategui, 1929",
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
-    "nota": "Guia de estudos · página 45 do PDF",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jose Carlos Mariategui",
     "ano": "1929",
     "original": "https://www.marxists.org/espanol/mariateg/oc/ideologia_y_politica/paginas/tesis%20ideologicas.htm"
@@ -4222,6 +4683,7 @@ const registrosGuia = [
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
     "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://edisciplinas.usp.br/pluginfile.php/5774293/mod_resource/content/0/JAMES_CLR_Os%20jacobinos%20negros.pdf"
   },
   {
@@ -4231,6 +4693,7 @@ const registrosGuia = [
     "assunto": "Seção 14 - Sobre a Questão Racial",
     "secao": "Seção 14 - Sobre a Questão Racial",
     "nota": "Guia de estudos · página 46 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Robeson",
     "ano": "",
     "original": "https://november8ph.ca/wp-content/uploads/2023/07/robeson-ussr.pdf"
@@ -4241,43 +4704,11 @@ const registrosGuia = [
     "referencia": "Toward A Scientific Analysis of the Gay Question - Los Angeles Research Group, 1975",
     "assunto": "Seção 15 - Sobre a Questão LGBT+",
     "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 46 do PDF",
+    "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Los Angeles Research Group",
     "ano": "1975",
     "original": "https://www.marxists.org/history/erol/ncm-8/gay-question/index.htm"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Subjugação Transgênero ou Libertação Transgênero?",
-    "referencia": "Subjugação Transgênero ou Libertação Transgênero?- Jornal “Redvoice Media, 2024",
-    "assunto": "Seção 15 - Sobre a Questão LGBT+",
-    "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 46 do PDF",
-    "autor": "Jornal “Redvoice Media",
-    "ano": "2024",
-    "original": "https://valedospomares.wordpress.com/2024/06/21/traducao-subjugacao-transgenero-ou-libertacao-transgenero/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Five Minute Polemic No. One: Regarding Communism and Homophobia",
-    "referencia": "Five Minute Polemic No. One: Regarding Communism and Homophobia - Kelly Sears, 2021",
-    "assunto": "Seção 15 - Sobre a Questão LGBT+",
-    "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 46 do PDF",
-    "autor": "Kelly Sears",
-    "ano": "2021",
-    "original": "https://queer-bolshevik.medium.com/five-minute-polemic-no-one-regarding-communism-and-homophobia-59177a7dfec7"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Five Minute Polemic no. 2: The Nonbinary Question",
-    "referencia": "Five Minute Polemic no. 2: The Nonbinary Question - - Kelly Sears, 2021",
-    "assunto": "Seção 15 - Sobre a Questão LGBT+",
-    "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 46 do PDF",
-    "autor": "Kelly Sears",
-    "ano": "2021",
-    "original": "https://queer-bolshevik.medium.com/five-minute-polemic-no-2-the-nonbinary-question-f3f3bc5d7993"
   },
   {
     "colecao": "guia",
@@ -4285,7 +4716,8 @@ const registrosGuia = [
     "referencia": "“A Revolução não tem orientação sexual” - Frente Nacional Democrática das Filipinas, 2021",
     "assunto": "Seção 15 - Sobre a Questão LGBT+",
     "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 46 do PDF",
+    "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Frente Nacional Democrática das Filipinas",
     "ano": "2021",
     "original": "https://www.novacultura.info/post/2021/06/28/a-revolucao-nao-tem-orientacao-sexual"
@@ -4296,21 +4728,11 @@ const registrosGuia = [
     "referencia": "\"A causa LGBTQ+ vencerá pela libertação do povo!\" - Frente Democrática Nacional das Filipinas, 2023",
     "assunto": "Seção 15 - Sobre a Questão LGBT+",
     "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 46 do PDF",
+    "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Frente Democrática Nacional das Filipinas",
     "ano": "2023",
     "original": "https://www.novacultura.info/post/2023/06/12/a-causa-lgbtq-vencera-pela-libertacao-do-povo"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "On the Left Side of the Rainbow: A Maoist Critique of the Indian Queer Movement",
-    "referencia": "On the Left Side of the Rainbow: A Maoist Critique of the Indian Queer Movement - The Non-Binary Maoist, 2021",
-    "assunto": "Seção 15 - Sobre a Questão LGBT+",
-    "secao": "Seção 15 - Sobre a Questão LGBT+",
-    "nota": "Guia de estudos · página 47 do PDF",
-    "autor": "The Non-Binary Maoist",
-    "ano": "2021",
-    "original": "https://medium.com/@napalmnaxalite018/on-the-left-side-of-the-rainbow-a-maoist-critique-of-the-indian-queer-movement-1748ad704ec9"
   },
   {
     "colecao": "guia",
@@ -4319,6 +4741,7 @@ const registrosGuia = [
     "assunto": "Seção 15 - Sobre a Questão LGBT+",
     "secao": "Seção 15 - Sobre a Questão LGBT+",
     "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vancouver Partisan",
     "ano": "2020",
     "original": "https://bandeiravermelhabr.wordpress.com/2022/01/08/revolucao-no-peru-o-pcp-e-homofobico/"
@@ -4330,6 +4753,7 @@ const registrosGuia = [
     "assunto": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "secao": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1908",
     "original": "https://www.marxists.org/portugues/lenin/1908/04/16.htm"
@@ -4341,6 +4765,7 @@ const registrosGuia = [
     "assunto": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "secao": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1918",
     "original": "https://www.marxists.org/portugues/lenin/1918/renegado/index.htm"
@@ -4352,6 +4777,7 @@ const registrosGuia = [
     "assunto": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "secao": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vladimir Lenin",
     "ano": "1920",
     "original": "https://www.marxists.org/portugues/lenin/1920/esquerdismo/"
@@ -4363,6 +4789,7 @@ const registrosGuia = [
     "assunto": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "secao": "Seção 16.1 – Sobre o Revisionismo Social-Democrata e o Comunismo de “Esquerda”",
     "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Les Materialistes",
     "ano": "",
     "original": "https://materialisme-dialectique.com/le-gauchisme/"
@@ -4374,6 +4801,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 47 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1924",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1924/01/16.htm"
@@ -4384,7 +4812,8 @@ const registrosGuia = [
     "referencia": "Trotskismo ou Leninismo? - Josef Stalin, 1924",
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
-    "nota": "Guia de estudos · página 47 do PDF",
+    "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1924",
     "original": "https://www.marxists.org/portugues/stalin/1924/troskismo/index.htm"
@@ -4395,7 +4824,8 @@ const registrosGuia = [
     "referencia": "A Revolução de Outubro e a Tática dos Comunistas Russos - Josef Stalin, 1924",
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
-    "nota": "Guia de estudos · página 47 do PDF",
+    "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1924",
     "original": "https://www.marxists.org/portugues/stalin/1924/tatica/index.htm"
@@ -4407,6 +4837,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1926",
     "original": "https://www.marxists.org/portugues/stalin/1926/problemas/index.htm"
@@ -4418,6 +4849,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1926",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1926/11/01.htm"
@@ -4429,6 +4861,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1926",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1926/11/03.htm"
@@ -4440,6 +4873,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1926",
     "original": "https://www.marxists.org/portugues/stalin/1926/desvio/index.htm"
@@ -4451,6 +4885,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1927",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1927/10/23.htm"
@@ -4462,6 +4897,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Moissaye J. Ongin",
     "ano": "1935",
     "original": "https://www.marxists.org/archive/olgin/1935/trotskyism/index.htm"
@@ -4473,6 +4909,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bill Bland",
     "ano": "2001",
     "original": "https://www.cienciasrevolucionarias.com/post/o-testamento-de-lenin"
@@ -4484,6 +4921,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "V.A Sakharov",
     "ano": "2003",
     "original": "https://stalinism.ru/elektronnaya-biblioteka/politicheskoe-zaveshchanie-lenina-realnost-istorii-i-mify-politiki.html"
@@ -4495,6 +4933,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 48 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Harpal Brar",
     "ano": "1993",
     "original": "https://annas-archive.org/md5/ecbe9b7e2ab9b15bda764361a57842a5"
@@ -4505,7 +4944,8 @@ const registrosGuia = [
     "referencia": "Trotskyism Revisitado - Blog “Red Youth”, 1997",
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
-    "nota": "Guia de estudos · página 48 do PDF",
+    "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Red Youth”",
     "ano": "1997",
     "original": "https://valedospomares.wordpress.com/2024/07/13/trotskismo-revisitado/"
@@ -4516,7 +4956,8 @@ const registrosGuia = [
     "referencia": "The Relations of Leon Trotsky and the U.S. State 1939-1940 - Vijay Singh, 2014",
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
-    "nota": "Guia de estudos · página 48 do PDF",
+    "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vijay Singh",
     "ano": "2014",
     "original": "http://www.revolutionarydemocracy.org/rdv20n1/trotsky.htm"
@@ -4528,6 +4969,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2019",
     "original": "https://msuweb.montclair.edu/~furrg/research/gf_trotsky_maydays_0519.pdf"
@@ -4539,6 +4981,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Pierre Broué",
     "ano": "1980",
     "original": "https://mltheory.wordpress.com/2014/07/12/on-the-existence-and-character-of-the-united-bloc-of-rights-zinoviev-ites-and-trotsky-ites"
@@ -4550,6 +4993,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Trabalhista Americano",
     "ano": "2010",
     "original": "http://revolutionaryspiritapl.blogspot.com/2010/06/introduction-american-party-of-labor.html"
@@ -4561,6 +5005,7 @@ const registrosGuia = [
     "assunto": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "secao": "Seção 16.2 – Sobre o Revisionismo Trotskysta e os Desvios de “Esquerda”",
     "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "João Pedro Fragoso, Rompendo com Velhas Ideias",
     "ano": "2024",
     "original": "https://www.youtube.com/watch?v=7Uj9tXiXbrs"
@@ -4572,6 +5017,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1928",
     "original": "https://www.marxists.org/portugues/stalin/1928/10/19.htm"
@@ -4583,6 +5029,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 49 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1928",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1928/11/19.htm"
@@ -4593,7 +5040,8 @@ const registrosGuia = [
     "referencia": "The Right Deviation in the C.P.S.U.(B.) - Josef Stalin, 1929",
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
-    "nota": "Guia de estudos · página 49 do PDF",
+    "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1929",
     "original": "https://www.marxists.org/reference/archive/stalin/works/1929/04/22.htm"
@@ -4604,7 +5052,8 @@ const registrosGuia = [
     "referencia": "Como Superar os Desvios Direitistas e Nacionalistas na Direção do Partido - Boleslaw Bierut, 1948",
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
-    "nota": "Guia de estudos · página 49 do PDF",
+    "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Boleslaw Bierut",
     "ano": "1948",
     "original": "https://www.marxists.org/portugues/bierut/1948/09/06.htm"
@@ -4616,6 +5065,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mao Zedong",
     "ano": "1957",
     "original": "https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_65.htm"
@@ -4627,6 +5077,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Renmin Ribao",
     "ano": "1949-1964",
     "original": "https://serviraopovo.com.br/2015/11/01/tres-importantes-lutas-na-frente-filosofica-da-china-1949-1964/"
@@ -4638,6 +5089,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da China",
     "ano": "1971",
     "original": "https://bannedthought.net/China/Individuals/MaoZedong/Other/PersonalityCult/l-File-1971-OnRevisionOfDraftOfConstitutionAndLinBiao.pdf"
@@ -4649,6 +5101,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Yao Wen-yuan",
     "ano": "1975",
     "original": "https://www.marxists.org/subject/china/peking-review/1975/PR1975-10a.htm"
@@ -4660,6 +5113,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Chih Heng",
     "ano": "1976",
     "original": "https://www.marxists.org/subject/china/peking-review/1976/PR1976-13a.htm"
@@ -4671,6 +5125,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Renmin Ribao",
     "ano": "1976",
     "original": "https://www.marxists.org/subject/china/peking-review/1976/PR1976-15d.htm"
@@ -4682,6 +5137,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 50 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Renmin Ribao",
     "ano": "1976",
     "original": "https://www.marxists.org/subject/china/peking-review/1976/PR1976-16a.htm"
@@ -4692,7 +5148,8 @@ const registrosGuia = [
     "referencia": "Denial of the Difference Between Socialism and Capitalism Is Not Allowed - Chin Chih-po, 1976",
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
-    "nota": "Guia de estudos · página 50 do PDF",
+    "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Chin Chih-po",
     "ano": "1976",
     "original": "https://www.marxists.org/subject/china/peking-review/1976/PR1976-16e.htm"
@@ -4703,7 +5160,8 @@ const registrosGuia = [
     "referencia": "Talks Concerning \"Criticizing Teng Hsiao-ping And Repulsing Right Deviationist Wind - Zhang Chunqiao, 1976",
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
-    "nota": "Guia de estudos · página 50 do PDF",
+    "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Zhang Chunqiao",
     "ano": "1976",
     "original": "https://michaelharrison.org.uk/wp-content/uploads/2020/06/Text-41-Talks-Concerning-%E2%80%98Criticizing-Teng-Hsiao-ping-and-Repulsing-Right-Deviationist-Wind%E2%80%99-by-Chang-Chun-chiao.pdf"
@@ -4715,6 +5173,7 @@ const registrosGuia = [
     "assunto": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "secao": "Seção 16.3 – Sobre o Revisionismo Bukharinista e os Desvios de Direita",
     "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Presidente Gonzalo",
     "ano": "1988",
     "original": "https://serviraopovo.com.br/2024/04/15/sobre-a-tese-do-presidente-mao-delineiam-se-tres-mundos-presidente-gonzalo-1988/"
@@ -4726,6 +5185,7 @@ const registrosGuia = [
     "assunto": "Seção 16.4 – Sobre o Revisionismo Browderista",
     "secao": "Seção 16.4 – Sobre o Revisionismo Browderista",
     "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Z. Foster",
     "ano": "1945",
     "original": "https://www.marxists.org/archive/foster/1945/05/20.htm"
@@ -4737,6 +5197,7 @@ const registrosGuia = [
     "assunto": "Seção 16.4 – Sobre o Revisionismo Browderista",
     "secao": "Seção 16.4 – Sobre o Revisionismo Browderista",
     "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Z. Foster",
     "ano": "1945",
     "original": "https://www.marxists.org/archive/foster/1945/07/28.htm"
@@ -4748,6 +5209,7 @@ const registrosGuia = [
     "assunto": "Seção 16.4 – Sobre o Revisionismo Browderista",
     "secao": "Seção 16.4 – Sobre o Revisionismo Browderista",
     "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Kurt Gossweiler",
     "ano": "2003",
     "original": "https://www.marxists.org/portugues/gossweiler/2003/mes/90.pdf"
@@ -4759,6 +5221,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1948",
     "original": "https://www.marxists.org/portugues/stalin/1948/05/04.htm"
@@ -4770,6 +5233,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 51 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gabinete de Informação",
     "ano": "1948",
     "original": "https://c21ch.newcastle.edu.au/stalin/t18/t18_274.htm"
@@ -4780,7 +5244,8 @@ const registrosGuia = [
     "referencia": "Liquidation of People's Democracy in Yugoslavia - Jornal “Revolutionary Democracy”",
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
-    "nota": "Guia de estudos · página 51 do PDF",
+    "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “Revolutionary Democracy”",
     "ano": "",
     "original": "https://www.revolutionarydemocracy.org/archive/index.htm#yugo"
@@ -4791,7 +5256,8 @@ const registrosGuia = [
     "referencia": "O Golpe Fascista de Tito “Legaliza” O Capitalismo na Iugoslávia - Partido dos Trabalhadores Romenos, 1951",
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
-    "nota": "Guia de estudos · página 51 do PDF",
+    "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido dos Trabalhadores Romenos",
     "ano": "1951",
     "original": "https://valedospomares.wordpress.com/2024/07/13/o-golpe-fascista-de-tito-legaliza-o-capitalismo-na-iugoslavia/"
@@ -4803,6 +5269,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "James Klugmann",
     "ano": "1951",
     "original": "https://www.marxists.org/history/international/comintern/1951/trotsky-tito/index.htm"
@@ -4814,6 +5281,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Dino G. Kyosev",
     "ano": "1951",
     "original": "https://november8ph.ca/tito-unmasked/"
@@ -4825,6 +5293,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1978",
     "original": "https://www.marxists.org/portugues/hoxha/1978/10/autogestao/"
@@ -4836,6 +5305,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1982",
     "original": "http://www.marx2mao.com/Other/TT82NB.html"
@@ -4847,6 +5317,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revolutionary Worker",
     "ano": "1999",
     "original": "https://revcom.us/a/v20/1000-1009/1001/kosobk.htm"
@@ -4858,6 +5329,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Karadzic-UDB-CIA-Phalange-Scorpion-Squads.htm"
@@ -4869,6 +5341,7 @@ const registrosGuia = [
     "assunto": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "secao": "Seção 16.5 – Sobre o Revisionismo Titoista",
     "nota": "Guia de estudos · página 52 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vlado Dapčević / Slavko Ćuruvija",
     "ano": "",
     "original": "https://november8ph.ca/cominformist-vlado-dapcevic-slavko-curuvija/"
@@ -4879,7 +5352,8 @@ const registrosGuia = [
     "referencia": "The Twentieth Congress and After - Neil Goold, 1956",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 52 do PDF",
+    "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Neil Goold",
     "ano": "1956",
     "original": "https://www.marxists.org/history/erol/uk.postww2/gooldxx.htm"
@@ -4890,7 +5364,8 @@ const registrosGuia = [
     "referencia": "A Carta Chinesa - Partido Comunista da China, 1963-1964",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 52 do PDF",
+    "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da China",
     "ano": "1963-1964",
     "original": "https://www.marxists.org/portugues/tematica/2003/mes/carta/index.htm"
@@ -4902,6 +5377,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1970",
     "original": "https://drive.google.com/file/d/1oMmFumEoJ04wYcAHabE5MdrVz6CePS8y/view"
@@ -4913,6 +5389,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Peoples Shangai Press",
     "ano": "1976",
     "original": "https://drive.google.com/file/d/1pw4c2qoYhgD3nSDjt383a24kZYXkOhXt/view"
@@ -4924,6 +5401,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1960",
     "original": "https://www.marxists.org/portugues/hoxha/1960/11/16.htm"
@@ -4935,6 +5413,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1964",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/revisionists.htm"
@@ -4946,6 +5425,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1964",
     "original": "https://www.revolutionarydemocracy.org/archive/openletter.htm"
@@ -4957,6 +5437,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 53 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “Zeri i Popullit”",
     "ano": "1965",
     "original": "http://ciml.250x.com/archive/pla/english/zip_1965_june_27_expose_to_the_end_the_double-faced_stand_of_the_khrushchevite_revisionists_towards_the_struggle_of_the_vietnamese_people.html"
@@ -4967,7 +5448,8 @@ const registrosGuia = [
     "referencia": "Where is Czechoslovakia Heading - Enver Hoxha, 1968 (pag.449-473)",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 53 do PDF",
+    "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1968"
   },
@@ -4977,7 +5459,8 @@ const registrosGuia = [
     "referencia": "Ok The Present International Situation - Enver Hoxha, 1968 (pag.474-497)",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 53 do PDF",
+    "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1968"
   },
@@ -4987,7 +5470,8 @@ const registrosGuia = [
     "referencia": "An Act Which Legalizes The Transformation Of Czechoslovakia Into a Colony Of The Soviet Revisionist - Enver Hoxha, 1968 (pag.515-521)",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 53 do PDF",
+    "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1968"
   },
@@ -4998,6 +5482,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1971",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/ebooks/sw/vol4.pdf"
@@ -5009,6 +5494,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albania Today",
     "ano": "1974",
     "original": "http://ciml.250x.com/archive/pla/english/at_1974_4_national_question_revisionism.html"
@@ -5020,6 +5506,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Natasha Iliriani",
     "ano": "1987",
     "original": "http://ciml.250x.com/archive/pla/english/1987_4_socialpolitical_studies_national_oppression_soviet_union.html"
@@ -5031,6 +5518,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “Albania Today”",
     "ano": "1974",
     "original": "http://ciml.250x.com/archive/pla/english/at_1974_3_revisionist_economic_integration.html"
@@ -5042,6 +5530,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "“Jornal” Albania Today",
     "ano": "1975",
     "original": "http://ciml.250x.com/archive/pla/english/at_1975_3_soviet_expansion_and_domination.html"
@@ -5053,6 +5542,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1980",
     "original": "https://www.marxists.org/portugues/hoxha/1980/01/05.htm"
@@ -5064,6 +5554,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 54 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1980",
     "original": "https://www.marxists.org/portugues/hoxha/1980/mes/eurocomunismo.pdf"
@@ -5074,7 +5565,8 @@ const registrosGuia = [
     "referencia": "Le Parti Communiste français - Les Materialistes",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 54 do PDF",
+    "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Les Materialistes",
     "ano": "",
     "original": "https://lesmaterialistes.com/parti-communiste-francais"
@@ -5085,7 +5577,8 @@ const registrosGuia = [
     "referencia": "L'économiste Eugen Varga au service de Khrouchtchev - Les Materialistes",
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 54 do PDF",
+    "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Les Materialistes",
     "ano": "",
     "original": "https://materialisme-dialectique.com/leconomiste-eugen-varga/#L'%C3%A9conomiste-Eugen-Varga-au-service-de-Khrouchtchev"
@@ -5097,20 +5590,10 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Les Materialistes",
     "ano": "",
     "original": "https://materialisme-dialectique.com/nikita-khrouchtchev-et-le-revisionnisme-par-le-degel-dans-lurss-desormais-majoritairement-urbaine/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Three Kinds of Revisionism in Indian and Amerikan Politics",
-    "referencia": "Three Kinds of Revisionism in Indian and Amerikan Politics - Jornal “The Masses”, 2023",
-    "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
-    "nota": "Guia de estudos · página 55 do PDF",
-    "autor": "Jornal “The Masses”",
-    "ano": "2023",
-    "original": "https://the-masses.org/2023/09/20/three-kinds-of-revisionism-in-indian-and-amerikan-politics/"
   },
   {
     "colecao": "guia",
@@ -5119,6 +5602,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1981",
     "original": "https://www.marxists.org/portugues/hoxha/1981/mes/stalin.pdf"
@@ -5130,6 +5614,7 @@ const registrosGuia = [
     "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
     "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://november8ph.ca/programmatic-proclamation-of-the-soviet-revolutionary-communists-bolsheviks/"
   },
   {
@@ -5139,6 +5624,7 @@ const registrosGuia = [
     "assunto": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
     "secao": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
     "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista do Sri-Lanka",
     "ano": "1981",
     "original": "https://serviraopovo.com.br/2024/02/05/enver-hoxha-refutado-partido-comunista-do-sri-lanka-1981/"
@@ -5150,6 +5636,7 @@ const registrosGuia = [
     "assunto": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
     "secao": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
     "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "J. Werner",
     "ano": "1979",
     "original": "https://www.marxists.org/history/erol/ncm-5/rcp-hoxha/index.htm"
@@ -5161,9 +5648,21 @@ const registrosGuia = [
     "assunto": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
     "secao": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
     "nota": "Guia de estudos · página 55 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albênzio Dias de Carvalho",
     "ano": "",
     "original": "https://www.bannedthought.net/Brazil/RevDocs/O_Revisionismo_Albanes_2006.pdf"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Hoxha vs. Mao - Kommunistische ArbeiterbundDeutschlands",
+    "referencia": "Hoxha vs. Mao - Kommunistische ArbeiterbundDeutschlands",
+    "assunto": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
+    "secao": "Seção 16.7 - Sobre o Dogmato-Revisionismo Albanes",
+    "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
+    "original": "https://www.mlpd.de/english/2019/hoxha-versus-mao-tsetung-defend-marxism-leninism-and-mao-tsetung-thought",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -5172,6 +5671,7 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Josef Stalin",
     "ano": "1907",
     "original": "https://www.marxists.org/portugues/stalin/1907/anarquismo/index.htm"
@@ -5183,7 +5683,9 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
-    "original": "https://archive.org/details/anarchismandanarchosyndicalism/mode/2up"
+    "edicao": "Revisão recebida",
+    "original": "https://files.libcom.org/files/Anarchism%20&%20Anarcho-Syndicalism%20Selected%20Writings%20By%20Marx,%20Engels,%20Lenin%20[(New%20World%20Paperbacks)%201972].pdf",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -5192,6 +5694,7 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Eric Hobsbawm",
     "ano": "1973",
     "original": "http://library.lol/main/85AA79DE13BE58E393F2B8E00DB3434A"
@@ -5203,6 +5706,7 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jason Yanowitz",
     "ano": "2007",
     "original": "https://web.archive.org/web/20070807015703/https://isreview.org/issues/53/makhno.shtml"
@@ -5214,6 +5718,7 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Colin Darch",
     "ano": "1985",
     "original": "https://www.colindarch.info/docs/19851100_Myth_of_Makhno.pdf"
@@ -5225,6 +5730,7 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Colin Darch",
     "ano": "1994",
     "original": "https://archive.org/details/Makhnovshchina_CMDarch/mode/2up"
@@ -5236,6 +5742,7 @@ const registrosGuia = [
     "assunto": "Seção 17 – Sobre o Anarquismo",
     "secao": "Seção 17 – Sobre o Anarquismo",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Colin Darch",
     "ano": "2020",
     "original": "https://diasporiana.org.ua/wp-content/uploads/books/26581/file.pdf"
@@ -5247,6 +5754,7 @@ const registrosGuia = [
     "assunto": "Seção 18 - Sobre a Não Violência",
     "secao": "Seção 18 - Sobre a Não Violência",
     "nota": "Guia de estudos · página 56 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Domenico Losurdo",
     "ano": "2012",
     "original": "https://drive.google.com/file/d/19eGD64AAp_HY8aZ5HbCRRrBz9D9-uxF-"
@@ -5257,7 +5765,8 @@ const registrosGuia = [
     "referencia": "Como a Não Violência protege o Estado - Peter Gelderloss",
     "assunto": "Seção 18 - Sobre a Não Violência",
     "secao": "Seção 18 - Sobre a Não Violência",
-    "nota": "Guia de estudos · página 56 do PDF",
+    "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Peter Gelderloss",
     "ano": "",
     "original": "https://we.riseup.net/assets/511099/gelderloos-peter+violencia+LINEAR.pdf"
@@ -5268,7 +5777,8 @@ const registrosGuia = [
     "referencia": "In Defense of Hatred - Jornal “The Masses”, 2024",
     "assunto": "Seção 18 - Sobre a Não Violência",
     "secao": "Seção 18 - Sobre a Não Violência",
-    "nota": "Guia de estudos · página 56 do PDF",
+    "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal “The Masses”",
     "ano": "2024",
     "original": "https://the-masses.org/2024/03/27/in-defense-of-hatred/"
@@ -5280,6 +5790,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1980",
     "original": "https://www.marxists.org/reference/archive/hoxha/works/1976/khruschevites/index.htm"
@@ -5291,6 +5802,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.marxists.org/portugues/kaganovitch/ano/mes/06.pdf"
   },
   {
@@ -5300,6 +5812,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Thomas Kenny, Keeran Roger",
     "ano": "2004",
     "original": "https://annas-archive.org/md5/e559b770889570977e634c2afef8c5b0"
@@ -5311,6 +5824,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Joseph Ball",
     "ano": "2010",
     "original": "https://bannedthought.net/USSR/MiscAntiRevisionist/RestorationOfCapitalismInSovietUnionIn1950s-Ball.pdf"
@@ -5322,6 +5836,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott e Allin Cottrell",
     "ano": "",
     "original": "https://ominhocario.wordpress.com/2017/05/08/economia-e-planejamento-sovieticos-e-as-licoes-na-queda/"
@@ -5333,6 +5848,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ludo Martens",
     "ano": "1991",
     "original": "https://drive.google.com/file/d/1KeJ42YRyA96XRmB8gtk2Q9HQpZHqqvo4/edit"
@@ -5344,6 +5860,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 57 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ludo Martens",
     "ano": "",
     "original": "https://drive.google.com/file/d/1l2zdw6_uS2dR9dSiybD980ra5qiduh5u"
@@ -5354,7 +5871,8 @@ const registrosGuia = [
     "referencia": "Khrushchev e a desagregação da URSS - Mikhail Kilev, 1999",
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
-    "nota": "Guia de estudos · página 57 do PDF",
+    "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mikhail Kilev",
     "ano": "1999",
     "original": "https://www.hist-socialismo.com/docs/Khruchoveadesagregacaodaurss.pdf"
@@ -5365,7 +5883,8 @@ const registrosGuia = [
     "referencia": "How Capitalism has been Restored in the Soviet Union and What This Means for the World Struggle, by the Revolutionary Union, 1974",
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
-    "nota": "Guia de estudos · página 57 do PDF",
+    "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://bannedthought.net/USA/RU/RP/RP7/RU-RP7.pdf"
   },
   {
@@ -5375,6 +5894,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revolutionary Communist Party USA",
     "ano": "1983",
     "original": "https://bannedthought.net/USSR/RCP-Docs/SovietUnion-Debate1983.pdf"
@@ -5386,6 +5906,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revolutionary Communist Party USA",
     "ano": "1983",
     "original": "https://bannedthought.net/USSR/RCP-Docs/SUSoSI/SUSoSI-II-1983-Entire.pdf"
@@ -5397,6 +5918,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Lenny Wolff; Aaron Davis",
     "ano": "1984",
     "original": "https://bannedthought.net/USSR/RCP-Docs/Wolff-Davis-1984.pdf"
@@ -5408,6 +5930,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bill Bland",
     "ano": "1998",
     "original": "https://bannedthought.net/USSR/MiscAntiRevisionist/Bland-TheRestorationOfCapitalismInTheSovietUnion-1998-OCR.pdf"
@@ -5419,6 +5942,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tatiana Khabarova",
     "ano": "1990",
     "original": "http://www.hist-socialismo.com/docs/Socialismo_e_%20Capitalismo_de_Estado.pdf"
@@ -5430,6 +5954,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tatiana Khabarova",
     "ano": "2002",
     "original": "http://www.hist-socialismo.com/docs/KhabarovaMaisValia.pdf"
@@ -5441,6 +5966,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Spiro Dede",
     "ano": "1983",
     "original": "http://ciml.250x.com/archive/pla/english/dede_spiro_the_counter-revolution_within_the_counter-revolution.pdf"
@@ -5452,6 +5978,7 @@ const registrosGuia = [
     "assunto": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "secao": "Seção 19.1 - Sobre a Restauração do Capitalismo na URSS e Leste Europeu",
     "nota": "Guia de estudos · página 58 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://foreignlanguages.press/wp-content/uploads/2020/08/N03-Which-East-is-Red-2nd-Printing.pdf"
   },
   {
@@ -5461,6 +5988,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tjen Folket",
     "ano": "2019",
     "original": "https://tjen--folket-no.translate.goog/2019/08/15/china-a-social-imperialist-great-power/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp"
@@ -5472,6 +6000,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grupo Comunista – Maoista",
     "ano": "2021",
     "original": "https://serviraopovo.com.br/2021/08/13/china-comemorar-o-centenario-da-fundacao-do-pcch-grupo-comunista-maoista-2021/"
@@ -5483,6 +6012,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Antonio Rosales Vargas",
     "ano": "1989",
     "original": "https://annas-archive.org/md5/5ac28371cfdafb630b97c3ec3f7ba4fc"
@@ -5494,6 +6024,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Charles Bettelheim",
     "ano": "1978",
     "original": "https://drive.google.com/file/d/1MGfBPUZTEexPrrSW1A3lwgeD9YdhvIeY/edit"
@@ -5505,6 +6036,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Hinton",
     "ano": "1990",
     "original": "https://michaelharrison.org.uk/wp-content/uploads/2023/03/The-Great-Reversal-The-Privatization-of-China-1978-1989-William-Hinton.pdf"
@@ -5516,6 +6048,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Deng-yuan Hsu & Pao-yu Ching",
     "ano": "2017",
     "original": "https://foreignlanguages.press/wp-content/uploads/2020/08/S11-Rethinking-Socialism-4th-Printing.pdf"
@@ -5527,6 +6060,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Pao-Yu Ching",
     "ano": "2019",
     "original": "https://foreignlanguages.press/wp-content/uploads/2020/11/N01-From-Victory-to-Defeat-5th-Printing.pdf"
@@ -5538,6 +6072,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 59 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Pao-yu Ching",
     "ano": "2021",
     "original": "https://foreignlanguages.press/wp-content/uploads/2021/11/N11-Revolution-and-Counterrevolution-1st-Printing.pdf"
@@ -5548,7 +6083,8 @@ const registrosGuia = [
     "referencia": "From Commune to Capitalism: How China’s Peasants Lost Collective Farming and Gained Urban Poverty - Zhun Xu, 2018",
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
-    "nota": "Guia de estudos · página 59 do PDF",
+    "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Zhun Xu",
     "ano": "2018",
     "original": "https://annas-archive.org/md5/31fda3a7798360eee5e91bb6434ecc7d"
@@ -5560,6 +6096,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "N. B. Turner",
     "ano": "2014",
     "original": "https://www.bannedthought.net/International/Red-Path/01/RP-8.5x11-IsChinaAnImperialistCountry-140320.pdf"
@@ -5571,6 +6108,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da Índia (Maoista)",
     "ano": "2018",
     "original": "https://annas-archive.org/md5/f68ac84d480d41a222818d802f3af7ca"
@@ -5582,6 +6120,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da Índia (Maoista)",
     "ano": "2021",
     "original": "https://www.bannedthought.net/India/CPI-Maoist-Docs/Books/China-Social-Imperialism-CPI-Maoist-2021-Eng-view.pdf"
@@ -5593,6 +6132,7 @@ const registrosGuia = [
     "assunto": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "secao": "Seção 19.2 - Sobre a Restauração do Capitalismo na China",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rompendo com Velhas Ideias”",
     "ano": "2024",
     "original": "https://www.youtube.com/playlist?list=PLMEM-zKbD12OjWLGr6-Yq7GsjXmJOSrjk"
@@ -5604,6 +6144,7 @@ const registrosGuia = [
     "assunto": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "secao": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista da Nova Zelândia",
     "ano": "1991",
     "original": "https://www.marxists.org/history/erol/new-zealand/cpnz-albania/index.htm"
@@ -5615,6 +6156,7 @@ const registrosGuia = [
     "assunto": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "secao": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista Unido da Albânia",
     "ano": "2000",
     "original": "https://www.revolutionarydemocracy.org/rdv7n1/Albania.htm"
@@ -5626,6 +6168,7 @@ const registrosGuia = [
     "assunto": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "secao": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "nota": "Guia de estudos · página 60 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Roter Morgen",
     "ano": "1991",
     "original": "https://bannedthought.net/Albania/CollapseOfSocialism/TheRevisionistAliaAndCo.-EnemiesOfTheAlbanianPeople-RoterMorgen-Eng.pdf"
@@ -5636,7 +6179,8 @@ const registrosGuia = [
     "referencia": "“A história está cheia de sucessos e derrotas temporárias” - Qemal Cicollari, 2023",
     "assunto": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
     "secao": "Seção 19.3 - Sobre a Restauração do Capitalismo na Albânia",
-    "nota": "Guia de estudos · página 60 do PDF",
+    "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Qemal Cicollari",
     "ano": "2023",
     "original": "https://thalescaramante.medium.com/qemal-cicollari-a-hist%C3%B3ria-est%C3%A1-cheia-de-sucessos-e-derrotas-tempor%C3%A1rias-26c4f3097187"
@@ -5648,6 +6192,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Romeu Adriano da Silva",
     "ano": "2017",
     "original": "https://periodicos.sbu.unicamp.br/ojs/index.php/histedbr/article/view/8645330"
@@ -5659,6 +6204,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Enver Hoxha",
     "ano": "1968",
     "original": "https://valedospomares.wordpress.com/2024/08/10/traducao-o-punho-dos-comunistas-marxistas-leninistas-deve-tambem-esmagar-o-aventureirismo-de-esquerda-a-prole-do-revisionismo-moderno-enver-hoxha/"
@@ -5670,6 +6216,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista Revolucionário EUA",
     "ano": "1977",
     "original": "https://www.marxists.org/history/erol/ncm-3/rcp-cuba.pdf"
@@ -5681,6 +6228,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Comintern Stalinista-Hoxhaista (OBS: o texto possui errôneas posições Anti-Dimitrov e Anti-Mao)",
     "ano": "",
     "original": "http://ciml.250x.com/sections/portuguese_section/to_portuguese/cuban_revisionism_portuguese.pdf"
@@ -5692,6 +6240,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido Comunista Revolucionário EUA",
     "ano": "1979",
     "original": "https://www.marxists.org/history/erol/ncm-5/rcp-vietnam.pdf"
@@ -5703,6 +6252,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 61 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "César Alexandre da Silva Aprile",
     "ano": "2024",
     "original": "https://valedospomares.wordpress.com/2024/02/08/uma-profunda-critica-ao-anti-marxismo-juche/"
@@ -5713,7 +6263,8 @@ const registrosGuia = [
     "referencia": "Por que não há países socialistas atualmente? - Blog “Servir ao Povo”, 2016",
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
-    "nota": "Guia de estudos · página 61 do PDF",
+    "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “Servir ao Povo”",
     "ano": "2016",
     "original": "https://serviraopovo.com.br/2016/01/08/por-que-nao-ha-paises-socialistas-atualmente/"
@@ -5725,6 +6276,7 @@ const registrosGuia = [
     "assunto": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "secao": "Seção 19.4 - Sobre Outros Casos de Revisionismo e Restaurações Capitalistas:",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rompendo com Velhas Ideias”",
     "ano": "2024",
     "original": "https://www.youtube.com/playlist?list=PLMEM-zKbD12MykIfJ4rst8UDnsLBboCuM"
@@ -5736,6 +6288,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Soviet-media-criticism-rights.htm"
@@ -5747,6 +6300,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Soviet-media-criticism-rights.htm"
@@ -5758,6 +6312,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Lawrence & Wishart",
     "ano": "1941",
     "original": "https://bannedthought.net/USSR/GeneralInfo-SocialistEra/USSR-SpeaksForItself-No.3-DemocracyInPractice-London-1941-OCR.pdf"
@@ -5769,6 +6324,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Sydney Webb; Beatrice Webb",
     "ano": "1935",
     "original": "https://drive.google.com/drive/folders/1TFUxbZF3YbcaMaDeYWk3Jp2wA4suIbVw"
@@ -5780,6 +6336,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Robert W. Thurston",
     "ano": "1996",
     "original": "http://library.lol/main/BCB105833AA3F469F1131209E3875A9F"
@@ -5791,6 +6348,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 62 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "J. Arch. Getty",
     "ano": "1991",
     "original": "https://www.mat.univie.ac.at/~neretin/misc/getty.pdf"
@@ -5801,7 +6359,8 @@ const registrosGuia = [
     "referencia": "The social and state structure of the USSR - Karpinsky, 1952",
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 62 do PDF",
+    "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Karpinsky",
     "ano": "1952",
     "original": "http://ciml.250x.com/archive/ussr/english/1952_the_social_and_state_structure_of_the_ussr.pdf"
@@ -5813,6 +6372,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Pat Sloan",
     "ano": "1937",
     "original": "https://annas-archive.org/md5/c22e40075143d321a449a15690f82720"
@@ -5824,6 +6384,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "M.B. Mitin",
     "ano": "1947",
     "original": "https://annas-archive.org/md5/02c62fde74b7b6b332ae6f11d26149b6"
@@ -5835,6 +6396,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1934",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/dictatorship-and-democracy-in-the-soviet-union-by-anna-louise-strong-1934"
@@ -5846,6 +6408,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tatiana Kharabarova",
     "ano": "1994",
     "original": "https://www.hist-socialismo.com/docs/StalineeDemocracia.pdf"
@@ -5857,6 +6420,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Sam Darcy",
     "ano": "",
     "original": "https://www.hist-socialismo.com/docs/DarcyDemocraciaURSS30.pdf"
@@ -5868,6 +6432,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Hermes Antônio Peixoto Junior",
     "ano": "2019",
     "original": "https://acervodigital.ufpr.br/xmlui/handle/1884/70760"
@@ -5879,6 +6444,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Domenico Losurdo",
     "ano": "2006",
     "original": "https://www.marxists.org/portugues/losurdo/2002/mes/totalitarismo.pdf"
@@ -5890,6 +6456,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Willian H. Druprey",
     "ano": "1936",
     "original": "https://www.hist-socialismo.com/docs/DufreyURSSAnos30.pdf"
@@ -5901,6 +6468,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "The Co-Operative Publishing Society of Foreign Workers in The USSR",
     "ano": "1932",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/german-workers-in-the-soviet-union-1932"
@@ -5912,6 +6480,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 63 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Robert Allen",
     "ano": "2003",
     "original": "http://library.lol/main/FA5B6DE5135F49269CD2B35B727236F7"
@@ -5922,7 +6491,8 @@ const registrosGuia = [
     "referencia": "Industry in the U.S.S.R. - E. Lokshin, 1948",
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 63 do PDF",
+    "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "E. Lokshin",
     "ano": "1948",
     "original": "https://bannedthought.net/USSR/Economy-SocialistEra/IndustryInTheUSSR-Lokshin-1948.pdf"
@@ -5934,6 +6504,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1927",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/peasant-life-in-soviet-russia-by-anna-louise-strong-1927"
@@ -5945,6 +6516,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1931",
     "original": "https://archive.org/details/sovietsconquerwh1931unse/page/n7/mode/2up"
@@ -5956,6 +6528,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1931",
     "original": "https://annas-archive.org/md5/c5b4965bda7636fb629f20458f897f7d"
@@ -5967,6 +6540,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1944",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/soviet-farmers-by-anna-louise-strong-1944"
@@ -5978,6 +6552,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1928",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/new-lives-for-old-in-todays-russia-by-anna-louise-strong-1928"
@@ -5989,6 +6564,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1936",
     "original": "https://archive.org/details/this-soviet-world/page/n3/mode/2up"
@@ -6000,6 +6576,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1944",
     "original": "https://michaelharrison.org.uk/wp-content/uploads/2022/03/Peoples-of-the-USSR-by-Anna-Louise-Strong.pdf"
@@ -6011,6 +6588,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "N. Mikhailov",
     "ano": "1951",
     "original": "https://ia803108.us.archive.org/4/items/sixteenrepublics00mikh/sixteenrepublics00mikh.pdf"
@@ -6022,6 +6600,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "N. Mikhailov",
     "ano": "1939",
     "original": "https://ia601505.us.archive.org/32/items/in.ernet.dli.2015.169489/2015.169489.Land-Of-The-Soviets-A-Handbook-Of-The-Ussr.pdf"
@@ -6033,6 +6612,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 64 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexander Wickstead",
     "ano": "1928",
     "original": "http://ciml.250x.com/archive/ussr/english/1928_life_under_the_soviets_alexander_wickstead.pdf"
@@ -6043,7 +6623,8 @@ const registrosGuia = [
     "referencia": "In Place of Profit - Harry F. Ward, 1933",
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 64 do PDF",
+    "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Harry F. Ward",
     "ano": "1933",
     "original": "http://ciml.250x.com/archive/ussr/english/in_place_of_profit.pdf"
@@ -6055,6 +6636,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Maurice J.Shore",
     "ano": "1947",
     "original": "http://ciml.250x.com/archive/ussr/english/1947_soviet_education.pdf"
@@ -6066,6 +6648,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vyshinsky",
     "ano": "1948",
     "original": "http://ciml.250x.com/archive/ussr/english/1948_vyshinsky-the_law_of_the_soviet_state.pdf"
@@ -6077,6 +6660,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Henry E. Sigerist",
     "ano": "1947",
     "original": "http://ciml.250x.com/archive/ussr/english/1947_medicine_and_health_in_the_ussr.pdf"
@@ -6088,6 +6672,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "International Publishing House",
     "ano": "1947",
     "original": "http://ciml.250x.com/archive/ussr/english/1947_cultural_life_in_the_soviet_union.pdf"
@@ -6099,6 +6684,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "The American Russian Institute",
     "ano": "1943",
     "original": "http://ciml.250x.com/archive/ussr/english/1943_sovietunion_today.pdf"
@@ -6110,6 +6696,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "SRT PUBLICATIONS. Inc",
     "ano": "1951",
     "original": "http://ciml.250x.com/archive/ussr/english/1951-russia_with_my_own_eyes_delegation_of_british_workers.pdf"
@@ -6121,6 +6708,7 @@ const registrosGuia = [
     "assunto": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 20 - Democracia, Qualidade de Vida e Economia na União Soviética Durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Claude Varlet",
     "ano": "1978",
     "original": "https://www.revolutionarydemocracy.org/French/varlet.htm"
@@ -6132,6 +6720,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 65 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Michael Sayers ; Albert E. Kahn",
     "ano": "1954",
     "original": "https://serviraopovo.com.br/2023/11/08/livro-completo-a-grande-conspiracao-a-guerra-secreta-contra-a-russia-sovietica-michael-sayers-e-albert-e-kahn/"
@@ -6142,7 +6731,8 @@ const registrosGuia = [
     "referencia": "Um Outro Olhar Sobre Stáline - Ludo Martens, 1994",
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 65 do PDF",
+    "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ludo Martens",
     "ano": "1994",
     "original": "https://www.marxists.org/portugues/martens/1994/olhar/index.htm"
@@ -6153,7 +6743,8 @@ const registrosGuia = [
     "referencia": "Stalin - Emil Ludwig, 1942",
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 65 do PDF",
+    "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Emil Ludwig",
     "ano": "1942",
     "original": "https://www.marxists.org/portugues/stalin/biografia/ludwig/index.htm"
@@ -6165,6 +6756,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Viktor N. Zemskov",
     "ano": "2001",
     "original": "https://www.hist-socialismo.com/docs/OverdadeiroterrordeStaline.pdf"
@@ -6176,6 +6768,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "John Arch Getty; Gábor T. Rittersporn; Viktor N. Zemskov",
     "ano": "1993",
     "original": "https://sovietinfo.tripod.com/GTY-Penal_System.pdf"
@@ -6187,6 +6780,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "John Arch Getty",
     "ano": "1987",
     "original": "https://annas-archive.org/md5/54bbf34616a85d4a4bfed8d0311d35e5"
@@ -6198,6 +6792,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "John Arch Getty; Roberta Thompson Manning",
     "ano": "1992",
     "original": "https://annas-archive.org/md5/f6f76831d2537c8750f7c08000ac66a9"
@@ -6209,6 +6804,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "John Arch Getty; Oleg V. Naumov",
     "ano": "1999",
     "original": "https://annas-archive.org/md5/0d7c058ef17bdd7f1e8a8b001abfe5d0"
@@ -6220,6 +6816,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "John Arch Getty",
     "ano": "",
     "original": "https://www.youtube.com/watch?v=JsLPtEN62Fg"
@@ -6231,6 +6828,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://msuweb.montclair.edu/~furrg/tukh.html"
   },
   {
@@ -6240,6 +6838,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr; Vladimir L. Bobrov",
     "ano": "2010",
     "original": "https://web.archive.org/web/20170809161718/http:/clogic.eserver.org/2010/Furr.pdf"
@@ -6251,6 +6850,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 66 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2011",
     "original": "https://annas-archive.org/md5/ae9982682077611904b4d752df26b6d6"
@@ -6261,7 +6861,8 @@ const registrosGuia = [
     "referencia": "The Murder of Sergei Kirov – History, Scholarship and the Anti-Stalin Paradigm - Grover Furr, 2013",
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 66 do PDF",
+    "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2013",
     "original": "https://annas-archive.org/md5/8006d1d59d68dd7353bc9aa2aac2848f"
@@ -6273,6 +6874,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2015",
     "original": "https://annas-archive.org/md5/c7eaae7aa0717f7d9d8ae0e9298b08f3"
@@ -6284,6 +6886,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2017",
     "original": "https://annas-archive.org/md5/18ada1aa5b8094db6e5c31c8ee7d94a3"
@@ -6295,6 +6898,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2018",
     "original": "https://annas-archive.org/md5/d0f1cc17c8e104d94455b1f0eb6dfc71"
@@ -6306,6 +6910,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Katyn.htm"
@@ -6317,6 +6922,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2017",
     "original": "https://annas-archive.org/md5/10d697104a7831f0301673da86ab2536"
@@ -6328,6 +6934,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2019",
     "original": "https://annas-archive.org/md5/0fa2be18e21402199e0a70ca6adb223e"
@@ -6339,6 +6946,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/soviet-interrogation.htm"
@@ -6350,6 +6958,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Domenico Losurdo",
     "ano": "2010",
     "original": "https://annas-archive.org/md5/9db6ececae94b9835a81147c0997472e"
@@ -6361,6 +6970,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 67 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Dennis “Klo” McKinsey",
     "ano": "",
     "original": "https://espressostalinist.com/the-real-stalin-series/"
@@ -6371,7 +6981,8 @@ const registrosGuia = [
     "referencia": "Black Book of Communism Correction Battle - Movimento Maoista Internacionalista, 2001",
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 67 do PDF",
+    "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Movimento Maoista Internacionalista",
     "ano": "2001",
     "original": "https://www.prisoncensorship.info/archive/etext/agitation/blackbook/"
@@ -6383,6 +6994,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Aleksandr Dyukov",
     "ano": "2008",
     "original": "https://mltheory.files.wordpress.com/2017/06/soviet_story_2008.pdf"
@@ -6394,6 +7006,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "César Alexandre da Silva Aprile",
     "ano": "2023",
     "original": "https://valedospomares.wordpress.com/2024/03/30/do-terror-vermelho-ao-terror-branco-uma-breve-historia-sobre-o-terror-cesar-alexandre-da-silva/"
@@ -6405,6 +7018,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/MI6-Lenin-opposed-terror-Trotsky-Zinoviev-supported.htm"
@@ -6416,6 +7030,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Viktor N. Zemskov",
     "ano": "2006",
     "original": "https://stalinism.ru/repressii/616.html"
@@ -6427,9 +7042,11 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
-    "original": "https://sovinform.net/Karadzic-UDB-CIA-Phalange-Scorpion-Squads.htm"
+    "original": "https://sovinform.net/Corrective-Labour-Camps.htm",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -6438,6 +7055,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Viktor N. Zemskov",
     "ano": "2005",
     "original": "https://stalinism.ru/kollektivizatsiya/kulatskaya-ssyilka-v-30-e-godyi.html"
@@ -6449,6 +7067,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Viktor N. Zemskov",
     "ano": "2018",
     "original": "https://stalinism.ru/dokumentyi/stalin-i-narod-pochemu-ne-bylo-vosstaniya.html"
@@ -6460,6 +7079,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Igor Pykhalov",
     "ano": "2006",
     "original": "https://stalinism.ru/repressii/za-chto-stalin-vyiselyal-narodyi.html"
@@ -6471,6 +7091,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 68 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "S. Mironin",
     "ano": "2007",
     "original": "https://stalinism.ru/repressii/repressiileningradskoe-delo-nado-li-stavit-kavyichki.html"
@@ -6481,7 +7102,8 @@ const registrosGuia = [
     "referencia": "\"Soviet Anti Semitism\" The BIG Lie! - Moses Miller, 1948",
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 68 do PDF",
+    "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Moses Miller",
     "ano": "1948",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/soviet-anti-semitism-the-big-lie-by-moses-miller-1948"
@@ -6493,20 +7115,10 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “Alliance Marxist-Leninist”",
     "ano": "1998",
     "original": "https://ml-review.ca/aml/AllianceIssues/All30table.htm"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Сталин и Русская Православная Церковь",
-    "referencia": "Сталин и Русская Православная Церковь - V.Karpov, 2006",
-    "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
-    "nota": "Guia de estudos · página 69 do PDF",
-    "autor": "V.Karpov",
-    "ano": "2006",
-    "original": "https://stalinism.ru/stalin-i-tserkov/stalin-i-tserkovstalin-i-russkaya-pravoslavnaya-tserkov.html"
   },
   {
     "colecao": "guia",
@@ -6515,6 +7127,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Douglas Tottle",
     "ano": "1987",
     "original": "https://archive.org/details/fraude-fome-e-fascismo-douglas-tottle"
@@ -6526,6 +7139,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mark B. Tauger",
     "ano": "",
     "original": "https://drive.google.com/drive/folders/18MVgSN1uC1xknFdRyp1xoJSQHAwAkteY"
@@ -6537,6 +7151,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "R.W. Davies; Stephen G. Wheatcroft",
     "ano": "2004",
     "original": "https://annas-archive.org/md5/d6d6d016d5de7eb9b468a45cec321faf"
@@ -6548,6 +7163,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "John Arch Getty",
     "ano": "1987",
     "original": "https://www.lrb.co.uk/the-paper/v09/n02/j.-arch-getty/starving-the-ukraine"
@@ -6559,6 +7175,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "E. Prudnykova ; I. Chigyrin",
     "ano": "2013",
     "original": "https://annas-archive.org/md5/77a01384aef35833899ea3f27006d4cb"
@@ -6570,6 +7187,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mário Sousa",
     "ano": "1998",
     "original": "http://www.mariosousa.se/mentirassobreahistoriadauniaosovietica.html"
@@ -6581,6 +7199,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 69 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/soviet-union-famine.htm"
@@ -6592,6 +7211,7 @@ const registrosGuia = [
     "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin · Sobre a Farsa do Holodomor",
     "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rompendo com Velhas Ideias”",
     "ano": "2024",
     "original": "https://www.youtube.com/watch?v=pRVWHDb4XdY"
@@ -6603,6 +7223,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albert Zysmanski",
     "ano": "1979",
     "original": "https://www.marxists.org/history/erol/ncm-6/red-flag.pdf"
@@ -6614,6 +7235,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "V.L Allen",
     "ano": "1987",
     "original": "https://archive.org/details/TheRussiansAreComing/page/n29/mode/2up"
@@ -6625,6 +7247,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Austin Murphy",
     "ano": "",
     "original": "https://cloudflare-ipfs.com/ipfs/bafykbzaced7irno6fctm5x5kh5xs45s25eyivgdq7ljtdgkwt4p34f44py5du?filename=Austin%20Murphy%20-%20The%20Triumph%20of%20Evil-European%20Press%20Academic%20Publishing%20%282000%29.pdf"
@@ -6636,6 +7259,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Albert Syzmanski",
     "ano": "1984",
     "original": "https://archive.org/details/HumanRightsInTheSovietUnion/page/n3/mode/2up"
@@ -6647,6 +7271,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bruni de la Motte & John Green",
     "ano": "2015",
     "original": "https://ia800109.us.archive.org/4/items/StasiStateOrSocialistParadise/StasiStateOrSocialistParadi-JohnGreen.pdf"
@@ -6658,6 +7283,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Stephen Gowans",
     "ano": "2009",
     "original": "https://gowans.blog/2009/10/25/democracy-east-germany-and-the-berlin-wall/"
@@ -6669,6 +7295,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 70 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "CIA",
     "ano": "1983",
     "original": "https://www.cia.gov/readingroom/docs/CIA-RDP84B00274R000300150009-5.pdf"
@@ -6680,6 +7307,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 71 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vicente Navarro",
     "ano": "1993",
     "original": "https://content.csbs.utah.edu/~mli/Econ%205420-6420-Fall%202018/Navarro-Has%20Socialism%20Failed.pdf"
@@ -6691,6 +7319,7 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 71 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Joseph Balls",
     "ano": "1989",
     "original": "https://content.csbs.utah.edu/~mli/Economics%207004/Ball-does%20socialism%20really%20lead%20to%20economic%20failure.pdf"
@@ -6702,50 +7331,82 @@ const registrosGuia = [
     "assunto": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "secao": "Seção 22 - Democracia, Qualidade de Vida, Economia e Repressão nos Estados Revisionistas",
     "nota": "Guia de estudos · página 71 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Howard Waitzkin",
     "ano": "",
     "original": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1646771/pdf/amjph00269-0055.pdf"
   },
   {
     "colecao": "guia",
-    "titulo": "The Myth of Soviet Imperialism",
-    "referencia": "The Myth of Soviet Imperialism - L.G. Churchward, 1951",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "titulo": "Documents and Materials - Volume 1 Eve of the Second World War",
+    "referencia": "Documents and Materials - Volume 1 Eve of the Second World War - Ministry of Foreign Affairs Of The USSR, 1948",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 71 do PDF",
-    "autor": "L.G. Churchward",
-    "ano": "1951",
-    "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/the-myth-of-soviet-imperialism-by-l-g-churchward-1952"
+    "edicao": "Revisão recebida",
+    "autor": "Ministry of Foreign Affairs Of The USSR",
+    "ano": "1948",
+    "original": "http://ciml.250x.com/archive/ussr/english/eve_of_2ww_1937-1938.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
-    "titulo": "Falsificators of History",
-    "referencia": "Falsificators of History - Soviet Information Bureau, 1948",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "titulo": "Documents and Materials - Volume 2 Eve of the Second World War",
+    "referencia": "Documents and Materials - Volume 2 Eve of the Second World War - Ministry of Foreign Affairs Of The USSR, 1948",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 71 do PDF",
-    "autor": "Soviet Information Bureau",
+    "edicao": "Revisão recebida",
+    "autor": "Ministry of Foreign Affairs Of The USSR",
     "ano": "1948",
-    "original": "https://november8ph.ca/falsificators-of-history/"
+    "original": "http://ciml.250x.com/archive/ussr/english/eve_of_2ww_1938-1939.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
     "titulo": "A history of Soviet Foreign Policy",
     "referencia": "A history of Soviet Foreign Policy - M. Ross, 1940",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 71 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "M. Ross",
     "ano": "1940",
     "original": "http://ciml.250x.com/archive/ussr/english/1940_a_history_of_soviet_foreign_policy.pdf"
   },
   {
     "colecao": "guia",
+    "titulo": "Falsificators of History",
+    "referencia": "Falsificators of History - Soviet Information Bureau, 1948",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "nota": "Guia de estudos · página 71 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Soviet Information Bureau",
+    "ano": "1948",
+    "original": "http://ciml.250x.com/archive/ussr/falsificators_of_history_1948.html",
+    "edicaoStatus": "Referência atualizada na revisão"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "The Myth of Soviet Imperialism",
+    "referencia": "The Myth of Soviet Imperialism - L.G. Churchward, 1951",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "nota": "Guia de estudos · página 71 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "L.G. Churchward",
+    "ano": "1951",
+    "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/the-myth-of-soviet-imperialism-by-l-g-churchward-1952"
+  },
+  {
+    "colecao": "guia",
     "titulo": "Did the Soviet Union Invade Poland in September 1939?",
     "referencia": "Did the Soviet Union Invade Poland in September 1939? - Grover Furr",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "nota": "Guia de estudos · página 71 do PDF",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "",
     "original": "https://msuweb.montclair.edu/~furrg/research/mlg09/did_ussr_invade_poland.html#Introduction"
@@ -6754,9 +7415,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "Behind the Polish-Soviet Break",
     "referencia": "Behind the Polish-Soviet Break - Alter Brody, 1943",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "nota": "Guia de estudos · página 71 do PDF",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alter Brody",
     "ano": "1943",
     "original": "https://ladyizdihar.com/blogs/izdihars-soviet-archive-2/behind-the-polish-soviet-break-by-alter-brody-1943"
@@ -6765,9 +7427,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "Soviet Russia and the Baltic Republics",
     "referencia": "Soviet Russia and the Baltic Republics - Farr Philip, 1944",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Farr Philip",
     "ano": "1944",
     "original": "https://revolutionarydemocracy.org/archive/BalticRepublics.pdf"
@@ -6776,9 +7439,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "Эстонский миф о «советской оккупации»",
     "referencia": "Эстонский миф о «советской оккупации» - Alexandre Dyukov, 2008",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alexandre Dyukov",
     "ano": "2008",
     "original": "http://militera.org/research/articles/d/t42745/"
@@ -6787,9 +7451,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "Nuevos documentos desclasificados desmienten los mitos de la liberación de Varsovia de los nazis",
     "referencia": "Nuevos documentos desclasificados desmienten los mitos de la liberación de Varsovia de los nazis - Jornal Russian Today, 2020",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jornal Russian Today",
     "ano": "2020",
     "original": "https://actualidad.rt.com/actualidad/340127-75-aniversario-liberacion-varsovia-nazis-documentos-desclasificados-mitos"
@@ -6798,9 +7463,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The Soviet-Finnish War (1939-40)",
     "referencia": "The Soviet-Finnish War (1939-40) - Revista “Alliance Marxist-Leninist”, 1990",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “Alliance Marxist-Leninist”",
     "ano": "1990",
     "original": "https://ml-review.ca/aml/CommunistLeague/CL-FINLANDWAR90.html"
@@ -6809,9 +7475,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "Beria and the Berlin Rising of 1953",
     "referencia": "Beria and the Berlin Rising of 1953 - Revista “Alliance Marxist-Leninist”, 2003",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “Alliance Marxist-Leninist”",
     "ano": "2003",
     "original": "https://ml-review.ca/aml/PAPER/AUGUST2003/berlinBeria1953.html"
@@ -6820,9 +7487,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The Truth About Hungary",
     "referencia": "The Truth About Hungary - Herbet Aptheker, 1957",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Herbet Aptheker",
     "ano": "1957",
     "original": "https://espressostalinist.files.wordpress.com/2010/12/the-truth-about-hungary.pdf?fbclid=IwAR2LO3pBDceO8-rjUwTNjI5o9RsPzp3CpcfLOiupfjpuCLepmreIYIR-fXw"
@@ -6831,9 +7499,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The Soviet Union and the Spanish Civil War",
     "referencia": "The Soviet Union and the Spanish Civil War - Revista “Alliance Marxist-Leninist”, 1996",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “Alliance Marxist-Leninist”",
     "ano": "1996",
     "original": "https://ml-review.ca/aml/CommunistLeague/Compass123-Spain1996.htm"
@@ -6842,18 +7511,20 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The Communist League: The Soviet Union and the Spanish Civil War",
     "referencia": "The Communist League: The Soviet Union and the Spanish Civil War",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 72 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://espressostalinist.com/2013/06/27/communist-league-the-soviet-union-and-the-spanish-civil-war/"
   },
   {
     "colecao": "guia",
     "titulo": "Anatomy of a Fraudulent Scholarly Work: Ronald Radosh’s “Spain Betrayed”",
     "referencia": "Anatomy of a Fraudulent Scholarly Work: Ronald Radosh’s “Spain Betrayed” - Grover Furr, 2003",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "nota": "Guia de estudos · página 72 do PDF",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Grover Furr",
     "ano": "2003",
     "original": "https://espressostalinist.com/2014/01/15/grover-furr-anatomy-of-a-fraudulent-scholarly-work-ronald-radoshs-spain-betrayed/"
@@ -6862,9 +7533,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "CIA: USSR Militarily funds Greece’s Communist-led Revolutionary Rebellion (1946-1949)",
     "referencia": "CIA: USSR Militarily funds Greece’s Communist-led Revolutionary Rebellion (1946-1949) - Saed Teymuri, 2023",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "nota": "Guia de estudos · página 72 do PDF",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/greece.htm"
@@ -6873,9 +7545,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "CIA documents debunk: The Myth of Soviet “Colonialism” in Hungary",
     "referencia": "CIA documents debunk: The Myth of Soviet “Colonialism” in Hungary - Saed Teymuri, 2023",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Soviet-holdings-Hungary.htm"
@@ -6884,9 +7557,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "CIA debunks myth of Soviet ‘Colonialism’ in Poland",
     "referencia": "CIA debunks myth of Soviet ‘Colonialism’ in Poland - Saed Teymuri, 2023",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/CIA-debunks-Soviet-colonialism-Poland-myth.htm"
@@ -6895,9 +7569,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The Founding of a People’s Democracy in Romania",
     "referencia": "The Founding of a People’s Democracy in Romania - Saed Teymuri, 2023",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Romania-Peoples-Democracy-Establishment.htm"
@@ -6906,9 +7581,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The 1948 Proletarian Revolution in Czechoslovakia’s Industrial Bourgeois-Democracy",
     "referencia": "The 1948 Proletarian Revolution in Czechoslovakia’s Industrial Bourgeois-Democracy - Saed Teymuri, 2023",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/Czechoslovakia-Proletarian-Revolution.htm"
@@ -6917,9 +7593,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "CIA: In Poland, the Communist-led Party was popular, Anglo-American imperialists were unpopular.",
     "referencia": "CIA: In Poland, the Communist-led Party was popular, Anglo-American imperialists were unpopular. - Saed Teymuri, 2023",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/CIA-Poland-Communist-led-PPR-popular.htm"
@@ -6928,9 +7605,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "I Saw the New Poland",
     "referencia": "I Saw the New Poland - Anna Louise Strong, 1966",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1966",
     "original": "https://www.revolutionarydemocracy.org/archive/polblurb.htm"
@@ -6939,9 +7617,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "A Short Outline of the History of the Mongolian People’s Revolution",
     "referencia": "A Short Outline of the History of the Mongolian People’s Revolution — K. Choibalsan",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "K. Choibalsan",
     "ano": "",
     "original": "https://november8ph.ca/a-short-outline-of-the-history-of-the-mongolian-peoples-revolution/"
@@ -6950,9 +7629,10 @@ const registrosGuia = [
     "colecao": "guia",
     "titulo": "The German Democratic Republic in the Fight for the Unity of Germany",
     "referencia": "The German Democratic Republic in the Fight for the Unity of Germany",
-    "assunto": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
-    "secao": "Seção 23 - Sobre as Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "assunto": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
+    "secao": "Seção 23 - Sobre a Política Externa, Anexações Territoriais e Interferência Internacional Exercida pela União Soviética Durante a Chefatura de Josef Stalin",
     "nota": "Guia de estudos · página 73 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://november8ph.ca/the-german-democratic-republic-in-the-fight-for-the-unity-of-germany/"
   },
   {
@@ -6961,7 +7641,8 @@ const registrosGuia = [
     "referencia": "WWII lend-lease: was the US aid that helpful? - Evgeniy Spitsyn, 2015",
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
-    "nota": "Guia de estudos · página 73 do PDF",
+    "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Evgeniy Spitsyn",
     "ano": "2015",
     "original": "https://web.archive.org/web/20230607174249/https://orientalreview.org/2015/05/12/wwii-lend-lease-was-the-us-aid-helpful-enough-i/",
@@ -6976,6 +7657,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “Alliance Marxist-Leninist”",
     "ano": "1993",
     "original": "https://ml-review.ca/aml/Lysenko/lysenkotable.html"
@@ -6987,6 +7669,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Vodchenko Roman",
     "ano": "2017",
     "original": "https://leninism.su/lie/4552-mif-o-nemetskikh-dengakh-bolshevikov-pamyatnik-mrakobesiyu.html"
@@ -6998,6 +7681,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Canal do Youtube “TheFreeFlow”",
     "ano": "2014",
     "original": "https://www.youtube.com/watch?v=iaZXojJsVlA"
@@ -7009,6 +7693,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Saed Teymuri",
     "ano": "2023",
     "original": "https://sovinform.net/soviet-high-command-banned-troops-from-rape-in-germany.htm"
@@ -7020,6 +7705,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nikita Mendkovich",
     "ano": "",
     "original": "http://actualhistory.ru/51",
@@ -7035,6 +7721,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jack Smith",
     "ano": "2012",
     "original": "https://msuweb.montclair.edu/~furrg/defamationofgf_12.13.12.pdf"
@@ -7046,6 +7733,7 @@ const registrosGuia = [
     "assunto": "Seção 24 - Arquivos Variados",
     "secao": "Seção 24 - Arquivos Variados",
     "nota": "Guia de estudos · página 74 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Blog “The Espresso Stalinist”",
     "ano": "2016",
     "original": "https://espressostalinist.com/2016/06/09/why-does-the-pseudo-left-hate-grover-furr"
@@ -7056,7 +7744,8 @@ const registrosGuia = [
     "referencia": "Some Basic Facts About China: Ten Questions and Answers - Revista “China Reconstructs”, 1974",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 74 do PDF",
+    "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “China Reconstructs”",
     "ano": "1974",
     "original": "https://bannedthought.net/China/MaoEra/General/SomeBasicFactsAboutChina-1974.pdf"
@@ -7068,6 +7757,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Revista “China Reconstructs”",
     "ano": "1976",
     "original": "https://bannedthought.net/China/MaoEra/General/MoreBasicFactsAboutChina-1976.pdf"
@@ -7079,6 +7769,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1975",
     "original": "https://bannedthought.net/China/MaoEra/General/MoreBasicFactsAboutChina-1976.pdf"
@@ -7090,6 +7781,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jean Daubier",
     "ano": "1974",
     "original": "https://valedospomares.wordpress.com/2024/04/07/historia-da-revolucao-cultural-chinesa-jean-daubier-1974/"
@@ -7101,6 +7793,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Hongsheng Jiang",
     "ano": "2010",
     "original": "https://bannedthought.net/China/MaoEra/GPCR/Scholarly/ShanghaiCommune-Jiang-Hongsheng-PhD-2010-OCR.pdf"
@@ -7112,6 +7805,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Robinson Rojas",
     "ano": "1968",
     "original": "https://annas-archive.org/md5/b7c1feaed8d83d45093c1121ae6cff58"
@@ -7123,6 +7817,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Iván Salazar",
     "ano": "2020",
     "original": "https://chinamaoista.home.blog/wp-content/uploads/2020/11/salazar-i.-2020.-c2a1todo-el-poder-a-las-masas-reconsiderando-el-progreso-economico-y-social-en-china-durante-la-epoca-maoista-1949-78.pdf"
@@ -7134,6 +7829,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Hinton",
     "ano": "1972",
     "original": "https://foreignlanguages.press/wp-content/uploads/2023/08/T06-Hundred-Day-War-1st-Printing.pdf"
@@ -7145,6 +7841,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 75 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Maria Antonietta Macciocchi",
     "ano": "1973",
     "original": "https://archive.org/details/dailylifeinrevol0000macc_u8b2"
@@ -7155,7 +7852,8 @@ const registrosGuia = [
     "referencia": "The rise of the Chinese People's Communes - Anna Louise Strong, 1959",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 75 do PDF",
+    "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1959",
     "original": "https://annas-archive.org/md5/58b399c3ca70411186d2ad96230d649a"
@@ -7166,7 +7864,8 @@ const registrosGuia = [
     "referencia": "Iron oxen; a documentary of revolution in Chinese farming - William Hinton, 1970",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 75 do PDF",
+    "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Hinton",
     "ano": "1970",
     "original": "https://foreignlanguages.press/wp-content/uploads/2024/02/T10-Iron-Oxen-1st-Printing.pdf"
@@ -7178,6 +7877,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "E. L. Wheelwright; Bruce McFarlane",
     "ano": "1970",
     "original": "https://annas-archive.org/md5/2506cd6713b2472dbd0e658595995134"
@@ -7189,6 +7889,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Hinton",
     "ano": "1966",
     "original": "https://annas-archive.org/md5/c02e1f533d33ecea7d9946f55a097bd0"
@@ -7200,6 +7901,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Hinton",
     "ano": "1983",
     "original": "https://annas-archive.org/md5/fb671eb61a223fff6911462a60254407"
@@ -7211,6 +7913,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://annas-archive.org/md5/4f4bb7fe7c996ffcf44fd3b3972625ba"
   },
   {
@@ -7220,6 +7923,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Charles Bettelheim",
     "ano": "1974",
     "original": "https://annas-archive.org/md5/f23a0e538d651846a829634eae4c6bad"
@@ -7231,6 +7935,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Han Dongping",
     "ano": "2000",
     "original": "https://annas-archive.org/md5/603ab84882d24fbe3b35c4fe83258619"
@@ -7242,6 +7947,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mobo C. F. Gao",
     "ano": "1999",
     "original": "https://annas-archive.org/md5/110e3119d3456e31e4b684e1f5d010c4"
@@ -7253,6 +7959,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 76 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gabinete Estatal de Estatística da RPC",
     "ano": "1955",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/ReportOnNatlEconomicPlan-1955.pdf"
@@ -7263,7 +7970,8 @@ const registrosGuia = [
     "referencia": "First Five-Year Plan for Development of the National Economy of the People's Republic of China in 1953-1957 - Foreign Language Press, 1956",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 76 do PDF",
+    "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1956",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/FirstFive-YearPlanForDevelopmentOfPRC-1953-1957-OCR-sm.pdf"
@@ -7274,7 +7982,8 @@ const registrosGuia = [
     "referencia": "Chinese Workers March Towards Socialism - Foreign Language Press, 1956",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 76 do PDF",
+    "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1956",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/ChineseWorkersMarchTowardsSocialism-1956.pdf"
@@ -7286,6 +7995,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gabinete Estatal de Estatística da RPC",
     "ano": "1960",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/TenGreatYears-ChinaStatistics-Peking-1960-NoOCR-Secured.pdf"
@@ -7297,6 +8007,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Kuan Ta-tung",
     "ano": "1960",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/SocialistTransformationOfCapitalistIndustryAndCommerceInChina-Kuan-1960-OCR.pdf"
@@ -7308,6 +8019,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Hsueh Mu-Chiao; Su Hsing; Lin Tse-Li",
     "ano": "1960",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/SocialistTransformationOfNationalEconomyInChina-1960.pdf"
@@ -7319,6 +8031,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Foreign Language Press",
     "ano": "1974",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/AGlanceAtChina'sEconomy-1974.pdf"
@@ -7330,6 +8043,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Peng Kuang-hsi",
     "ano": "1976",
     "original": "https://www.massline.org/PolitEcon/China/Inflation-pamphlet.htm"
@@ -7341,6 +8055,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Chris Bramall",
     "ano": "2018",
     "original": "https://bannedthought.net/China/MaoEra/Socialism/Bramall-ALateMaoistIndustrialRevolution-2018.pdf"
@@ -7352,6 +8067,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 77 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Chu Li and Tien Chieh-yun",
     "ano": "1974",
     "original": "https://bannedthought.net/China/MaoEra/Rural/InsideAPeople'sCommune-1974.pdf"
@@ -7362,7 +8078,8 @@ const registrosGuia = [
     "referencia": "Contribuições da era Mao Tsé-Tung para a industrialização chinesa - Luís Milaré; Antônio Diegues, 2012",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 77 do PDF",
+    "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Luís Milaré; Antônio Diegues",
     "ano": "2012",
     "original": "https://www.scielo.br/j/rec/a/XMSJZQkFQpbrSzFyXJ4bVxH/?lang=pt"
@@ -7373,7 +8090,8 @@ const registrosGuia = [
     "referencia": "The Economic Ideas of Mao Zedong on Agricultural Transformation and its Relation to Capital Formation and Industrialisation - Utsa Patnaik, 1995",
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 77 do PDF",
+    "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Utsa Patnaik",
     "ano": "1995",
     "original": "https://ignca.gov.in/divisionss/kalakosa/area-studies/east-asia-programme/across-the-himalayan-gap/the-economic-ideas-of-mao-zedong-agricultural-transformation-utsa-patnaik/"
@@ -7385,6 +8103,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "original": "http://f1.telesurtv.net/english/news/Chinas-GDP-Would-Grow-Faster-Under-Mao-Era-Policies-Study-20170714-0034.html"
   },
   {
@@ -7394,6 +8113,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Bai Di",
     "ano": "2009",
     "original": "https://paginavermelha.org/noticias/crescer-na-china-revolucionaria"
@@ -7405,6 +8125,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ratne Deshapriya Senanayake",
     "ano": "1967",
     "original": "https://bannedthought.net/China/MaoEra/Nationalities/InsideStoryOfTibet-RDSenanayake-AAWB-1967.pdf"
@@ -7416,6 +8137,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Anna Louise Strong",
     "ano": "1959",
     "original": "https://foreignlanguages.press/wp-content/uploads/2023/11/T08-When-Serfs-Stood-Up-1st-Printing.pdf"
@@ -7427,20 +8149,10 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Yin Ming",
     "ano": "1977",
     "original": "https://bannedthought.net/China/MaoEra/Nationalities/UnitedAndEqual-1977.pdf"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Chiang Ching: As ambições revolucionárias de uma líder comunista",
-    "referencia": "Chiang Ching: As ambições revolucionárias de uma líder comunista - Zafia Ryan",
-    "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 78 do PDF",
-    "autor": "Zafia Ryan",
-    "ano": "",
-    "original": "https://ocaminhodarebeliao.wixsite.com/ocaminhodarebeliao/post/chiang-ching-as-ambi%C3%A7%C3%B5es-revolucion%C3%A1rias-de-uma-l%C3%ADder-comunista"
   },
   {
     "colecao": "guia",
@@ -7449,6 +8161,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=dXgKczNHoaE&t=1424s"
   },
   {
@@ -7458,6 +8171,7 @@ const registrosGuia = [
     "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 78 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rompendo com Velhas Ideias”",
     "ano": "2024",
     "original": "https://www.youtube.com/watch?v=7Poe20Yadk8"
@@ -7469,6 +8183,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Gregor Benton; Lin Chun",
     "ano": "2009",
     "original": "https://annas-archive.org/md5/c62b578d7855a04612f41ab35811cde5"
@@ -7480,6 +8195,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mobo Gao",
     "ano": "2008",
     "original": "https://annas-archive.org/md5/34d0df47edbfddbab9b0e33c85696ec1"
@@ -7491,6 +8207,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Lee Feigon",
     "ano": "2003",
     "original": "https://annas-archive.org/md5/c7eb9dc36ec9a3164de0c9da115b2a78"
@@ -7502,6 +8219,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Yang Songlin",
     "ano": "2021",
     "original": "https://annas-archive.org/md5/1432bf98c35ad887297d966927f5dfe2"
@@ -7513,6 +8231,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Sun Jiangxian",
     "ano": "2016",
     "original": "https://rpb115.nsysu.edu.tw/var/file/131/1131/img/2375/CCPS2(1)-Sun.pdf"
@@ -7524,6 +8243,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Utsa Patnaik",
     "ano": "2011",
     "original": "https://mronline.org/2011/06/26/revisiting-alleged-30-million-famine-deaths-during-chinas-great-leap/"
@@ -7535,6 +8255,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Joseph Ball",
     "ano": "2006",
     "original": "https://mronline.org/2006/09/21/did-mao-really-kill-millions-in-the-great-leap-forward/"
@@ -7546,6 +8267,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 79 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Joseph Ball",
     "ano": "",
     "original": "http://www.maoists.org/dikottermisinterpretation.htm"
@@ -7556,7 +8278,8 @@ const registrosGuia = [
     "referencia": "Mao Reconsidered - Godfree Roberts, 2017",
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
-    "nota": "Guia de estudos · página 79 do PDF",
+    "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Godfree Roberts",
     "ano": "2017",
     "original": "https://www.unz.com/article/mao-reconsidered/",
@@ -7572,6 +8295,7 @@ const registrosGuia = [
     "assunto": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "secao": "Seção 26 - Morte e Repressão na China Durante a Chefatura do Presidente Mao",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Godfree Roberts",
     "ano": "2017",
     "original": "https://www.quora.com/How-did-Mao-manage-to-kill-78-million-people/answer/Godfree-Roberts"
@@ -7583,6 +8307,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "James S. O'Donnell",
     "ano": "1998",
     "original": "https://annas-archive.org/md5/defb3ce3d4a9d471d4a2eae045bf5555"
@@ -7594,6 +8319,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "William Ash",
     "ano": "1974",
     "original": "https://annas-archive.org/md5/0b276a1f2845aead7a46f2189bc51b79"
@@ -7605,6 +8331,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Jayme Sautchuk",
     "ano": "1983",
     "original": "https://annas-archive.org/md5/7c5eed170c7446b612262ce6839709c6"
@@ -7616,6 +8343,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Luiz Manfredini",
     "ano": "1985",
     "original": "https://annas-archive.org/md5/98449142075c0c044995de07ce13218c"
@@ -7627,6 +8355,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Aristotel Pano",
     "ano": "1973",
     "original": "https://revolutionarydemocracy.org/archive/panorama.htm"
@@ -7638,6 +8367,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "\"8 NENTORI\" Publishing House",
     "ano": "1982",
     "original": "https://bannedthought.net/Albania/General/PortraitOfAlbania-c.1982-OCR.pdf"
@@ -7649,6 +8379,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Harilla Papajorgji",
     "ano": "1970",
     "original": "https://bannedthought.net/Albania/Economy/OurFriendsAsk-HarillaPapajorgji-1970.pdf"
@@ -7660,6 +8391,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 80 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "\"8 NENTORI\" Publishing House",
     "ano": "1984",
     "original": "http://ciml.250x.com/archive/albania/english/1984_albania_general_information_eng.pdf"
@@ -7671,6 +8403,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "\"8 NENTORI\" Publishing House",
     "ano": "1988",
     "original": "https://archive.org/details/TheHistoryOfTheSocialistConstructionOfAlbania/page/n11/mode/2up"
@@ -7682,6 +8415,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Partido do Trabalho da Albania",
     "ano": "1982",
     "original": "http://www.enverhoxha.ru/Archive_of_books/History_PLA/history_of_the_party_of_labour_of_albania_second_edition_eng.pdf"
@@ -7693,6 +8427,7 @@ const registrosGuia = [
     "assunto": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "secao": "Seção 27 - Sobre a Albânia Socialista Durante a Chefia de Enver Hoxha",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.youtube.com/watch?v=FkAN-knYADc&t=22s"
   },
   {
@@ -7702,6 +8437,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ajith",
     "ano": "1999",
     "original": "https://aquihadragoespodcast.wordpress.com/2023/01/04/o-que-deu-errado-com-o-regime-pol-pot/"
@@ -7713,6 +8449,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "George C. Hildebrand;Gareth Porter",
     "ano": "1976",
     "original": "https://bannedthought.net/Cambodia/ForeignCommentary/Cambodia-StarvationAndRevolution-Hildebrand-Porter-1976.pdf"
@@ -7724,6 +8461,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nuon Chea",
     "ano": "1978",
     "original": "https://grandedazibao.blogspot.com/2018/04/declaracao-do-pck-por-nuon-chea-1978.html"
@@ -7735,6 +8473,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Yale Univ. Southeast Asia Studies",
     "ano": "1988",
     "original": "https://bannedthought.net/Cambodia/CPofKampuchea/PolPotPlansTheFuture-ConfidentialLeadershipDocuments-1976-77-OCR-sm.pdf"
@@ -7746,6 +8485,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 81 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Michael Vickery",
     "ano": "1999",
     "original": "http://michaelvickery.org/vickery1999cambodia.pdf"
@@ -7756,7 +8496,8 @@ const registrosGuia = [
     "referencia": "Kampuchea in the seventies - Kimmo Kiljunen, 1983",
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
-    "nota": "Guia de estudos · página 81 do PDF",
+    "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Kimmo Kiljunen",
     "ano": "1983",
     "original": "https://libgen.rs/scimag/10.2307/40724960"
@@ -7768,6 +8509,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Noam Chomsky; Edward S. Herman",
     "ano": "1977",
     "original": "https://chomsky.info/19770625/"
@@ -7779,6 +8521,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Noam Chomsky; Edward S. Herman",
     "ano": "1979",
     "original": "https://files.libcom.org/files/chomsky-herman-pehr-v2-ch-5-7.pdf"
@@ -7790,6 +8533,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Noam Chomsky; Edward S. Herman",
     "ano": "2008",
     "original": "https://edisciplinas.usp.br/pluginfile.php/5537300/mod_resource/content/1/Noam%20Chomsky_%20Edward%20S.%20Herman%20-%20Manufacturing%20Consent_%20The%20Political%20Economy%20of%20the%20Mass%20Media-Bodley%20Head%20%282008%29.pdf"
@@ -7801,6 +8545,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Daniel Burstein",
     "ano": "1978",
     "original": "https://www.marxists.org/history/erol/ncm-5/burstein-1.htm",
@@ -7823,6 +8568,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Joseph Ball",
     "ano": "",
     "original": "http://www.maoists.org/democratickampuchea.htm"
@@ -7834,6 +8580,7 @@ const registrosGuia = [
     "assunto": "Seção 28 - Sobre o Kampuchea Democratico",
     "secao": "Seção 28 - Sobre o Kampuchea Democratico",
     "nota": "Guia de estudos · página 82 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Mike Ely",
     "ano": "1997",
     "original": "https://revcom.us/a/v19/910-19/918/polpot.htm"
@@ -7845,6 +8592,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Nikolai Bukharin",
     "ano": "1919",
     "original": "https://www.marxists.org/archive/bukharin/works/1927/leisure-economics/index.htm"
@@ -7856,6 +8604,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Rudolf Hilferding",
     "ano": "1904",
     "original": "https://www.marxists.org/archive/hilferding/1904/criticism/index.htm"
@@ -7867,6 +8616,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Osker Lange",
     "ano": "1937",
     "original": "https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2018/06/LangeEcTheorySocI.pdf",
@@ -7881,6 +8631,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "L. V. Kantorovich",
     "ano": "1965",
     "original": "https://annas-archive.org/md5/ce2ff6dcd62ec7c93db6f0895fd4afb8"
@@ -7892,6 +8643,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Richard D. Wolff; Stephen A. Resnick",
     "ano": "2012",
     "original": "https://annas-archive.org/md5/4251fcf795eafb30434911adaf9efa3f"
@@ -7903,6 +8655,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "W. Paul Cockshott and Allin Cottrell",
     "ano": "1997",
     "original": "https://users.wfu.edu/cottrell/eea97.pdf"
@@ -7914,6 +8667,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott; David Zachariah",
     "ano": "2012",
     "original": "https://resistir.info/livros/cockshott_arguments.pdf"
@@ -7925,6 +8679,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott e Allin Cottrell",
     "ano": "1993",
     "original": "https://ominhocario.wordpress.com/2019/04/19/de-volta-ao-debate-sobre-o-calculo-socialista-calculo-complexidade-e-planejamento/",
@@ -7939,6 +8694,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 83 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott",
     "ano": "2007",
     "original": "https://valedospomares.wordpress.com/2024/07/13/traducao-mises-kantorovich-e-o-calculo-economico-paul-cockshott/"
@@ -7950,6 +8706,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott",
     "ano": "1999",
     "original": "https://users.wfu.edu/cottrell/socialism_book/aer.pdf"
@@ -7961,6 +8718,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Alejandro Valle Baeza; Allin Cottrell; Paul Cockshott",
     "ano": "2014",
     "original": "https://bnarchives.yorku.ca/496/2/cockshott_cottrell_valle_baeza_2014_the_empirics_of_the_ltv_reply_to_nitzan_and_bichler.pdf"
@@ -7972,6 +8730,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott",
     "ano": "2017",
     "original": "https://paulcockshott.wordpress.com/2017/08/28/reply-to-brewster/"
@@ -7983,6 +8742,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Paul Cockshott",
     "ano": "2019",
     "original": "https://paulcockshott.wordpress.com/2019/10/30/response-to-horowitz/"
@@ -7994,6 +8754,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tomas Machado",
     "ano": "2015",
     "original": "https://chinamaoista.home.blog/wp-content/uploads/2021/03/bohm-bawerk-no-refuto-a-marx-lo-intento-8-veces-y-fallo-en-todas.pdf"
@@ -8005,6 +8766,7 @@ const registrosGuia = [
     "assunto": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "secao": "Seção 29 - Sobre as Críticas à Economia-Política Marxista",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://socialdemocracy21stcentury.blogspot.com/p/blog-page.html"
   },
   {
@@ -8014,7 +8776,20 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 84 do PDF",
-    "original": "https://ci-ic.org/"
+    "edicao": "Revisão recebida",
+    "original": "https://ci-ic.net/",
+    "edicaoStatus": "Referência atualizada na revisão"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Anti-Imperialist League",
+    "referencia": "Anti-Imperialist League",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
+    "original": "https://ail-red.com/",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -8023,6 +8798,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://redherald.org/"
   },
   {
@@ -8032,16 +8808,8 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 84 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://maoistroad.blogspot.com/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "TKP-ML (Turquia)",
-    "referencia": "TKP-ML (Turquia)",
-    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 84 do PDF",
-    "original": "https://www.tkpml5.net/"
   },
   {
     "colecao": "guia",
@@ -8050,6 +8818,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.yenidemokrasi34.net/"
   },
   {
@@ -8059,6 +8828,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://philippinerevolution.nu/"
   },
   {
@@ -8068,16 +8838,19 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://bannedthought.net/India/CPI-Maoist-Docs/index.htm"
   },
   {
     "colecao": "guia",
-    "titulo": "Support the People's War in India (India)",
-    "referencia": "Support the People's War in India (India)",
+    "titulo": "International Committee to Support the People's War in India (India)",
+    "referencia": "International Committee to Support the People's War in India (India)",
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
-    "original": "https://icspwindia.wordpress.com/"
+    "edicao": "Revisão recebida",
+    "original": "https://icspwindia.site/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -8086,7 +8859,9 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
-    "original": "https://vidanphucvu.wordpress.com/about/"
+    "edicao": "Revisão recebida",
+    "original": "https://vidanphucvu.wordpress.com/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -8095,6 +8870,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://serviraopovo.com.br/"
   },
   {
@@ -8104,6 +8880,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://anovademocracia.com.br/"
   },
   {
@@ -8113,6 +8890,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://vnd-peru.blogspot.com/"
   },
   {
@@ -8122,6 +8900,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "http://banderaroja.org/"
   },
   {
@@ -8131,6 +8910,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://pukainti.blogspot.com/"
   },
   {
@@ -8140,6 +8920,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://fdlp-ec.blogspot.com/"
   },
   {
@@ -8149,7 +8930,19 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://nuevademocracia.com.co/"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "El Pueblo (Chile)",
+    "referencia": "El Pueblo (Chile)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
+    "original": "https://periodicoelpueblo.cl/",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -8158,6 +8951,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 85 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://serviralpuebloarg.wordpress.com/"
   },
   {
@@ -8166,7 +8960,8 @@ const registrosGuia = [
     "referencia": "Sol Rojo Mx (México)",
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 85 do PDF",
+    "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://solrojista.blogspot.com/"
   },
   {
@@ -8176,6 +8971,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://muralperiodico.wordpress.com/"
   },
   {
@@ -8185,6 +8981,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://theworker.news/"
   },
   {
@@ -8194,6 +8991,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://flagrednews.wordpress.com/"
   },
   {
@@ -8203,6 +9001,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://anti-imperialist-action-ireland.com/"
   },
   {
@@ -8212,6 +9011,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://demvolkedienen.org/index.php/de/"
   },
   {
@@ -8221,6 +9021,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://rotepresse.noblogs.org/"
   },
   {
@@ -8230,6 +9031,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.rotefahne.at/"
   },
   {
@@ -8239,6 +9041,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://tjen-folket.no/"
   },
   {
@@ -8248,6 +9051,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://kampkomiteen.net/"
   },
   {
@@ -8257,6 +9061,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://kommunisten.nu/"
   },
   {
@@ -8266,7 +9071,9 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
-    "original": "https://socialistiskrevolution.wordpress.com/"
+    "edicao": "Revisão recebida",
+    "original": "https://roedefane.org/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -8275,7 +9082,9 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 86 do PDF",
-    "original": "https://punalippu.noblogs.org/"
+    "edicao": "Revisão recebida",
+    "original": "https://punalippu.org/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -8283,26 +9092,20 @@ const registrosGuia = [
     "referencia": "Communistisch Comité van Nederland (Holanda)",
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 86 do PDF",
+    "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://communistischcomitenederland.wordpress.com/"
   },
   {
     "colecao": "guia",
-    "titulo": "Nouvelle Époque (França)",
-    "referencia": "Nouvelle Époque (França)",
+    "titulo": "La Cause du Peuple (França)",
+    "referencia": "La Cause du Peuple (França)",
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
-    "original": "https://www.nouvelleepoque.fr/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Bibliothèque Marxiste (França)",
-    "referencia": "Bibliothèque Marxiste (França)",
-    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 87 do PDF",
-    "original": "https://www.bibliomarxiste.net/"
+    "edicao": "Revisão recebida",
+    "original": "https://www.causedupeuple.net/",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -8311,6 +9114,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://proletaricomunisti.blogspot.com/",
     "enderecosAdicionais": [
       "https://proletaricomunisti.wordpress.com/"
@@ -8323,6 +9127,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://www.perlademocraziapopolare.com/"
   },
   {
@@ -8332,6 +9137,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://proletaricomunisti.blogspot.com/"
   },
   {
@@ -8341,6 +9147,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://serviralpuebloperiodico.wordpress.com/"
   },
   {
@@ -8350,6 +9157,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://dazibaorojo08.blogspot.com/"
   },
   {
@@ -8359,16 +9167,19 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://revistaserviraopovo.wordpress.com/sobre/"
   },
   {
     "colecao": "guia",
-    "titulo": "Asoċjazzjoni Paġni Ħomor (Malta)",
-    "referencia": "Asoċjazzjoni Paġni Ħomor (Malta)",
+    "titulo": "Mișcarea Populară Studențească (Malta)",
+    "referencia": "Mișcarea Populară Studențească (Malta)",
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
-    "original": "https://pagnihomor.wordpress.com/"
+    "edicao": "Revisão recebida",
+    "original": "https://movimentstudenti.wordpress.com/",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -8377,6 +9188,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://antigeitonies3.blogspot.com/p/blog-page_63.html"
   },
   {
@@ -8386,6 +9198,7 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://steagulrosuromania.wordpress.com/"
   },
   {
@@ -8395,43 +9208,9 @@ const registrosGuia = [
     "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
     "nota": "Guia de estudos · página 87 do PDF",
-    "original": "https://podmaoizmom.org/o-nama/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Głos ludu (Polonia)",
-    "referencia": "Głos ludu (Polonia)",
-    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 87 do PDF",
-    "original": "https://xn--gosludu-njb.net/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Маоистский Коллектив России (Russia)",
-    "referencia": "Маоистский Коллектив России (Russia)",
-    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 88 do PDF",
-    "original": "https://mlmkr.ru/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Sluzhit Narodu (Rússia)",
-    "referencia": "Sluzhit Narodu (Rússia)",
-    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 88 do PDF",
-    "original": "https://sluzhitnarodu.org/"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Служіть Народу (Ucrania)",
-    "referencia": "Служіть Народу (Ucrania)",
-    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
-    "nota": "Guia de estudos · página 88 do PDF",
-    "original": "https://maoizmukr.wordpress.com/"
+    "edicao": "Revisão recebida",
+    "original": "https://podmaoizmom.wordpress.com/",
+    "edicaoStatus": "Referência atualizada na revisão"
   },
   {
     "colecao": "guia",
@@ -8440,6 +9219,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Tito Lucrécio Caro",
     "ano": "I a.C.",
     "original": "https://edisciplinas.usp.br/pluginfile.php/8144011/mod_resource/content/0/LUCR%C3%89CIO%20-%20Da%20natureza%20das%20coisas.pdf"
@@ -8451,6 +9231,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Baruch Spinoza",
     "ano": "1662",
     "original": "http://filosofianreapucarana.pbworks.com/f/Tratado+da+Corre%C3%A7%C3%A3o+do+Intelecto.pdf"
@@ -8462,6 +9243,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Baruch Spinoza",
     "ano": "1677",
     "original": "https://archive.org/details/SPINOZABaruchDe.Etica/page/n5/mode/2up"
@@ -8473,6 +9255,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://cesarmangolin.files.wordpress.com/2011/08/locke-ensaio-acerca-do-entendimento-humano.pdf"
   },
   {
@@ -8482,6 +9265,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Étienne Bonnot de Condillac",
     "ano": "1746",
     "original": "https://fr.wikisource.org/wiki/Essai_sur_l%E2%80%99origine_des_connaissances_humaines"
@@ -8493,6 +9277,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1747",
     "original": "https://fr.wikisource.org/wiki/La_Promenade_du_Sceptique_ou_les_All%C3%A9es/Texte_entier"
@@ -8504,6 +9289,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Julien Offray de La Mettrie",
     "ano": "1747",
     "original": "https://www.gutenberg.org/files/52090/52090-h/52090-h.htm"
@@ -8514,7 +9300,8 @@ const registrosGuia = [
     "referencia": "Lettre sur les aveugles à l’usage de ceux qui voient - Denis Diderot, 1749",
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
-    "nota": "Guia de estudos · página 89 do PDF",
+    "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1749",
     "original": "https://fr.wikisource.org/wiki/Lettre_sur_les_aveugles_%C3%A0_l%E2%80%99usage_de_ceux_qui_voient"
@@ -8525,7 +9312,8 @@ const registrosGuia = [
     "referencia": "Traité des systèmes - Étienne Bonnot de Condillac, 1749",
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
-    "nota": "Guia de estudos · página 89 do PDF",
+    "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Étienne Bonnot de Condillac",
     "ano": "1749",
     "original": "http://classiques.uqac.ca/classiques/condillac_etienne_bonnot_de/traite_des_systemes/condillac_traite_des_systemes.pdf"
@@ -8536,7 +9324,8 @@ const registrosGuia = [
     "referencia": "Système d’Épicure -Julien Offray de La Mettrie, 1750",
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
-    "nota": "Guia de estudos · página 89 do PDF",
+    "nota": "Guia de estudos · página 88 do PDF",
+    "edicao": "Revisão recebida",
     "original": "https://fr.wikisource.org/wiki/Syst%C3%A8me_d%E2%80%99%C3%89picure"
   },
   {
@@ -8546,6 +9335,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 89 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Claude Adrien Helvétius",
     "ano": "1758",
     "original": "https://fr.wikisource.org/wiki/De_l%E2%80%99Esprit"
@@ -8557,6 +9347,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 89 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1769",
     "original": "https://fr.wikisource.org/wiki/Entretien_entre_d%E2%80%99Alembert_et_Diderot"
@@ -8568,6 +9359,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 89 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Barão d'Holbach",
     "ano": "1770",
     "original": "https://fr.wikisource.org/wiki/Syst%C3%A8me_de_la_nature"
@@ -8579,6 +9371,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 89 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1774",
     "original": "https://fr.wikisource.org/wiki/R%C3%A9futation_d%E2%80%99Helv%C3%A9tius/R%C3%A9flexions_sur_le_Livre_de_l%E2%80%99Esprit"
@@ -8590,6 +9383,7 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 89 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ludwig Feuerbach",
     "ano": "1841",
     "original": "https://www.marxists.org/portugues/feuerbach/1841/mes/40.pdf"
@@ -8601,8 +9395,253 @@ const registrosGuia = [
     "assunto": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 89 do PDF",
+    "edicao": "Revisão recebida",
     "autor": "Ludwig Feuerbach",
     "ano": "1851",
     "original": "https://marcosfabionuva.files.wordpress.com/2011/08/prelec3a7c3b5es-sobre-a-essencia-da-religic3a3o1.pdf"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Racismo Estrutural",
+    "referencia": "Racismo Estrutural - Silvio Almeida, 2019",
+    "assunto": "Seção 14 - Sobre a Questão Racial",
+    "secao": "Seção 14 - Sobre a Questão Racial",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "autor": "Silvio Almeida",
+    "ano": "2019",
+    "original": "https://annas-archive.org/md5/2e1147883eebb41c8cd8db80531aaa2c",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Racismo e Alienação",
+    "referencia": "Racismo e Alienação - Uelber B. Silva, 2012",
+    "assunto": "Seção 14 - Sobre a Questão Racial",
+    "secao": "Seção 14 - Sobre a Questão Racial",
+    "nota": "Guia de estudos · página 44 do PDF",
+    "autor": "Uelber B. Silva",
+    "ano": "2012",
+    "original": "https://docs.wixstatic.com/ugd/46e7eb_be666321be6e4625a0f5e1f59f3b83c3.pdf",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "A Luta de Classes em África",
+    "referencia": "A Luta de Classes em África - Kwame Nkrumah, 1970",
+    "assunto": "Seção 14 - Sobre a Questão Racial",
+    "secao": "Seção 14 - Sobre a Questão Racial",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "autor": "Kwame Nkrumah",
+    "ano": "1970",
+    "original": "https://drive.google.com/file/d/1BSlQ7tpt7IL2FdBju6qLMpuLf5mTkUE2/view",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Pele Negra, Máscaras Brancas",
+    "referencia": "Pele Negra, Máscaras Brancas - Frantz Fanon, 1952",
+    "assunto": "Seção 14 - Sobre a Questão Racial",
+    "secao": "Seção 14 - Sobre a Questão Racial",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "autor": "Frantz Fanon",
+    "ano": "1952",
+    "original": "https://www.geledes.org.br/wp-content/uploads/2014/05/Frantz_Fanon_Pele_negra_mascaras_brancas.pdf",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Os Condenados da Terra",
+    "referencia": "Os Condenados da Terra - Frantz Fanon, 1961",
+    "assunto": "Seção 14 - Sobre a Questão Racial",
+    "secao": "Seção 14 - Sobre a Questão Racial",
+    "nota": "Guia de estudos · página 45 do PDF",
+    "autor": "Frantz Fanon",
+    "ano": "1961",
+    "original": "https://www.marxists.org/portugues/fanon/1961/condenados/index.htm",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Subjugação Transgênero ou Libertação Transgênero?",
+    "referencia": "Subjugação Transgênero ou Libertação Transgênero?- Jornal “Redvoice Media, 2024",
+    "assunto": "Seção 15 - Sobre a Questão LGBT+",
+    "secao": "Seção 15 - Sobre a Questão LGBT+",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "autor": "Jornal “Redvoice Media",
+    "ano": "2024",
+    "original": "https://valedospomares.wordpress.com/2024/06/21/traducao-subjugacao-transgenero-ou-libertacao-transgenero/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Five Minute Polemic No. One: Regarding Communism and Homophobia",
+    "referencia": "Five Minute Polemic No. One: Regarding Communism and Homophobia - Kelly Sears, 2021",
+    "assunto": "Seção 15 - Sobre a Questão LGBT+",
+    "secao": "Seção 15 - Sobre a Questão LGBT+",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "autor": "Kelly Sears",
+    "ano": "2021",
+    "original": "https://queer-bolshevik.medium.com/five-minute-polemic-no-one-regarding-communism-and-homophobia-59177a7dfec7",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Five Minute Polemic no. 2: The Nonbinary Question",
+    "referencia": "Five Minute Polemic no. 2: The Nonbinary Question - - Kelly Sears, 2021",
+    "assunto": "Seção 15 - Sobre a Questão LGBT+",
+    "secao": "Seção 15 - Sobre a Questão LGBT+",
+    "nota": "Guia de estudos · página 46 do PDF",
+    "autor": "Kelly Sears",
+    "ano": "2021",
+    "original": "https://queer-bolshevik.medium.com/five-minute-polemic-no-2-the-nonbinary-question-f3f3bc5d7993",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "On the Left Side of the Rainbow: A Maoist Critique of the Indian Queer Movement",
+    "referencia": "On the Left Side of the Rainbow: A Maoist Critique of the Indian Queer Movement - The Non-Binary Maoist, 2021",
+    "assunto": "Seção 15 - Sobre a Questão LGBT+",
+    "secao": "Seção 15 - Sobre a Questão LGBT+",
+    "nota": "Guia de estudos · página 47 do PDF",
+    "autor": "The Non-Binary Maoist",
+    "ano": "2021",
+    "original": "https://medium.com/@napalmnaxalite018/on-the-left-side-of-the-rainbow-a-maoist-critique-of-the-indian-queer-movement-1748ad704ec9",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Three Kinds of Revisionism in Indian and Amerikan Politics",
+    "referencia": "Three Kinds of Revisionism in Indian and Amerikan Politics - Jornal “The Masses”, 2023",
+    "assunto": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
+    "secao": "Seção 16.6 – Sobre o Revisionismo Khrushchevista e Seus Derivados",
+    "nota": "Guia de estudos · página 55 do PDF",
+    "autor": "Jornal “The Masses”",
+    "ano": "2023",
+    "original": "https://the-masses.org/2023/09/20/three-kinds-of-revisionism-in-indian-and-amerikan-politics/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Сталин и Русская Православная Церковь",
+    "referencia": "Сталин и Русская Православная Церковь - V.Karpov, 2006",
+    "assunto": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
+    "secao": "Seção 21 - Morte e Repressão na União Soviética durante as Chefaturas de Lenin e Stalin",
+    "nota": "Guia de estudos · página 69 do PDF",
+    "autor": "V.Karpov",
+    "ano": "2006",
+    "original": "https://stalinism.ru/stalin-i-tserkov/stalin-i-tserkovstalin-i-russkaya-pravoslavnaya-tserkov.html",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Chiang Ching: As ambições revolucionárias de uma líder comunista",
+    "referencia": "Chiang Ching: As ambições revolucionárias de uma líder comunista - Zafia Ryan",
+    "assunto": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
+    "secao": "Seção 25 - Democracia, Qualidade de Vida e Economia na China Durante a Chefatura do Presidente Mao",
+    "nota": "Guia de estudos · página 78 do PDF",
+    "autor": "Zafia Ryan",
+    "ano": "",
+    "original": "https://ocaminhodarebeliao.wixsite.com/ocaminhodarebeliao/post/chiang-ching-as-ambi%C3%A7%C3%B5es-revolucion%C3%A1rias-de-uma-l%C3%ADder-comunista",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "TKP/ML (Turquia)",
+    "referencia": "TKP/ML (Turquia)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 84 do PDF",
+    "original": "https://www.tkpml6.net/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Nouvelle Époque (França)",
+    "referencia": "Nouvelle Époque (França)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 87 do PDF",
+    "original": "https://www.nouvelleepoque.fr/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Bibliothèque Marxiste (França)",
+    "referencia": "Bibliothèque Marxiste (França)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 87 do PDF",
+    "original": "https://www.bibliomarxiste.net/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Asoċjazzjoni Paġni Ħomor (Malta)",
+    "referencia": "Asoċjazzjoni Paġni Ħomor (Malta)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 87 do PDF",
+    "original": "https://pagnihomor.wordpress.com/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Głos ludu (Polonia)",
+    "referencia": "Głos ludu (Polonia)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 87 do PDF",
+    "original": "https://xn--gosludu-njb.net/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Маоистский Коллектив России (Russia)",
+    "referencia": "Маоистский Коллектив России (Russia)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 88 do PDF",
+    "original": "https://mlmkr.ru/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Sluzhit Narodu (Rússia)",
+    "referencia": "Sluzhit Narodu (Rússia)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 88 do PDF",
+    "original": "https://sluzhitnarodu.org/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Служіть Народу (Ucrania)",
+    "referencia": "Служіть Народу (Ucrania)",
+    "assunto": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "secao": "Seção 30 - Principais Sites do Movimento Comunista Internacional e das Imprensas Democráticas",
+    "nota": "Guia de estudos · página 88 do PDF",
+    "original": "https://maoizmukr.wordpress.com/",
+    "edicao": "Edição publicada no WordPress",
+    "edicaoStatus": "Exclusivo da edição anterior"
   }
 ];

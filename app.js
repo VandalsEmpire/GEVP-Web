@@ -7,7 +7,12 @@ const localRecords = typeof registrosLocais !== 'undefined' && Array.isArray(reg
 const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.']];
 const appendixGroups = [
   { id: 'revisionismo-cubano', title: 'Revisionismo cubano' },
-  { id: 'textos-de-dimitrov', title: 'Textos de Dimitrov' }
+  { id: 'textos-de-dimitrov', title: 'Textos de Dimitrov' },
+  { id: 'textos-chineses-variados', title:'Textos Variados da China'},
+  { id: 'jacobinos', title:'Jacobinos'},
+  { id: 'usa-maoismo', title:'Maoismo nos EUA'},
+  { id: 'formacao-marxista', title: 'Formação marxista' },
+  { id: 'maoismo-na-india', title: 'Maoísmo na Índia' }
 ];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -38,6 +43,9 @@ function listing(items, heading = 'h2') {
     return '<p class="empty small">Nenhum registro catalogado nesta seção até o momento.</p>';
   }
   return items.map(record => {
+    const edition = record.edicao
+      ? [record.edicao, record.edicaoStatus].filter(Boolean).join(' · ')
+      : record.colecao === 'apendices' ? 'Adicionado posteriormente ao acervo' : '';
     const byline = [record.autor, record.ano].filter(Boolean).join(' · ');
     const additionalLinks = Array.isArray(record.enderecosAdicionais)
       ? record.enderecosAdicionais : [];
@@ -49,6 +57,7 @@ function listing(items, heading = 'h2') {
     ].filter(Boolean);
     return `<article class="entry">
       <${heading}>${esc(record.titulo)}</${heading}>
+      ${edition ? `<p class="small"><strong>${esc(edition)}</strong></p>` : ''}
       ${byline ? `<p class="small">${esc(byline)}</p>` : ''}
       ${record.referencia && record.referencia !== record.titulo
         ? `<p>${esc(record.referencia)}</p>` : ''}
@@ -103,17 +112,25 @@ function render() {
   const collection = collections.find(([id]) => id === route);
   let html;
   if (route === 'inicio') {
-    html = title('Biblioteca digital','Um acervo para consulta e preservação')+`<p class="intro">Uma proposta de organização documental que preserva o guia original e separa as publicações complementares.</p><div class="meta"><span>Documento de referência · 2024</span><span>Referências do guia disponíveis</span><span>Manutenção editorial independente</span></div><div class="columns"><section><h2>Coleções</h2>${collections.map(([id,n,t,d])=>`<div class="collection"><span class="roman">${n}</span><div><h3><a href="#${id}">${t}</a></h3><p>${d}</p></div></div>`).join('')}</section><aside><h2>Instrumentos de consulta</h2><ul class="index"><li><a href="#autores">Índice de autores</a></li><li><a href="#pesquisa?">Catálogo de referências</a></li><li><a href="#atualizacoes">Histórico de manutenção</a></li></ul><h2>Fontes originais</h2><p>${external(sources.guia,'Publicação do guia')}</p><p>${external(sources.biblioteca,'Biblioteca no WordPress')}</p></aside></div>`;
+    html = title('Biblioteca digital','Um acervo para consulta e preservação')+`<p class="intro">Uma proposta de organização documental que preserva o guia original e separa as publicações complementares.</p><div class="meta"><span>Guia · revisão recebida em novembro de 2026</span><span>Referências do guia disponíveis</span><span>Manutenção editorial independente</span></div><div class="columns"><section><h2>Coleções</h2>${collections.map(([id,n,t,d])=>`<div class="collection"><span class="roman">${n}</span><div><h3><a href="#${id}">${t}</a></h3><p>${d}</p></div></div>`).join('')}</section><aside><h2>Instrumentos de consulta</h2><ul class="index"><li><a href="#autores">Índice de autores</a></li><li><a href="#pesquisa?">Catálogo de referências</a></li><li><a href="#atualizacoes">Histórico de manutenção</a></li></ul><h2>Fontes originais</h2><p>${external(sources.guia,'Publicação do guia')}</p><p>${external(sources.biblioteca,'Biblioteca no WordPress')}</p></aside></div>`;
   } else if (collection) {
     const [id, number, name, description] = collection;
     const items = records.filter(record => record.colecao === id);
     const sourceLink = sources[id] ? `<p>${external(sources[id], 'Consultar publicação original')}</p>` : '';
     html = title('Coleção ' + number, name) + `<p class="intro">${description}</p>` + sourceLink;
     if (id === 'guia') {
-      html += '<p><a class="download" href="guia-de-estudos.pdf" download>Baixar o guia em PDF ↓</a></p>';
+      html += '<p><a class="download" href="guia-de-estudos.pdf" download>Baixar a revisão do Guia em PDF ↓</a></p>';
+      html += '<p><a href="guia-de-estudos-edicao-anterior.pdf" download>Baixar a edição anterior publicada no WordPress em PDF ↓</a></p>';
       if (guideRecords) {
-        html += '<p class="note small">Referências extraídas do PDF fornecido, na ordem do guia. Os endereços foram transcritos e não foram auditados.</p>'
-          + guideListing(items);
+        const previous = items.filter(record => record.edicaoStatus === 'Exclusivo da edição anterior');
+        const current = items.filter(record => record.edicaoStatus !== 'Exclusivo da edição anterior');
+        html += '<p class="note small">Edição em uso: revisão recebida em novembro de 2026 (91 páginas). A data indica o recebimento do PDF. As fichas marcadas como “Adicionado posteriormente” não constavam da versão anterior. Os endereços foram transcritos e não foram auditados.</p>'
+          + guideListing(current);
+        if (previous.length) {
+          html += '<section class="appendix-group"><h2>Referências exclusivas da edição anterior</h2>'
+            + '<p class="small">Estas fichas mantêm a página do PDF publicado no WordPress e também aparecem na pesquisa.</p>'
+            + guideListing(previous) + '</section>';
+        }
       }
     } else if (id === 'apendices') {
       html += appendixListing(items);
@@ -137,7 +154,7 @@ function render() {
         `<li><a href="#pesquisa?${encodeURIComponent(author)}">${esc(author)}</a></li>`).join('')}</ul>`
         : '<p>O índice será formado automaticamente conforme os registros forem cadastrados.</p>');
   } else if (route === 'atualizacoes') {
-    html = title('Manutenção','Histórico de atualizações')+'<p>Referências do Guia de estudos incorporadas a partir do PDF fornecido. Publicações da Biblioteca incorporadas a partir do índice do WordPress. Nenhuma correção bibliográfica publicada.</p>';
+    html = title('Manutenção','Histórico de atualizações')+'<p>O Guia passou a usar a revisão recebida em novembro de 2026, com 791 referências em 91 páginas. A edição anterior, disponibilizada no WordPress, tinha 794 referências em 90 páginas. As fichas identificam inclusões e atualizações. As 20 referências exclusivas da edição anterior foram mantidas no Guia e na pesquisa, com a página de origem. As publicações da Biblioteca vieram do índice do WordPress.</p>';
   } else if (route === 'sobre') {
     html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p>`;
     if (issuesUrl) {
