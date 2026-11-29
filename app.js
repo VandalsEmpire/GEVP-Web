@@ -139,7 +139,7 @@ function render() {
   } else if (route === 'atualizacoes') {
     html = title('Manutenção','Histórico de atualizações')+'<p>Referências do Guia de estudos incorporadas a partir do PDF fornecido. Publicações da Biblioteca incorporadas a partir do índice do WordPress. Nenhuma correção bibliográfica publicada.</p>';
   } else if (route === 'sobre') {
-    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p><p>Gravura do cabeçalho: imagem fornecida pelo usuário, com indicação de domínio público atribuída ao Cosmos. A indicação não foi verificada independentemente.</p><p>A reprodução integral de documentos depende da verificação das permissões aplicáveis.</p>`;
+    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p>`;
     if (issuesUrl) {
       html += `<h2>Contribua com o acervo</h2>
         <ul class="index">
