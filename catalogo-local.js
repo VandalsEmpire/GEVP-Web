@@ -189,5 +189,62 @@ const registrosLocais = [
     "titulo": "Servir ao Povo",
     "original": "https://valedospomares.wordpress.com/2024/01/02/servir-ao-povo/",
     "referencia": "Publicado no WordPress do Vale dos Pomares em 2 de janeiro de 2024."
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "revisionismo-cubano",
+    "titulo": "Castro, Debray contra o Marxismo-Leninismo",
+    "autor": "Antoine Petit",
+    "ano": "1974",
+    "assunto": "Revisionismo cubano",
+    "original": "https://archive.org/details/castrodebraycontraomarxismo"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-de-dimitrov",
+    "titulo": "Obras Escolhidas — Volume I (Maio 1906 – Julho 1924)",
+    "autor": "Georgi Dimitrov",
+    "assunto": "Textos de Dimitrov",
+    "original": "https://archive.org/details/dimitrovum"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-de-dimitrov",
+    "titulo": "Obras Escolhidas — Volume II (Maio 1925 – Maio 1935)",
+    "autor": "Georgi Dimitrov",
+    "assunto": "Textos de Dimitrov",
+    "original": "https://archive.org/details/dimitrovdois"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-de-dimitrov",
+    "titulo": "Obras Escolhidas — Volume III (Abril 1935 – Março 1941)",
+    "autor": "Georgi Dimitrov",
+    "assunto": "Textos de Dimitrov",
+    "original": "https://archive.org/details/dimitrovtres"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-de-dimitrov",
+    "titulo": "Obras Escolhidas — Volume IV (Dezembro 1941 – Novembro 1946)",
+    "autor": "Georgi Dimitrov",
+    "assunto": "Textos de Dimitrov",
+    "original": "https://archive.org/details/dimitrovquatro"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-de-dimitrov",
+    "titulo": "Obras Escolhidas — Volume V (Novembro 1946 – Março 1948)",
+    "autor": "Georgi Dimitrov",
+    "assunto": "Textos de Dimitrov",
+    "original": "https://archive.org/details/dimitrovcinco"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "textos-de-dimitrov",
+    "titulo": "Obras Escolhidas — Volume VI (Março 1948 – Junho 1949)",
+    "autor": "Georgi Dimitrov",
+    "assunto": "Textos de Dimitrov",
+    "original": "https://archive.org/details/dimitrovseis"
   }
 ];

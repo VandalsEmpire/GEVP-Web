@@ -18,3 +18,12 @@ O arquivo `catalogo-guia.js` reúne as 794 referências extraídas das 40 seçõ
 Edite `catalogo-local.js` para acrescentar fichas da Biblioteca ou dos Apêndices. Use `biblioteca` ou `apendices` no campo `colecao` e confira cada ficha na coleção e na busca. O índice de autores é gerado a partir do campo `autor`.
 
 O PDF fornecido está em `guia-de-estudos.pdf` e pode ser baixado pelo site.
+
+## Grupos de apêndices
+
+Para inserir uma ficha nova em um grupo, use `colecao: "apendices"` em `catalogo-local.js` e inclua um dos campos abaixo:
+
+- `grupo: "revisionismo-cubano"` para **Revisionismo cubano**.
+- `grupo: "textos-de-dimitrov"` para **Textos de Dimitrov**.
+
+As fichas sem grupo aparecem em **Outros apêndices**. Cadastre nos Apêndices somente obras ou edições que ainda não constam do Guia de estudos.

@@ -5,6 +5,10 @@ const guideRecords = typeof registrosGuia !== 'undefined' && Array.isArray(regis
 const localRecords = typeof registrosLocais !== 'undefined' && Array.isArray(registrosLocais)
   ? registrosLocais : null;
 const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.']];
+const appendixGroups = [
+  { id: 'revisionismo-cubano', title: 'Revisionismo cubano' },
+  { id: 'textos-de-dimitrov', title: 'Textos de Dimitrov' }
+];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const searchableRecords = [...(guideRecords ?? []), ...(localRecords ?? [])]
@@ -66,6 +70,20 @@ function guideListing(items) {
       ${listing(entries, 'h2')}
     </details>`).join('');
 }
+function appendixListing(items) {
+  const groups = appendixGroups.map(({ id, title }) => {
+    const entries = items.filter(record => record.grupo === id);
+    return `<section class="appendix-group">
+      <h2>${esc(title)}</h2>
+      ${listing(entries, 'h3')}
+    </section>`;
+  }).join('');
+  const ungrouped = items.filter(record => !appendixGroups.some(({ id }) => record.grupo === id));
+  return groups + (ungrouped.length
+    ? '<section class="appendix-group"><h2>Outros apêndices</h2>' + listing(ungrouped, 'h3') + '</section>'
+    : '');
+}
+
 function render() {
   const [, page, encodedQuery = ''] = /^([^?]*)(?:\?(.*))?$/.exec(location.hash.slice(1)) ?? [];
   const route = page || 'inicio';
@@ -97,6 +115,8 @@ function render() {
         html += '<p class="note small">Referências extraídas do PDF fornecido, na ordem do guia. Os endereços foram transcritos e não foram auditados.</p>'
           + guideListing(items);
       }
+    } else if (id === 'apendices') {
+      html += appendixListing(items);
     } else if (localRecords) {
       html += listing(items);
     }
@@ -119,7 +139,7 @@ function render() {
   } else if (route === 'atualizacoes') {
     html = title('Manutenção','Histórico de atualizações')+'<p>Referências do Guia de estudos incorporadas a partir do PDF fornecido. Publicações da Biblioteca incorporadas a partir do índice do WordPress. Nenhuma correção bibliográfica publicada.</p>';
   } else if (route === 'sobre') {
-    html = title('Informações editoriais','Sobre o acervo')+`<p>Projeto independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p>`;
+    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p><p>Gravura do cabeçalho: imagem fornecida pelo usuário, com indicação de domínio público atribuída ao Cosmos. A indicação não foi verificada independentemente.</p><p>A reprodução integral de documentos depende da verificação das permissões aplicáveis.</p>`;
     if (issuesUrl) {
       html += `<h2>Contribua com o acervo</h2>
         <ul class="index">
