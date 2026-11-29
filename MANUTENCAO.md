@@ -1,0 +1,20 @@
+# Publicação e manutenção
+
+## GitHub Pages
+
+1. Envie o conteúdo do ZIP para a raiz do branch padrão de `VandalsEmpire/GEVP-Web`, incluindo `.github` e `.nojekyll`.
+2. Confira se **Issues** está habilitado em **Settings → General → Features**. Os dois formulários ficam em `.github/ISSUE_TEMPLATE/` no branch padrão.
+3. Em **Settings → Pages**, selecione **Deploy from a branch**. Escolha o branch padrão e **/(root)**.
+4. Quando a publicação terminar, abra o endereço mostrado em **Settings → Pages**. Confira o link do rodapé e os dois formulários na página **Sobre**.
+
+Se o repositório mudar de endereço, atualize o identificador `github-repository` em `index.html` e os links do README.
+
+## Catálogo
+
+Abra `index.html` no navegador para testar localmente. O site funciona sem instalação nem compilação.
+
+O arquivo `catalogo-guia.js` reúne as 794 referências extraídas das 40 seções do PDF, em ordem de leitura. Cada ficha registra a seção e a página do PDF. Os endereços foram transcritos da fonte e sua disponibilidade não foi auditada.
+
+Edite `catalogo-local.js` para acrescentar fichas da Biblioteca ou dos Apêndices. Use `biblioteca` ou `apendices` no campo `colecao` e confira cada ficha na coleção e na busca. O índice de autores é gerado a partir do campo `autor`.
+
+O PDF fornecido está em `guia-de-estudos.pdf` e pode ser baixado pelo site.

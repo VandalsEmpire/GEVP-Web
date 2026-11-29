@@ -1,0 +1,168 @@
+const sources={guia:'https://valedospomares.wordpress.com/2024/04/01/guia-de-estudo-do-marxismo-leninismo-maoismo-aportes-de-validez-universal-do-presidente-gonzalo-guia-oficial-do-grupo-de-estudos-vale-dos-pomares/',biblioteca:'https://valedospomares.wordpress.com/biblioteca/'};
+// Registros bibliográficos: inserir somente após conferência da fonte e dos direitos.
+const guideRecords = typeof registrosGuia !== 'undefined' && Array.isArray(registrosGuia)
+  ? registrosGuia : null;
+const localRecords = typeof registrosLocais !== 'undefined' && Array.isArray(registrosLocais)
+  ? registrosLocais : null;
+const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.']];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const searchableRecords = [...(guideRecords ?? []), ...(localRecords ?? [])]
+  .filter(record => typeof record?.titulo === 'string' && record.titulo.trim())
+  .map(record => ({
+    record,
+    searchText: norm([record.titulo, record.autor, record.referencia, record.assunto].join(' '))
+  }));
+const records = searchableRecords.map(({ record }) => record);
+const external=(url,label)=>{try{const u=new URL(url);if(!['https:','http:'].includes(u.protocol))return '';return `<a href="${esc(u.href)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`}catch{return ''}};
+const view = document.querySelector('#view');
+const search = document.querySelector('#search');
+const searchInput = document.querySelector('#q');
+const repository = document.querySelector('meta[name="github-repository"]').content.trim();
+const issuesUrl = /^[a-z0-9-]+\/[a-z0-9_.-]+$/i.test(repository)
+  && !repository.endsWith('/.') && !repository.endsWith('/..')
+  ? 'https://github.com/' + repository + '/issues' : '';
+if (issuesUrl) {
+  const issuesLink = document.querySelector('#issues-link');
+  issuesLink.href = issuesUrl;
+  issuesLink.hidden = false;
+}
+const navigation = document.querySelectorAll('nav a');
+const title=(k,t)=>`<span class="eyebrow">${k}</span><h1>${t}</h1>`;
+function listing(items, heading = 'h2') {
+  if (!items.length) {
+    return '<p class="empty small">Nenhum registro catalogado nesta seção até o momento.</p>';
+  }
+  return items.map(record => {
+    const byline = [record.autor, record.ano].filter(Boolean).join(' · ');
+    const additionalLinks = Array.isArray(record.enderecosAdicionais)
+      ? record.enderecosAdicionais : [];
+    const links = [
+      external(record.original, 'Endereço original'),
+      ...additionalLinks.map((url, index) =>
+        external(url, 'Endereço adicional ' + (index + 1))),
+      external(record.atualizado, 'Endereço atualizado')
+    ].filter(Boolean);
+    return `<article class="entry">
+      <${heading}>${esc(record.titulo)}</${heading}>
+      ${byline ? `<p class="small">${esc(byline)}</p>` : ''}
+      ${record.referencia && record.referencia !== record.titulo
+        ? `<p>${esc(record.referencia)}</p>` : ''}
+      ${links.length ? `<ul class="entry-links">${links.map(link => `<li>${link}</li>`).join('')}</ul>` : ''}
+      <p class="small">${[record.assunto, record.nota].filter(Boolean).map(esc).join(' · ')}</p>
+    </article>`;
+  }).join('');
+}
+function guideListing(items) {
+  const sections = new Map();
+  for (const record of items) {
+    const section = record.secao || 'Outras referências do guia';
+    if (!sections.has(section)) sections.set(section, []);
+    sections.get(section).push(record);
+  }
+  return `<p class="small">${items.length} referências em ${sections.size} seções. Selecione uma seção para consultar suas referências.</p>`
+    + [...sections].map(([section, entries]) => `<details class="guide-section">
+      <summary>${esc(section)} <span class="section-count">(${entries.length})</span></summary>
+      ${listing(entries, 'h2')}
+    </details>`).join('');
+}
+function render() {
+  const [, page, encodedQuery = ''] = /^([^?]*)(?:\?(.*))?$/.exec(location.hash.slice(1)) ?? [];
+  const route = page || 'inicio';
+  let query = encodedQuery;
+  try {
+    query = decodeURIComponent(encodedQuery);
+  } catch {
+    // Um endereço incompleto ainda pode ser mostrado e editado.
+  }
+  for (const link of navigation) {
+    const active = link.hash === '#' + route;
+    link.classList.toggle('active', active);
+    if (active) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+
+  const collection = collections.find(([id]) => id === route);
+  let html;
+  if (route === 'inicio') {
+    html = title('Biblioteca digital','Um acervo para consulta e preservação')+`<p class="intro">Uma proposta de organização documental que preserva o guia original e separa as publicações complementares.</p><div class="meta"><span>Documento de referência · 2024</span><span>Referências do guia disponíveis</span><span>Manutenção editorial independente</span></div><div class="columns"><section><h2>Coleções</h2>${collections.map(([id,n,t,d])=>`<div class="collection"><span class="roman">${n}</span><div><h3><a href="#${id}">${t}</a></h3><p>${d}</p></div></div>`).join('')}</section><aside><h2>Instrumentos de consulta</h2><ul class="index"><li><a href="#autores">Índice de autores</a></li><li><a href="#pesquisa?">Catálogo de referências</a></li><li><a href="#atualizacoes">Histórico de manutenção</a></li></ul><h2>Fontes originais</h2><p>${external(sources.guia,'Publicação do guia')}</p><p>${external(sources.biblioteca,'Biblioteca no WordPress')}</p></aside></div>`;
+  } else if (collection) {
+    const [id, number, name, description] = collection;
+    const items = records.filter(record => record.colecao === id);
+    const sourceLink = sources[id] ? `<p>${external(sources[id], 'Consultar publicação original')}</p>` : '';
+    html = title('Coleção ' + number, name) + `<p class="intro">${description}</p>` + sourceLink;
+    if (id === 'guia') {
+      html += '<p><a class="download" href="guia-de-estudos.pdf" download>Baixar o guia em PDF ↓</a></p>';
+      if (guideRecords) {
+        html += '<p class="note small">Referências extraídas do PDF fornecido, na ordem do guia. Os endereços foram transcritos e não foram auditados.</p>'
+          + guideListing(items);
+      }
+    } else if (localRecords) {
+      html += listing(items);
+    }
+  } else if (route === 'pesquisa') {
+    searchInput.value = query;
+    const term = norm(query.trim());
+    const matches = searchableRecords.filter(({ searchText }) => searchText.includes(term));
+    html = title('Catálogo', 'Pesquisa')
+      + `<p class="small">${query ? 'Resultados para “' + esc(query) + '”' : 'Todos os registros'}</p>`
+      + (matches.length ? listing(matches.map(({ record }) => record))
+        : '<p class="empty small">Nenhuma referência encontrada.</p>');
+  } else if (route === 'autores') {
+    const authors = [...new Set(records.map(record =>
+      typeof record.autor === 'string' ? record.autor.trim() : '').filter(Boolean))]
+      .sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    html = title('Instrumentos de consulta', 'Índice de autores')
+      + (authors.length ? `<ul class="index">${authors.map(author =>
+        `<li><a href="#pesquisa?${encodeURIComponent(author)}">${esc(author)}</a></li>`).join('')}</ul>`
+        : '<p>O índice será formado automaticamente conforme os registros forem cadastrados.</p>');
+  } else if (route === 'atualizacoes') {
+    html = title('Manutenção','Histórico de atualizações')+'<p>Referências do Guia de estudos incorporadas a partir do PDF fornecido. Publicações da Biblioteca incorporadas a partir do índice do WordPress. Nenhuma correção bibliográfica publicada.</p>';
+  } else if (route === 'sobre') {
+    html = title('Informações editoriais','Sobre o acervo')+`<p>Projeto independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p>`;
+    if (issuesUrl) {
+      html += `<h2>Contribua com o acervo</h2>
+        <ul class="index">
+          <li>${external(issuesUrl + '/new?template=link-quebrado.yml', 'Relatar link quebrado')}</li>
+          <li>${external(issuesUrl + '/new?template=sugestao-de-livro.yml', 'Sugerir livro ou publicação')}</li>
+        </ul>`;
+    }
+  } else {
+    html = title('Navegação', 'Página não encontrada') + '<p><a href="#inicio">Voltar ao início</a></p>';
+  }
+
+  const usesBothCatalogs = route === 'pesquisa' || route === 'autores';
+  const notices = [];
+  if (!guideRecords && (usesBothCatalogs || route === 'guia')) {
+    notices.push('Não foi possível carregar as referências do Guia de estudos.');
+  }
+  if (!localRecords && (usesBothCatalogs || route === 'biblioteca' || route === 'apendices')) {
+    notices.push('Não foi possível carregar o catálogo da Biblioteca e dos Apêndices.');
+  }
+  view.innerHTML = html + notices.map(message => `<p class="note small" role="status">${message}</p>`).join('');
+  document.title = route === 'inicio' ? 'Vale dos Pomares'
+    : view.querySelector('h1').textContent + ' — Vale dos Pomares';
+}
+
+function renderNavigation() {
+  render();
+  const heading = view.querySelector('h1');
+  heading.tabIndex = -1;
+  heading.focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
+
+search.addEventListener('submit', event => {
+  event.preventDefault();
+  const hash = '#pesquisa?' + encodeURIComponent(searchInput.value.trim());
+  if (location.hash === hash) renderNavigation();
+  else location.hash = hash;
+});
+window.addEventListener('hashchange', renderNavigation);
+
+if (location.hash === '#main') history.replaceState(null, '', '#inicio');
+document.querySelector('.skip').addEventListener('click', event => {
+  event.preventDefault();
+  document.querySelector('#main').focus();
+});
+render();
