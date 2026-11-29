@@ -240,3 +240,19 @@ footer {
 .download:hover { background: var(--button-hover); color: var(--button-ink); }
 
 .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+
+.guide-section > .guide-section {
+  margin-inline-start: clamp(.7rem, 3vw, 1.5rem);
+  padding-inline-start: .65rem;
+  border: 0;
+  border-inline-start: 1px solid var(--line);
+}
+
+.guide-section > .guide-section > summary {
+  padding-block: .5rem;
+  font-size: 1rem;
+}
+
+.guide-section > .guide-section:last-child {
+  margin-block-end: .65rem;
+}

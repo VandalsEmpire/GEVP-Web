@@ -390,5 +390,483 @@ const registrosLocais = [
     "original": "https://hightidebooks.wordpress.com/",
     "nota": "O endereço aponta para o catálogo da editora."
   },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The Open Philosophy and the Open Society: A Reply to Dr. Karl Popper’s Refutations of Marxism",
+    "assunto": "Resposta a Popper",
+    "original": "https://www.bannedthought.net/MLM-Theory/Diamat/PoliticalPhilosophy/TheOpenPhilosophyAndTheOpenSociety-ReplyToPopper-Cornforth-1968-OCR-sm.pdf",
+    "autor": "Maurice Cornforth"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Cadernos filosóficos",
+    "assunto": "Textos Fundamentais",
+    "original": "https://annas-archive.gl/md5/dd545a94dfa64492a598cff8a13b4691",
+    "autor": "Lenin",
+    "nota": "O Guia contém uma ficha relacionada, Cadernos Sobre a Dialética de Hegel. A equivalência entre os exemplares não foi confirmada."
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "How Engels Criticized Duhring’s Apriorism — Notes on studying Anti-Duhring",
+    "assunto": "Textos Fundamentais",
+    "original": "https://www.bannedthought.net/China/MaoEra/Philosophy/HowEngelsCriticizedDuhring'sApriorism-PR1972-10.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Subject — Object — Cognition",
+    "assunto": "Epistemologia",
+    "original": "https://www.bannedthought.net/MLM-Theory/Diamat/Epistemology/Subject-Object-Cognition-Lektorsky-Moscow-1980-OCR-sm.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Against the Copenhagen interpretation of quantum mechanics – in defence of Marxism",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.bolshevik.info/quantum-mechanics-copenhagen130705.htm",
+    "autor": "Harry Nielsen"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Quantum mechanics: on the cusp of a scientific revolution?",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.bolshevik.info/quantum-mechanics-on-the-cusp-of-scientific-revolution.htm",
+    "autor": "Ben Curry"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The James Webb telescope: an eye onto a universe, infinite in time and space",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.marxist.com/the-james-webb-telescope-an-eye-onto-a-universe-infinite-in-time-and-space.htm",
+    "autor": "David García Colín and Vincent Angerer"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The Crisis of Cosmology",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.marxist.com/the-crisis-of-cosmology-part-one.htm",
+    "autor": "Adam Booth"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Crisis in Cosmology",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.marxist.com/crisis-in-cosmology241105.htm",
+    "autor": "Harry Nielsen"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "O Materialismo Dialetico e o Big Bang",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://anovademocracia.com.br/materias-impressas/o-materialismo-dialetico-e-o-big-bang/",
+    "autor": "AND & Les Materialistes",
+    "enderecosAdicionais": [
+      "https://anovademocracia.com.br/materias-impressas/o-materialismo-dialetico-e-o-big-bang-parte-final/"
+    ]
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Higgs boson as God particle, “building block” of the universe: a mystical conception of the bourgeoisie",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://lesmaterialistes.com/english/higgs-boson-god-particle-building-block-universe-mystical-conception-bourgeoisie"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Lenin on the pseudo \"disappearing\" of matter in name of the elementary particles",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://lesmaterialistes.com/english/lenin-pseudo-disappearing-matter-name-elementary-particles"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Life, Matter, the Universe",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://lesmaterialistes.com/english/life-matter-universe-part-presentation-2011",
+    "enderecosAdicionais": [
+      "https://lesmaterialistes.com/english/life-matter-universe-part-life-matter-movement",
+      "https://lesmaterialistes.com/english/life-matter-universe-part-children-sun",
+      "https://lesmaterialistes.com/english/life-matter-universe-part-konstantin-tsiolkovsky-biosphere-milky-way",
+      "https://lesmaterialistes.com/english/life-matter-universe-part-historical-importance-miller-urey-experiment-and-rna-world",
+      "https://lesmaterialistes.com/english/life-matter-universe-part-mao-zedong-s-cosmology-gpcr-universe-onion",
+      "https://lesmaterialistes.com/english/life-matter-universe-part-what-thought"
+    ]
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Inevitable communism and thermodynamics",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://lesmaterialistes.com/english/inevitable-communism-and-thermodynamics"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The Universe Is the Unity of Infinity and Finiteness",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.bannedthought.net/China/Magazines/DialecticsOfNature/RW135-English-ChineseJournalArticle-Infinity.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Contribution to the Discussion on the Finite and Infinite",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.bannedthought.net/China/Magazines/DialecticsOfNature/RW214-English-ChineseJournalPhilosophyDiscussion-July15-1983.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Contribution to the Discussion on the Finite and Infinite: Infinity: The Ultimate Perspective",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.bannedthought.net/China/Magazines/DialecticsOfNature/RW225-English-ChineseJournalPhilosophyDiscussion-Oct7-1983.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Dialectics in Modern Physics",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.bannedthought.net/MLM-Theory/Diamat/PhilosophyOfScience/DialecticsInModernPhysics-Omelyanovsky-1979-OCR.pdf",
+    "autor": "M. E. Omelyanovsky"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Quantum Mechanics proof of dialectics, denial of positivism",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.ethicalpolitics.org/ablunden/works/omelyanovsky.htm"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Sobre a Interpretação da Fisica Quantica",
+    "assunto": "Cosmologia e física quântica",
+    "original": "https://www.marxists.org/portugues/fock/1957/08/90.htm"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Theoretical Physics and Dialectics of Nature",
+    "assunto": "Sakata",
+    "original": "https://www.marxists.org/subject/japan/sakata/ch01.htm"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Philosophy and Methodology of Present-Day Science",
+    "assunto": "Sakata",
+    "original": "https://www.marxists.org/subject/japan/sakata/ch02.htm"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Historical Introduction:My Classics — Engels’ “Dialektik der Natur”",
+    "assunto": "Sakata",
+    "original": "https://www.marxists.org/subject/japan/sakata/ch03.htm"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Taketani's “Three-Stage Theory”",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.9"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Progress in the Theoretical Physics: 1948",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.82"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The Theory of the Interaction of Elementary Particles: I. The Method of the Theory of Elementary Particles",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.98"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Structure of Elementary Particles: 1949",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.150"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "New Development in the Theory of Elementary Particles: 1950",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.152"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "On the Direction of the Theory of Elementary Particles",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.155"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "A New Perspective towards the Theory of Elementary Particles",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.165"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "On Interpretation of the Quantum Mechanics: What is of importance is not interpretation but revolution",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.171"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Dialogues Concerning a New View of Elementary Particles",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.185"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Theory of Elementary Particles and Philosophy",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.199"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Appendix: (1) Concluding Remarks at the Meeting",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.208"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Appendix: (2) On Novels of Physics: To hear both sides makes you enlightened, and to hear only one side makes you benighted",
+    "assunto": "Sakata",
+    "original": "https://doi.org/10.1143/PTPS.50.210"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Philosophische und methodologische Probleme der Physik -- Shoichi Sakata; Mituo Taketani --",
+    "assunto": "Sakata",
+    "original": "https://www.mediafire.com/file/nawo4isls6uq4ud/Philosophische_und_methodologische_Probleme_der_Physik_--_Shoichi_Sakata%253B_Mituo_Taketani_--_.pdf/file"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Talk On Sakata’s Article",
+    "assunto": "Sakata",
+    "original": "https://www.marxists.org/reference/archive/mao/selected-works/volume-9/mswv9_28.htm",
+    "autor": "Mao Zedong"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Methodological Approaches in the Development of the Meson Theory of Yukawa in Japan",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.12"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Dialectics of Nature: On quantum mechanics",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.27"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "A New Stage in the Development of Modern Physics: On research contributions of Nobelians, the Joliot-Curie's",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.37"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "On Research Contributions of Niels Bohr",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.49"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "On Formation of the Newton Mechanics",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.53"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Observation Problem of Quantum Mechanics",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.65"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Appendix: (1) Light Quanta and Special Relativity",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.73"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Appendix: (2) Substance and Essence",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.77"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Appendix: (3) A Thought on Structure of Elementary Particles",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.214"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Conflict between Matter and Field: An analysis of the difficulties of the theory of elementary particles",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.89"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "New Development of Theory of Elementary Particles: Theory of Shoichi Sakata and related problems",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.127"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Appendix: Two-Meson Theory",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.140"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "On the Method of the Theory of Elementary Particles",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.145"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Program of Research on Nuclear Force (1953 Proposal)",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.159"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Stellar Evolution and Galactic Evolution: From THO theory to star-like problem",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.220"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Nuclear Physics and Astronomy",
+    "assunto": "Taketani",
+    "original": "https://doi.org/10.1143/PTPS.50.231"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Marxism and the Linguistic Philosophy",
+    "assunto": "Linguística",
+    "original": "https://www.bannedthought.net/MLM-Theory/Diamat/Analytic-LinguisticPhilosophy/MarxismAndTheLinguisticPhilosophy-Cornforth-1967-OCR-sm.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Mathematical Manuscripts",
+    "assunto": "Matemática",
+    "original": "https://www.marxists.org/archive/marx/works/download/Marx_Mathematical_Manuscripts_1881.pdf",
+    "autor": "Marx"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Cálculo Diferencial E Integral - Volume 1",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/n.-piskounov-n.-piskunov-calculo-diferencial-e-integral.-1-edicoes-lopes-da-silva-1988",
+    "autor": "N. Piskounov (Piskunov)"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Cálculo Diferencial E Integral -  Volume 2",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/n.-piskounov-n.-piskunov-calculo-diferencial-e-integral.-2-edicoes-lopes-da-silva-1988",
+    "autor": "N. Piskounov (Piskunov)"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Lectures On General Algebra",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/a.-g.-kurosh-lectures-on-general-algebra-1963",
+    "autor": "A.G. Kurosh"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Higher Algebra",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/kurosh-higher-algebra/mode/2up",
+    "autor": "A. Kurosh"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The Theory Of Groups - Volume 1",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/a.-g.-kurosh-the-theory-of-groups-volume-1-1960",
+    "autor": "A.G. Kurosh"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "The Theory Of Groups - Volume 2",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/a.-g.-kurosh-the-theory-of-groups-volume-2-1960",
+    "autor": "A.G. Kurosh"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Elementary Mathematics ( Selected Topics And Problem Solving) Mir",
+    "assunto": "Matemática",
+    "original": "https://archive.org/details/dorofeev-potapov-rozov-elementary-mathematics-selected-topics-and-problem-solving-mir-1982",
+    "autor": "G. Dorofeev; M. Potapov; N. Rozov"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "BIBLIOGRAPHY OF SOVIET WORK IN THE FIELD OF MATHEMATICAL LOGIC AND THE FOUNDATIONS OF MATHEMATICS, FROM 1917 - 1957",
+    "assunto": "Matemática",
+    "original": "https://projecteuclid.org/journalArticle/Download?urlId=10.1305%2Fndjfl%2F1093957057"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "marxismo-e-ciencia",
+    "titulo": "Ideological Representations in Chinese Mathematics Textbooks during the Cultural Revolution Decade: A Relational Analysis of Selected Textbooks from 1966–1976",
+    "assunto": "Matemática",
+    "original": "https://www.academia.edu/143707439/Ideological_Representations_in_Chinese_Mathematics_Textbooks_during_the_Cultural_Revolution_Decade_A_Relational_Analysis_of_Selected_Textbooks_from_1966_1976"
+  },
 
 ];

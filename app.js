@@ -12,7 +12,8 @@ const appendixGroups = [
   { id: 'jacobinos', title:'Jacobinos'},
   { id: 'usa-maoismo', title:'Maoismo nos EUA'},
   { id: 'formacao-marxista', title: 'Formação marxista' },
-  { id: 'maoismo-na-india', title: 'Maoísmo na Índia' }
+  { id: 'maoismo-na-india', title: 'Maoísmo na Índia' },
+  { id: 'marxismo-e-ciencia', title: 'Marxismo e Ciência' }
 ];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -79,17 +80,35 @@ function guideListing(items) {
       ${listing(entries, 'h2')}
     </details>`).join('');
 }
+function appendixPanel(title, count, content) {
+  return `<details class="guide-section">
+    <summary>${esc(title)} <span class="section-count">(${count})</span></summary>
+    ${content}
+  </details>`;
+}
+
+function appendixSubjects(entries) {
+  const subjects = new Map();
+  for (const record of entries) {
+    const subject = typeof record.assunto === 'string' && record.assunto.trim() || 'Sem assunto';
+    if (!subjects.has(subject)) subjects.set(subject, []);
+    subjects.get(subject).push(record);
+  }
+  return [...subjects].map(([subject, items]) =>
+    appendixPanel(subject, items.length, listing(items, 'h3'))).join('');
+}
+
 function appendixListing(items) {
   const groups = appendixGroups.map(({ id, title }) => {
     const entries = items.filter(record => record.grupo === id);
-    return `<section class="appendix-group">
-      <h2>${esc(title)}</h2>
-      ${listing(entries, 'h3')}
-    </section>`;
+    const content = id === 'marxismo-e-ciencia' && entries.length
+      ? appendixSubjects(entries)
+      : listing(entries, 'h3');
+    return appendixPanel(title, entries.length, content);
   }).join('');
   const ungrouped = items.filter(record => !appendixGroups.some(({ id }) => record.grupo === id));
   return groups + (ungrouped.length
-    ? '<section class="appendix-group"><h2>Outros apêndices</h2>' + listing(ungrouped, 'h3') + '</section>'
+    ? appendixPanel('Outros apêndices', ungrouped.length, listing(ungrouped, 'h3'))
     : '');
 }
 
