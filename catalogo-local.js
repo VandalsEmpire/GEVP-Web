@@ -291,6 +291,20 @@ const registrosLocais = [
   },
     {
     "colecao": "apendices",
+    "grupo": "usa-maoismo",
+    "titulo": "Permanent Counter-Revolution: The Role of the Trotzkyites in the Minneapolis Strike",
+    "autor": "WILLIAM F. DUNNE e MORRIS CHILDS",
+    "original": "https://www.redstarpublishers.org/dunneminn.pdf"
+  },
+  {
+    "colecao": "apendices",
+    "grupo": "usa-maoismo",
+    "titulo": "The Great San Francisco General Strike: The Story of the West Coast Strike – The Bay Counties’ General Strike and the Maritime Workers’ Strike",
+    "autor": "WILLIAM F. DUNNE",
+    "original": "https://www.redstarpublishers.org/dunneminn.pdf"
+  },
+    {
+    "colecao": "apendices",
     "grupo": "formacao-marxista",
     "titulo": "Marxist Political Economy: An Introductory Course",
     "autor": "Communist Party of India (Marxist-Leninist) [People’s War]",

@@ -672,7 +672,20 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "L.Segal",
     "ano": "1940",
-    "original": "https://pcr.org.uy/wp-content/uploads/bsk-pdf-manager/18_LUIS%20SEGAL-PRINCIPIO%20DE%20ECONOMIA%20POLITICA.PDF"
+    "original": "https://pcr.org.uy/wp-content/uploads/bsk-pdf-manager/18_LUIS%20SEGAL-PRINCIPIO%20DE%20ECONOMIA%20POLITICA.PDF",
+    "portugues": "https://z-library.la/book/Ar4aX1ekZ2/no%C3%A7%C3%B5es-fundamentais-de-economia-pol%C3%ADtica-obra-completa-volumes-i-e-ii.html?fbclid=PAVERTVgWH5INleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp6FnEAvSa9ivvCj1sHln8yWcIQr52pA2_Hw1jcnXDbQjZ_x_7K9Ojs8ydJ6t_aem_IkTG-aB_q8QP1PYYym9-vA"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Principios de economía política",
+    "referencia": "Principios de economía política - L.Segal, 1940",
+    "assunto": "Seção 3 – Economia Política",
+    "secao": "Seção 3 – Economia Política",
+    "nota": "Português",
+    "edicao": "Revisão recebida",
+    "autor": "L.Segal",
+    "ano": "1940",
+    "original": "https://archive.org/details/nocoes-fundamentais-de-economia-politica-obra-completa-volumes-i-e-ii-luis-segal"
   },
   {
     "colecao": "guia",
