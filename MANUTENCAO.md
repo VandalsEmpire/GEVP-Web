@@ -17,6 +17,8 @@ O arquivo `catalogo-guia.js` reúne as 791 referências extraídas das 40 seçõ
 
 Edite `catalogo-local.js` para acrescentar fichas da Biblioteca ou dos Apêndices. Use `biblioteca` ou `apendices` no campo `colecao` e confira cada ficha na coleção e na busca. O índice de autores é gerado a partir do campo `autor`.
 
+O arquivo `catalogo-dazibao.js` mantém a lista do Grande Dazibao em uma ala própria. Cada ficha usa o título e o endereço da publicação original; o campo `download` só aparece quando há um PDF correspondente na coleção do Internet Archive. A lista atual foi montada a partir do índice local e conferida com os arquivos da coleção em 14 de dezembro de 2026.
+
 O PDF fornecido está em `guia-de-estudos.pdf` e pode ser baixado pelo site.
 
 ## Grupos de apêndices

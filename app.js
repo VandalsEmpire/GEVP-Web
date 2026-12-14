@@ -1,10 +1,12 @@
-const sources={guia:'https://valedospomares.wordpress.com/2024/04/01/guia-de-estudo-do-marxismo-leninismo-maoismo-aportes-de-validez-universal-do-presidente-gonzalo-guia-oficial-do-grupo-de-estudos-vale-dos-pomares/',biblioteca:'https://valedospomares.wordpress.com/biblioteca/'};
+const sources={guia:'https://valedospomares.wordpress.com/2024/04/01/guia-de-estudo-do-marxismo-leninismo-maoismo-aportes-de-validez-universal-do-presidente-gonzalo-guia-oficial-do-grupo-de-estudos-vale-dos-pomares/',biblioteca:'https://valedospomares.wordpress.com/biblioteca/',dazibao:'https://archive.org/details/ogv_20261214'};
 // Registros bibliográficos: inserir somente após conferência da fonte e dos direitos.
 const guideRecords = typeof registrosGuia !== 'undefined' && Array.isArray(registrosGuia)
   ? registrosGuia : null;
 const localRecords = typeof registrosLocais !== 'undefined' && Array.isArray(registrosLocais)
   ? registrosLocais : null;
-const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.']];
+const dazibaoRecords = typeof registrosDazibao !== 'undefined' && Array.isArray(registrosDazibao)
+  ? registrosDazibao : null;
+const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.'],['dazibao','IV.','Grande Dazibao','Textos do Grande Dazibao, com links às publicações originais e aos PDFs disponíveis no Internet Archive.']];
 const appendixGroups = [
   { id: 'revisionismo-cubano', title: 'Revisionismo cubano' },
   { id: 'textos-de-dimitrov', title: 'Textos de Dimitrov' },
@@ -17,7 +19,7 @@ const appendixGroups = [
 ];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const searchableRecords = [...(guideRecords ?? []), ...(localRecords ?? [])]
+const searchableRecords = [...(guideRecords ?? []), ...(localRecords ?? []), ...(dazibaoRecords ?? [])]
   .filter(record => typeof record?.titulo === 'string' && record.titulo.trim())
   .map(record => ({
     record,
@@ -52,6 +54,7 @@ function listing(items, heading = 'h2') {
       ? record.enderecosAdicionais : [];
     const links = [
       external(record.original, 'Endereço original'),
+      external(record.download, 'Baixar PDF'),
       ...additionalLinks.map((url, index) =>
         external(url, 'Endereço adicional ' + (index + 1))),
       external(record.atualizado, 'Endereço atualizado')
@@ -135,7 +138,8 @@ function render() {
   } else if (collection) {
     const [id, number, name, description] = collection;
     const items = records.filter(record => record.colecao === id);
-    const sourceLink = sources[id] ? `<p>${external(sources[id], 'Consultar publicação original')}</p>` : '';
+    const sourceLabel = id === 'dazibao' ? 'Coleção no Internet Archive' : 'Consultar publicação original';
+    const sourceLink = sources[id] ? `<p>${external(sources[id], sourceLabel)}</p>` : '';
     html = title('Coleção ' + number, name) + `<p class="intro">${description}</p>` + sourceLink;
     if (id === 'guia') {
       html += '<p><a class="download" href="guia-de-estudos.pdf" download>Baixar a revisão do Guia em PDF ↓</a></p>';
@@ -153,6 +157,11 @@ function render() {
       }
     } else if (id === 'apendices') {
       html += appendixListing(items);
+    } else if (id === 'dazibao') {
+      const pdfCount = items.filter(record => record.download).length;
+      const withoutPdf = items.length - pdfCount;
+      html += `<p class="small">${items.length} textos catalogados; ${pdfCount} PDFs disponíveis para baixar. ${withoutPdf ? `${withoutPdf} ficha mantém apenas o link da publicação original.` : ''}</p>`
+        + listing(items);
     } else if (localRecords) {
       html += listing(items);
     }
@@ -175,7 +184,7 @@ function render() {
   } else if (route === 'atualizacoes') {
     html = title('Manutenção','Histórico de atualizações')+'<p>O Guia passou a usar a revisão recebida em novembro de 2026, com 791 referências em 91 páginas. A edição anterior, disponibilizada no WordPress, tinha 794 referências em 90 páginas. As fichas identificam inclusões e atualizações. As 20 referências exclusivas da edição anterior foram mantidas no Guia e na pesquisa, com a página de origem. As publicações da Biblioteca vieram do índice do WordPress.</p>';
   } else if (route === 'sobre') {
-    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')} e ${external(sources.biblioteca,'biblioteca original')}.</p>`;
+    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')}, ${external(sources.biblioteca,'biblioteca original')} e ${external(sources.dazibao,'coleção do Grande Dazibao no Internet Archive')}.</p>`;
     if (issuesUrl) {
       html += `<h2>Contribua com o acervo</h2>
         <ul class="index">
@@ -194,6 +203,9 @@ function render() {
   }
   if (!localRecords && (usesBothCatalogs || route === 'biblioteca' || route === 'apendices')) {
     notices.push('Não foi possível carregar o catálogo da Biblioteca e dos Apêndices.');
+  }
+  if (!dazibaoRecords && (usesBothCatalogs || route === 'dazibao')) {
+    notices.push('Não foi possível carregar o catálogo do Grande Dazibao.');
   }
   view.innerHTML = html + notices.map(message => `<p class="note small" role="status">${message}</p>`).join('');
   document.title = route === 'inicio' ? 'Vale dos Pomares'
