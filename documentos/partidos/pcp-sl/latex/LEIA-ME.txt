@@ -1,0 +1,7 @@
+FONTES LATEX — CADERNOS PCP-SL
+
+A pasta contém os arquivos principais dos cadernos em espanhol e inglês, fragmentos convertidos das páginas HTML e arquivos LaTeX autônomos por texto. Os arquivos em `individuales/es/` e `individuales/en/` são documentos completos; podem ser compilados sem os fragmentos.
+
+Para recompilar cadernos: execute XeLaTeX duas vezes no arquivo principal, dentro desta pasta. Requisitos: XeLaTeX, Pandoc, Libertinus Serif/Sans e pacotes babel, longtable, booktabs, array, calc, microtype, hyperref, bookmark, fancyhdr e ulem.
+
+Proveniência: páginas `docs_sp` e `docs_en` do espelho `peru-pcp-1998`, com capturas arquivadas no Internet Archive em fevereiro de 1998. A transcrição não foi cotejada com edições impressas nem é oficial. Imagens referenciadas sem arquivo local são sinalizadas por nota textual.

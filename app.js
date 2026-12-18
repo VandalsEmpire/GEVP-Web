@@ -6,7 +6,10 @@ const localRecords = typeof registrosLocais !== 'undefined' && Array.isArray(reg
   ? registrosLocais : null;
 const dazibaoRecords = typeof registrosDazibao !== 'undefined' && Array.isArray(registrosDazibao)
   ? registrosDazibao : null;
-const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.'],['dazibao','IV.','Grande Dazibao','Textos do Grande Dazibao, com links às publicações originais e aos PDFs disponíveis no Internet Archive.']];
+const partyCatalog = typeof catalogoPartidos !== 'undefined' && Array.isArray(catalogoPartidos.registros)
+  ? catalogoPartidos : null;
+const partyRecords = partyCatalog?.registros ?? null;
+const collections=[['guia','I.','Guia de estudos','Referências do guia, organizadas por seção do PDF.'],['biblioteca','II.','Biblioteca','Publicações do grupo que não integram o guia.'],['apendices','III.','Apêndices documentais','Materiais externos, separados do documento original.'],['dazibao','IV.','Grande Dazibao','Textos do Grande Dazibao, com links às publicações originais e aos PDFs disponíveis no Internet Archive.'],['partidos','V.','Partidos e Organizações','Fontes documentais organizadas por organização e tema.']];
 const appendixGroups = [
   { id: 'revisionismo-cubano', title: 'Revisionismo cubano' },
   { id: 'textos-de-dimitrov', title: 'Textos de Dimitrov' },
@@ -19,14 +22,21 @@ const appendixGroups = [
 ];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const searchableRecords = [...(guideRecords ?? []), ...(localRecords ?? []), ...(dazibaoRecords ?? [])]
+const searchableRecords = [...(guideRecords ?? []), ...(localRecords ?? []), ...(dazibaoRecords ?? []), ...(partyRecords ?? [])]
   .filter(record => typeof record?.titulo === 'string' && record.titulo.trim())
   .map(record => ({
     record,
-    searchText: norm([record.titulo, record.autor, record.referencia, record.assunto].join(' '))
+    searchText: norm([record.titulo, record.autor, record.referencia, record.assunto, record.tema, record.organizacao, record.idioma].join(' '))
   }));
 const records = searchableRecords.map(({ record }) => record);
 const external=(url,label)=>{try{const u=new URL(url);if(!['https:','http:'].includes(u.protocol))return '';return `<a href="${esc(u.href)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`}catch{return ''}};
+const downloadLink=(url,label)=>{
+  const value=String(url??'').trim();
+  if(/^https?:\/\//i.test(value)) return external(value,label);
+  if(/^(?:\.\/)?[A-Za-z0-9._/-]+\.(?:pdf|zip|tex)$/i.test(value) && !value.split('/').includes('..'))
+    return `<a href="${esc(value)}" download>${esc(label)} ↓</a>`;
+  return '';
+};
 const view = document.querySelector('#view');
 const search = document.querySelector('#search');
 const searchInput = document.querySelector('#q');
@@ -41,7 +51,7 @@ if (issuesUrl) {
 }
 const navigation = document.querySelectorAll('nav a');
 const title=(k,t)=>`<span class="eyebrow">${k}</span><h1>${t}</h1>`;
-function listing(items, heading = 'h2') {
+function listing(items, heading = 'h2', options = {}) {
   if (!items.length) {
     return '<p class="empty small">Nenhum registro catalogado nesta seção até o momento.</p>';
   }
@@ -49,12 +59,13 @@ function listing(items, heading = 'h2') {
     const edition = record.edicao
       ? [record.edicao, record.edicaoStatus].filter(Boolean).join(' · ')
       : record.colecao === 'apendices' ? 'Adicionado posteriormente ao acervo' : '';
-    const byline = [record.autor, record.ano].filter(Boolean).join(' · ');
+    const byline = [record.autor, record.ano, options.includeLanguage === false ? '' : record.idioma].filter(Boolean).join(' · ');
     const additionalLinks = Array.isArray(record.enderecosAdicionais)
       ? record.enderecosAdicionais : [];
     const links = [
       external(record.original, 'Endereço original'),
-      external(record.download, 'Baixar PDF'),
+      downloadLink(record.download, record.downloadLabel || 'Baixar PDF'),
+      downloadLink(record.individualPdf, 'Baixar PDF individual'),
       ...additionalLinks.map((url, index) =>
         external(url, 'Endereço adicional ' + (index + 1))),
       external(record.atualizado, 'Endereço atualizado')
@@ -115,6 +126,37 @@ function appendixListing(items) {
     : '');
 }
 
+function partyLanguageListing(records, language, indexUrl, indexLabel) {
+  const entries = records.filter(record => record.idioma === language);
+  const themes = partyCatalog.temas.filter(theme => theme.idioma === language);
+  const content = `<p class="small">${language === 'Inglês' ? 'Textos em inglês' : 'Textos em espanhol'}, mantidos no idioma da fonte. Cada ficha dá acesso ao HTML arquivado e ao PDF individual.</p>`
+    + `<p>${external(indexUrl, indexLabel)}</p>`
+    + themes.map(theme => {
+      const themeEntries = entries.filter(record => record.grupo === theme.id);
+      if (!themeEntries.length) return '';
+      const originalIndex = theme.sourceUrl
+        ? `<p class="small">${external(theme.sourceUrl, 'Índice original das partes')}</p>` : '';
+      const textRecords = themeEntries.map(record => ({ ...record, download: '' }));
+      return appendixPanel(theme.title, themeEntries.length,
+        `<p><a class="download" href="${esc(theme.localpdf)}" download>Baixar caderno temático em PDF ↓</a></p>`
+        + originalIndex + listing(textRecords, 'h3', { includeLanguage: false }));
+    }).join('');
+  return appendixPanel(language, entries.length, content);
+}
+
+function partiesListing(items) {
+  const pcp = items.filter(record => record.organizacao === 'pcp-sl');
+  const tkp = items.filter(record => record.organizacao === 'tkp-ml');
+  const pcpContent = `<p class="note small">Seleção temática de documentos do espelho histórico, organizada por idioma. As capturas consultadas são de fevereiro de 1998. Os cadernos agrupam os textos por tema; cada registro também oferece seu PDF individual; as fontes LaTeX estão no pacote ZIP. A seleção é parcial e não constitui edição oficial.</p>`
+    + `<p>${downloadLink(partyCatalog.fontesLaTeX, 'Baixar todas as fontes LaTeX (.zip)')}</p>`
+    + partyLanguageListing(pcp, 'Espanhol', partyCatalog.indicePCPSL, 'Índice histórico em espanhol')
+    + partyLanguageListing(pcp, 'Inglês', partyCatalog.indicePCPSLEnglish, 'English document index');
+  const tkpContent = `<p class="small">Fontes institucionais identificadas com a sigla TKP/ML; os links levam aos sites em inglês e turco.</p>`
+    + listing(tkp, 'h3');
+  return appendixPanel('Partido Comunista del Perú — Sendero Luminoso (PCP-SL)', pcp.length, pcpContent)
+    + appendixPanel('Türkiye Komünist Partisi / Marksist-Leninist (TKP/ML)', tkp.length, tkpContent);
+}
+
 function render() {
   const [, page, encodedQuery = ''] = /^([^?]*)(?:\?(.*))?$/.exec(location.hash.slice(1)) ?? [];
   const route = page || 'inicio';
@@ -157,6 +199,8 @@ function render() {
       }
     } else if (id === 'apendices') {
       html += appendixListing(items);
+    } else if (id === 'partidos') {
+      html += partyCatalog ? partiesListing(items) : '<p class="note small" role="status">Não foi possível carregar o catálogo de Partidos e Organizações.</p>';
     } else if (id === 'dazibao') {
       const pdfCount = items.filter(record => record.download).length;
       const withoutPdf = items.length - pdfCount;
@@ -184,7 +228,7 @@ function render() {
   } else if (route === 'atualizacoes') {
     html = title('Manutenção','Histórico de atualizações')+'<p>O Guia passou a usar a revisão recebida em novembro de 2026, com 791 referências em 91 páginas. A edição anterior, disponibilizada no WordPress, tinha 794 referências em 90 páginas. As fichas identificam inclusões e atualizações. As 20 referências exclusivas da edição anterior foram mantidas no Guia e na pesquisa, com a página de origem. As publicações da Biblioteca vieram do índice do WordPress.</p>';
   } else if (route === 'sobre') {
-    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')}, ${external(sources.biblioteca,'biblioteca original')} e ${external(sources.dazibao,'coleção do Grande Dazibao no Internet Archive')}.</p>`;
+    html = title('Informações editoriais','Sobre o acervo')+`<p>Protótipo independente de preservação documental. A autoria do guia e das publicações permanece com seus respectivos responsáveis. Não representa uma edição oficial.</p><p>Fontes: ${external(sources.guia,'guia publicado em 2024')}, ${external(sources.biblioteca,'biblioteca original')}, ${external(sources.dazibao,'coleção do Grande Dazibao no Internet Archive')}, ${external('https://www.tkpml6.net/en/','site TKP/ML em inglês')} e ${external('https://www.tkpml6.net/yayinlar','índice de publicações TKP/ML em turco')}.</p>`;
     if (issuesUrl) {
       html += `<h2>Contribua com o acervo</h2>
         <ul class="index">
@@ -206,6 +250,9 @@ function render() {
   }
   if (!dazibaoRecords && (usesBothCatalogs || route === 'dazibao')) {
     notices.push('Não foi possível carregar o catálogo do Grande Dazibao.');
+  }
+  if (!partyRecords && (usesBothCatalogs || route === 'partidos')) {
+    notices.push('Não foi possível carregar o catálogo de Partidos e Organizações.');
   }
   view.innerHTML = html + notices.map(message => `<p class="note small" role="status">${message}</p>`).join('');
   document.title = route === 'inicio' ? 'Vale dos Pomares'

@@ -515,13 +515,13 @@ const registrosLocais = [
       "https://lesmaterialistes.com/english/life-matter-universe-part-what-thought"
     ]
   },
-  {
+  /*{
     "colecao": "apendices",
     "grupo": "marxismo-e-ciencia",
     "titulo": "Inevitable communism and thermodynamics",
     "assunto": "Cosmologia e física quântica",
     "original": "https://lesmaterialistes.com/english/inevitable-communism-and-thermodynamics"
-  },
+  },*/
   {
     "colecao": "apendices",
     "grupo": "marxismo-e-ciencia",
