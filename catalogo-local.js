@@ -486,7 +486,7 @@ const registrosLocais = [
       "https://anovademocracia.com.br/materias-impressas/o-materialismo-dialetico-e-o-big-bang-parte-final/"
     ]
   },
-  {
+  /*{
     "colecao": "apendices",
     "grupo": "marxismo-e-ciencia",
     "titulo": "Higgs boson as God particle, “building block” of the universe: a mystical conception of the bourgeoisie",
@@ -500,29 +500,29 @@ const registrosLocais = [
     "assunto": "Cosmologia e física quântica",
     "original": "https://lesmaterialistes.com/english/lenin-pseudo-disappearing-matter-name-elementary-particles"
   },
-  {
+  
     "colecao": "apendices",
     "grupo": "marxismo-e-ciencia",
     "titulo": "Life, Matter, the Universe",
     "assunto": "Cosmologia e física quântica",
     "original": "https://lesmaterialistes.com/english/life-matter-universe-part-presentation-2011",
     "enderecosAdicionais": [
-      "https://lesmaterialistes.com/english/life-matter-universe-part-life-matter-movement",
+      "https://.com/english/life-matter-universe-part-life-matter-movement",
       "https://lesmaterialistes.com/english/life-matter-universe-part-children-sun",
       "https://lesmaterialistes.com/english/life-matter-universe-part-konstantin-tsiolkovsky-biosphere-milky-way",
       "https://lesmaterialistes.com/english/life-matter-universe-part-historical-importance-miller-urey-experiment-and-rna-world",
       "https://lesmaterialistes.com/english/life-matter-universe-part-mao-zedong-s-cosmology-gpcr-universe-onion",
       "https://lesmaterialistes.com/english/life-matter-universe-part-what-thought"
     ]
-  },
-  /*{
+  }  
+  /
     "colecao": "apendices",
     "grupo": "marxismo-e-ciencia",
     "titulo": "Inevitable communism and thermodynamics",
     "assunto": "Cosmologia e física quântica",
     "original": "https://lesmaterialistes.com/english/inevitable-communism-and-thermodynamics"
   },*/
-  {
+ {
     "colecao": "apendices",
     "grupo": "marxismo-e-ciencia",
     "titulo": "The Universe Is the Unity of Infinity and Finiteness",

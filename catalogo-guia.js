@@ -470,42 +470,6 @@ const registrosGuia = [
   },
   {
     "colecao": "guia",
-    "titulo": "Fundamental Problems of Marxism",
-    "referencia": "Fundamental Problems of Marxism - Georgi Plekhanov, 1907",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
-    "edicao": "Revisão recebida",
-    "autor": "Georgi Plekhanov",
-    "ano": "1907",
-    "original": "https://www.marxists.org/archive/plekhanov/1907/fundamental-problems.htm"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Essays on the History of Materialism",
-    "referencia": "Essays on the History of Materialism - Georgi Plekhanov, 1893",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
-    "edicao": "Revisão recebida",
-    "autor": "Georgi Plekhanov",
-    "ano": "1893",
-    "original": "https://www.marxists.org/archive/plekhanov/1893/essays/index.html"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "The Development of the Monist View of History",
-    "referencia": "The Development of the Monist View of History - Georgi Plekhanov, 1895",
-    "assunto": "Seção 2 – Filosofia",
-    "secao": "Seção 2 – Filosofia",
-    "nota": "Guia de estudos · página 7 do PDF",
-    "edicao": "Revisão recebida",
-    "autor": "Georgi Plekhanov",
-    "ano": "1895",
-    "original": "https://www.marxists.org/archive/plekhanov/1895/monist/index.htm"
-  },
-  {
-    "colecao": "guia",
     "titulo": "On the Role of the Individual in History",
     "referencia": "On the Role of the Individual in History - Georgi Plekhanov, 1898",
     "assunto": "Seção 2 – Filosofia",
@@ -616,15 +580,29 @@ const registrosGuia = [
   },
   {
     "colecao": "guia",
-    "titulo": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme",
-    "referencia": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme - Blog “Matérialisme Dialectique”",
+    "titulo": "The Marxist-Leninist-Maoist Perspective on Post-Modern Thought",
+    "referencia": "The Marxist-Leninist-Maoist Perspective on Post-Modern Thought - Revista Nazariya, 2025",
     "assunto": "Seção 2 – Filosofia",
     "secao": "Seção 2 – Filosofia",
     "nota": "Guia de estudos · página 8 do PDF",
     "edicao": "Revisão recebida",
-    "autor": "Blog “Matérialisme Dialectique”",
-    "ano": "",
-    "original": "https://materialisme-dialectique.com/"
+    "autor": "Revista Nazariya",
+    "ano": "2025",
+    "original": "https://www.bannedthought.net/India/ML-Groups/Nazariya/PoMO%20Booklet%20final.pdf?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Oportunismo pós-moderno",
+    "referencia": "Oportunismo pós-moderno - PCI (Maoista), 2026",
+    "assunto": "Seção 2 – Filosofia",
+    "secao": "Seção 2 – Filosofia",
+    "nota": "Guia de estudos · página 8 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "PCI (Maoista)",
+    "ano": "2026",
+    "original": "https://serviraopovo.com.br/2026/07/28/dois-importantes-documentos-do-pci-maoista-contra-o-liquidacionismo-o-revisionismo-e-o-pos-modernismo-junho-de-2026/",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -1972,15 +1950,123 @@ const registrosGuia = [
   },
   {
     "colecao": "guia",
-    "titulo": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme",
-    "referencia": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme - Blog “Matérialisme Dialectique”",
+    "titulo": "As Guerras Camponesas na Alemanha",
+    "referencia": "As Guerras Camponesas na Alemanha — Friedrich Engels, 1850",
     "assunto": "Seção 5 – Análises do Materialismo Histórico",
     "secao": "Seção 5 – Análises do Materialismo Histórico",
-    "nota": "Guia de estudos · página 20 do PDF",
+    "nota": "Guia de estudos · página 19 do PDF",
     "edicao": "Revisão recebida",
-    "autor": "Blog “Matérialisme Dialectique”",
-    "ano": "",
-    "original": "https://materialisme-dialectique.com/"
+    "autor": "Friedrich Engels",
+    "ano": "1850",
+    "original": "https://www.marxists.org/portugues/marx/1850/guerras/index.htm?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "A People's History of England",
+    "referencia": "A People's History of England - A. L. Morton, 1938",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "A. L. Morton",
+    "ano": "1938",
+    "original": "https://libcom.org/article/peoples-history-england?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "História do Oriente Antigo",
+    "referencia": "História do Oriente Antigo - V. I. Avdiev, 1948",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "V. I. Avdiev",
+    "ano": "1948",
+    "original": "https://libking.ru/books/sci-/sci-history/200762-vsevolod-avdiev-istoriya-drevnego-vostoka.html",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Aeschylus and Athens: A Study in the Social Origins of Drama",
+    "referencia": "Aeschylus and Athens: A Study in the Social Origins of Drama - George Derwent Thomson, 1941",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "George Derwent Thomson",
+    "ano": "1941",
+    "original": "https://michaelharrison.org.uk/wp-content/uploads/2022/02/Aeschylus-and-Athens-George-Thomson-1968.pdf?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Marxism and Poetry",
+    "referencia": "Marxism and Poetry - George Derwent Thomson, 1945",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "George Derwent Thomson",
+    "ano": "1945",
+    "original": "https://archive.org/details/in.ernet.dli.2015.65290?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "The Human Essence: The Sources of Science and Art",
+    "referencia": "The Human Essence: The Sources of Science and Art - George Derwent Thomson, 1974",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "George Derwent Thomson",
+    "ano": "1974",
+    "original": "https://www.bannedthought.net/MLM-Theory/MLM-Intro/TheHumanEssence-GeorgeThomson-1974.pdf?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Studies in Ancient Greek Society, Volume I-II",
+    "referencia": "Studies in Ancient Greek Society, Volume I-II - George Derwent Thomson, 1949-1955",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "George Derwent Thomson",
+    "ano": "1949-1955",
+    "original": "https://files.znu.edu.ua/files/Bibliobooks/Inshi54/0040730.pdf?utm_source=chatgpt.com",
+    "enderecosAdicionais": [
+      "https://files.znu.edu.ua/files/Bibliobooks/Inshi54/0040729.pdf?utm_source=chatgpt.com"
+    ],
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Studies in the Development of Capitalism",
+    "referencia": "Studies in the Development of Capitalism - Maurice Dobb, 1946",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "Maurice Dobb",
+    "ano": "1946",
+    "original": "https://www.marxists.org/archive/dobb/1947/studies.pdf?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Outline Political History of the Americas",
+    "referencia": "Outline Political History of the Americas - William Z. Foster, 1951",
+    "assunto": "Seção 5 – Análises do Materialismo Histórico",
+    "secao": "Seção 5 – Análises do Materialismo Histórico",
+    "nota": "Guia de estudos · página 19 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "William Z. Foster",
+    "ano": "1951",
+    "original": "https://www.marxists.org/archive/foster/1951/americas.pdf?utm_source=chatgpt.com",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -2189,6 +2275,19 @@ const registrosGuia = [
     "autor": "Conselho Nacional de Amizade Americano-Soviético",
     "ano": "1951",
     "original": "https://valedospomares.wordpress.com/2024/06/19/traducao-existe-liberdade-religiosa-na-uniao-sovietica-1950-1951/"
+  },
+  {
+    "colecao": "guia",
+    "titulo": "Religião e Igreja na URSS",
+    "referencia": "Religião e Igreja na URSS - A Grande Enciclopédia Soviética, 1947",
+    "assunto": "Seção 6 – Marxismo e Ateísmo",
+    "secao": "Seção 6 – Marxismo e Ateísmo",
+    "nota": "Guia de estudos · página 20 do PDF",
+    "edicao": "Revisão recebida",
+    "autor": "A Grande Enciclopédia Soviética",
+    "ano": "1947",
+    "original": "https://ru.wikisource.org/wiki/%D0%91%D0%A1%D0%AD1/%D0%A1%D0%BE%D1%8E%D0%B7_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D1%85_%D0%A1%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA/XXII._%D0%A0%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8%D1%8F_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%B2_%D0%A1%D0%A1%D0%A1%D0%A0",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -2628,18 +2727,6 @@ const registrosGuia = [
     "autor": "Alliance ML",
     "ano": "",
     "original": "https://ml-review.ca/aml/AllianceIssues/A2004/ALLIANCE53.htm"
-  },
-  {
-    "colecao": "guia",
-    "titulo": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme",
-    "referencia": "Etudes générales de l’Histoire du monde, depuis la sortie de la Nature effectuée par l’humanité, jusqu’à son retour en son sein, sous la forme sociale, par le Communisme - Blog “Matérialisme Dialectique”",
-    "assunto": "Seção 9 – Realismo Socialista e Arte",
-    "secao": "Seção 9 – Realismo Socialista e Arte",
-    "nota": "Guia de estudos · página 26 do PDF",
-    "edicao": "Revisão recebida",
-    "autor": "Blog “Matérialisme Dialectique”",
-    "ano": "",
-    "original": "https://materialisme-dialectique.com/"
   },
   {
     "colecao": "guia",
@@ -8647,7 +8734,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "L. V. Kantorovich",
     "ano": "1965",
-    "original": "https://annas-archive.org/md5/ce2ff6dcd62ec7c93db6f0895fd4afb8"
+    "original": "https://annas-archive.org/md5/ce2ff6dcd62ec7c93db6f0895fd4afb8",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9235,7 +9323,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Tito Lucrécio Caro",
     "ano": "I a.C.",
-    "original": "https://edisciplinas.usp.br/pluginfile.php/8144011/mod_resource/content/0/LUCR%C3%89CIO%20-%20Da%20natureza%20das%20coisas.pdf"
+    "original": "https://edisciplinas.usp.br/pluginfile.php/8144011/mod_resource/content/0/LUCR%C3%89CIO%20-%20Da%20natureza%20das%20coisas.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9247,7 +9336,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Baruch Spinoza",
     "ano": "1662",
-    "original": "http://filosofianreapucarana.pbworks.com/f/Tratado+da+Corre%C3%A7%C3%A3o+do+Intelecto.pdf"
+    "original": "http://filosofianreapucarana.pbworks.com/f/Tratado+da+Corre%C3%A7%C3%A3o+do+Intelecto.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9259,7 +9349,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Baruch Spinoza",
     "ano": "1677",
-    "original": "https://archive.org/details/SPINOZABaruchDe.Etica/page/n5/mode/2up"
+    "original": "https://archive.org/details/SPINOZABaruchDe.Etica/page/n5/mode/2up",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9269,7 +9360,8 @@ const registrosGuia = [
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
     "edicao": "Revisão recebida",
-    "original": "https://cesarmangolin.files.wordpress.com/2011/08/locke-ensaio-acerca-do-entendimento-humano.pdf"
+    "original": "https://cesarmangolin.files.wordpress.com/2011/08/locke-ensaio-acerca-do-entendimento-humano.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9281,7 +9373,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Étienne Bonnot de Condillac",
     "ano": "1746",
-    "original": "https://fr.wikisource.org/wiki/Essai_sur_l%E2%80%99origine_des_connaissances_humaines"
+    "original": "https://fr.wikisource.org/wiki/Essai_sur_l%E2%80%99origine_des_connaissances_humaines",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9293,7 +9386,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1747",
-    "original": "https://fr.wikisource.org/wiki/La_Promenade_du_Sceptique_ou_les_All%C3%A9es/Texte_entier"
+    "original": "https://fr.wikisource.org/wiki/La_Promenade_du_Sceptique_ou_les_All%C3%A9es/Texte_entier",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9305,7 +9399,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Julien Offray de La Mettrie",
     "ano": "1747",
-    "original": "https://www.gutenberg.org/files/52090/52090-h/52090-h.htm"
+    "original": "https://www.gutenberg.org/files/52090/52090-h/52090-h.htm",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9317,7 +9412,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1749",
-    "original": "https://fr.wikisource.org/wiki/Lettre_sur_les_aveugles_%C3%A0_l%E2%80%99usage_de_ceux_qui_voient"
+    "original": "https://fr.wikisource.org/wiki/Lettre_sur_les_aveugles_%C3%A0_l%E2%80%99usage_de_ceux_qui_voient",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9329,7 +9425,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Étienne Bonnot de Condillac",
     "ano": "1749",
-    "original": "http://classiques.uqac.ca/classiques/condillac_etienne_bonnot_de/traite_des_systemes/condillac_traite_des_systemes.pdf"
+    "original": "http://classiques.uqac.ca/classiques/condillac_etienne_bonnot_de/traite_des_systemes/condillac_traite_des_systemes.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9339,7 +9436,8 @@ const registrosGuia = [
     "secao": "Seção Extra - Filosofia Materialista Pré-Marxista",
     "nota": "Guia de estudos · página 88 do PDF",
     "edicao": "Revisão recebida",
-    "original": "https://fr.wikisource.org/wiki/Syst%C3%A8me_d%E2%80%99%C3%89picure"
+    "original": "https://fr.wikisource.org/wiki/Syst%C3%A8me_d%E2%80%99%C3%89picure",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9351,7 +9449,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Claude Adrien Helvétius",
     "ano": "1758",
-    "original": "https://fr.wikisource.org/wiki/De_l%E2%80%99Esprit"
+    "original": "https://fr.wikisource.org/wiki/De_l%E2%80%99Esprit",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9363,7 +9462,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1769",
-    "original": "https://fr.wikisource.org/wiki/Entretien_entre_d%E2%80%99Alembert_et_Diderot"
+    "original": "https://fr.wikisource.org/wiki/Entretien_entre_d%E2%80%99Alembert_et_Diderot",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9375,7 +9475,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Barão d'Holbach",
     "ano": "1770",
-    "original": "https://fr.wikisource.org/wiki/Syst%C3%A8me_de_la_nature"
+    "original": "https://fr.wikisource.org/wiki/Syst%C3%A8me_de_la_nature",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9387,7 +9488,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Denis Diderot",
     "ano": "1774",
-    "original": "https://fr.wikisource.org/wiki/R%C3%A9futation_d%E2%80%99Helv%C3%A9tius/R%C3%A9flexions_sur_le_Livre_de_l%E2%80%99Esprit"
+    "original": "https://fr.wikisource.org/wiki/R%C3%A9futation_d%E2%80%99Helv%C3%A9tius/R%C3%A9flexions_sur_le_Livre_de_l%E2%80%99Esprit",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9399,7 +9501,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Ludwig Feuerbach",
     "ano": "1841",
-    "original": "https://www.marxists.org/portugues/feuerbach/1841/mes/40.pdf"
+    "original": "https://www.marxists.org/portugues/feuerbach/1841/mes/40.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
@@ -9411,7 +9514,8 @@ const registrosGuia = [
     "edicao": "Revisão recebida",
     "autor": "Ludwig Feuerbach",
     "ano": "1851",
-    "original": "https://marcosfabionuva.files.wordpress.com/2011/08/prelec3a7c3b5es-sobre-a-essencia-da-religic3a3o1.pdf"
+    "original": "https://marcosfabionuva.files.wordpress.com/2011/08/prelec3a7c3b5es-sobre-a-essencia-da-religic3a3o1.pdf",
+    "edicaoStatus": "Adicionado posteriormente"
   },
   {
     "colecao": "guia",
